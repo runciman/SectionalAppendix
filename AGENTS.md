@@ -360,6 +360,27 @@ well as both endpoints: for example, the SC001 Gretna Jn--Law Jn span must
 apply from SEQ001 through SEQ015, including an intermediate page such as
 SEQ008.
 
+## Supplementary LOR operational information
+
+The map-table records remain the canonical map representation. When the user
+explicitly asks to publish other LOR-specific source material, keep it in a
+separate region dataset at `src/operational-info/<region>.js`; do not merge
+unrelated prose into individual map-record transcriptions.
+
+Every supplementary item must retain its LOR, category, source module, and
+physical `pdfPage`, along with source-faithful text. Exclude contents pages,
+indexes, and tables that merely cross-reference a LOR. Include operational
+tables and local instructions only where the source expressly assigns them to
+an LOR.
+
+For Scotland, `scripts/build_scotland_operational_info.py` extracts the SC1
+operational-reference pages and the SC2-SC15 local-instruction pages. Before
+regenerating, verify that every known substantive source page is represented,
+then inspect a sample of both tabular restrictions and prose local
+instructions against rendered PDF pages. Present the result in its own
+collapsed `Operational information` disclosure, grouped by category, with the
+module and source-page reference visible on every expandable item.
+
 ## Required verification
 
 Before handing off a batch:

@@ -145,9 +145,20 @@ function PageDetail({ page, previous, next, connectionTargets, connectionLORs, i
     </nav>
     <section className="schematic-section" aria-label={`PDF page ${page.pdfPage} image extract`}><div className="schematic-heading"><div><p className="section-label">Page {page.pdfPage} extract</p><h3>Location, mileage & running lines</h3></div><p>Direct image crop from the source PDF.</p></div><figure className="pdf-extract"><img src={page.imageSrc} alt={page.imageAlt} /><figcaption>Source: Network Rail Sectional Appendix, PDF page {page.pdfPage}.</figcaption></figure></section>
     <section className="connections-section"><DetailList title="Connections" items={page.connections} connectionTargets={connectionTargets} connectionLORs={connectionLORs} region={page.region} /></section>
+    {page.operationalInformation?.length > 0 && <OperationalInformation items={page.operationalInformation} />}
     {page.routeClearance?.length > 0 && <RouteClearance segments={page.routeClearance} region={page.region} />}
     <details className="textual-details"><summary><span><span className="section-label">Textual representation</span><strong>Operational details and page transcription</strong></span><span className="textual-details-toggle">Show</span></summary><div className="detail-grid">{page.locations && <DetailList title="Locations & mileages" items={page.locations} />}<DetailList title="Signalling & communications" items={page.signalling} /><DetailList title="Running lines & speed restrictions" items={page.speeds} /><section className="detail-card equipment"><h3>Equipment</h3><p>{page.equipment}</p></section></div><section className="transcription"><div><p className="section-label">Textual representation</p><h3>Page transcription</h3></div><p>{page.transcription}</p></section></details>
   </article>;
+}
+
+function OperationalInformation({ items }) {
+  const categories = new Map();
+  for (const item of items) {
+    const category = categories.get(item.category) || [];
+    category.push(item);
+    categories.set(item.category, category);
+  }
+  return <details className="operational-information"><summary><span><span className="section-label">Operational information</span></span><span className="textual-details-toggle">Show</span></summary><div className="operational-information-body"><p className="operational-information-intro">LOR-specific supplementary information from the Scotland Sectional Appendix, including operational restrictions and local instructions.</p>{[...categories].map(([category, categoryItems]) => <section className="operational-category" key={category}><h3>{category}</h3>{categoryItems.map((item, index) => <details className="operational-entry" key={`${item.module}-${item.pdfPage}-${index}`}><summary><span><strong>{item.title}</strong><small>Module {item.module} · PDF page {item.pdfPage}</small></span><span aria-hidden="true">+</span></summary><p>{item.text}</p></details>)}</section>)}</div></details>;
 }
 
 const clearanceMeanings = { Y: "Permitted", N: "Not cleared", E: "ECS/transit: self-powered", EH: "ECS/transit: dead hauled", H: "Hauled", B: "Restricted possession/emergency use", T: "Tilt permitted" };

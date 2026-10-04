@@ -102,10 +102,14 @@ export async function loadPage({ region, lOR, sequence }) {
               ? ((await import("./route-clearance/lne")).default[lOR] || [])
       : [];
   const routeClearance = clearanceForPage(allRouteClearance, page, pages);
+  const operationalInformation = region === "scotland"
+    ? ((await import("./operational-info/scotland")).default[lOR] || [])
+    : [];
   return {
     ...page,
     region,
     routeClearance,
+    operationalInformation,
     routeAvailability: [...new Set(routeClearance.map((segment) => segment.routeAvailability).filter(Boolean))],
   };
 }
