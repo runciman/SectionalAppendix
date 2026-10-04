@@ -381,6 +381,14 @@ instructions against rendered PDF pages. Present the result in its own
 collapsed `Operational information` disclosure, grouped by category, with the
 module and source-page reference visible on every expandable item.
 
+For other regions, first run `scripts/inventory_lor_supplementary.py` against
+the full PDF and its live region slug. Use
+`scripts/build_operational_info.py` to generate the region module from that
+inventory. Its exclusion rules must continue to omit map records, contents,
+location indexes and D1-D5 clearance material, which has its own dataset and
+presentation. Keep each region module lazily imported in `loadPage` so a page
+load only obtains the selected region's supplementary data.
+
 ## Required verification
 
 Before handing off a batch:

@@ -102,8 +102,15 @@ export async function loadPage({ region, lOR, sequence }) {
               ? ((await import("./route-clearance/lne")).default[lOR] || [])
       : [];
   const routeClearance = clearanceForPage(allRouteClearance, page, pages);
-  const operationalInformation = region === "scotland"
-    ? ((await import("./operational-info/scotland")).default[lOR] || [])
+  const operationalModule = region === "scotland" ? "scotland"
+    : region === "anglia" ? "anglia"
+      : region === "western-wales" ? "western-wales"
+        : region === "ksw" ? "ksw"
+          : region === "lnw-north" ? "lnw-north"
+            : region === "lnw-south" ? "lnw-south"
+              : region === "lne" ? "lne" : undefined;
+  const operationalInformation = operationalModule
+    ? ((await import(`./operational-info/${operationalModule}.js`)).default[lOR] || [])
     : [];
   return {
     ...page,
