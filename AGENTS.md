@@ -373,6 +373,13 @@ indexes, and tables that merely cross-reference a LOR. Include operational
 tables and local instructions only where the source expressly assigns them to
 an LOR.
 
+When the source presents an item as a table, preserve its header cells and
+rows in the generated dataset and render it with HTML `table`, `thead`, and
+`tbody` elements. Never flatten table cells into prose. If a source table
+contains several LOR sections, split its rows at the printed LOR heading and
+attach only the relevant section to each LOR; retain non-tabular local
+instructions as prose.
+
 For Scotland, `scripts/build_scotland_operational_info.py` extracts the SC1
 operational-reference pages and the SC2-SC15 local-instruction pages. Before
 regenerating, verify that every known substantive source page is represented,
