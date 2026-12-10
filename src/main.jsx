@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
 import * as Swetrix from "swetrix";
 import { loadPage } from "./pages";
+import { editionsForRegion } from "./editions";
 import "./styles.css";
 
 Swetrix.init("A22q3Hfb1XCa", {
@@ -29,7 +30,7 @@ const buildCommitUrl = buildCommit === "unknown" ? undefined : `https://github.c
 function readRoute() {
   const [region, rawLOR, rawSequence, ...extra] = window.location.pathname.split("/").filter(Boolean);
   if (!region || extra.length) return {};
-  return { region, lOR: rawLOR?.toUpperCase(), sequence: rawSequence?.padStart(3, "0") };
+  return { region, lOR: rawLOR?.toUpperCase(), sequence: rawSequence?.padStart(3, "0"), edition: new URLSearchParams(window.location.search).get("edition") };
 }
 
 function navigate(path) {
@@ -49,7 +50,7 @@ function App() {
   const [searchReady, setSearchReady] = useState(false);
   const worker = useRef();
   const hasSearch = query.trim().length > 0;
-  useEffect(() => { fetch(`${import.meta.env.BASE_URL}pages-manifest.json`).then((response) => response.json()).then(setPages); }, []);
+  useEffect(() => { const edition = route.edition; const valid = !edition || editionsForRegion(route.region).some((item) => item.id === edition); if (!valid) { setPages([]); return; } const manifest = edition ? `pages-manifest-${edition}.json` : "pages-manifest.json"; fetch(`${import.meta.env.BASE_URL}${manifest}`).then((response) => response.json()).then(setPages); setDetails(new Map()); }, [route.edition, route.region]);
   useEffect(() => { const instance = worker.current = new Worker(new URL("./search-worker.js", import.meta.url), { type: "module" }); instance.postMessage({ type: "initialise", url: `${import.meta.env.BASE_URL}search-index.json` }); instance.onmessage = ({ data }) => { if (data.type === "ready") setSearchReady(true); if (data.type === "results") { setResultIds(data.ids); setSearchTotal(data.total); } }; return () => instance.terminate(); }, []);
   useEffect(() => { if (searchReady) worker.current?.postMessage({ type: "search", query, page: searchPage, requestId: `${query}:${searchPage}` }); }, [query, searchPage, searchReady]);
   const pageById = useMemo(() => new Map(pages.map((page) => [pageKey(page), page])), [pages]);
@@ -86,7 +87,7 @@ function App() {
   const routeIsLive = liveRegions.has(route.region);
   const routePages = route.lOR ? sequenceGroups.get(collectionKey(route.region, route.lOR)) : undefined;
   const selectedPage = routePages?.find((page) => page.sequence === route.sequence);
-  useEffect(() => { const wanted = hasSearch ? [] : (routePages || (selectedPage ? [selectedPage] : [])); Promise.all(wanted.filter((page) => !details.has(pageKey(page))).map(async (page) => [pageKey(page), await loadPage(page)])).then((loaded) => { if (loaded.length) setDetails((current) => new Map([...current, ...loaded])); }); }, [route.region, route.lOR, route.sequence, pages.length]);
+  useEffect(() => { let cancelled = false; const wanted = hasSearch ? [] : (routePages || (selectedPage ? [selectedPage] : [])); Promise.all(wanted.filter((page) => !details.has(pageKey(page))).map(async (page) => [pageKey(page), await loadPage({ ...page, edition: route.edition })])).then((loaded) => { if (!cancelled && loaded.length) setDetails((current) => new Map([...current, ...loaded])); }); return () => { cancelled = true; }; }, [route.region, route.lOR, route.sequence, route.edition, pages]);
   const showLOR = routeIsLive && route.lOR && !route.sequence && routePages;
   const regionPages = routeIsLive ? pages.filter((page) => page.region === route.region) : [];
   const lorIndex = [...new Set(regionPages.map((page) => page.lOR))].map((lOR) => {
@@ -125,7 +126,8 @@ function RegionIndex({ liveRegions }) {
 }
 
 function PageDetail({ page, previous, next, connectionTargets, connectionLORs, inCollection = false }) {
-  const sequenceHref = (target) => inCollection ? `#${pageAnchor(target)}` : pagePath(target);
+  const editionQuery = page.edition !== editionsForRegion(page.region)[0]?.id ? `?edition=${encodeURIComponent(page.edition)}` : "";
+  const sequenceHref = (target) => inCollection ? `#${pageAnchor(target)}` : `${pagePath(target)}${editionQuery}`;
   const issueTitle = `${page.lOR} SEQ ${page.sequence} — ${page.title}`;
   const issueHref = `https://github.com/runciman/SectionalAppendix/issues/new?title=${encodeURIComponent(issueTitle)}`;
   const followSequence = (event, target) => {
@@ -136,12 +138,13 @@ function PageDetail({ page, previous, next, connectionTargets, connectionLORs, i
   };
   return <article className="page-detail" id={pageAnchor(page)}>
     <header className="page-header"><div><p className="page-label">PDF page {page.pdfPage} · Module {page.module}</p><h2><a className="page-title-link" href={pagePath(page)} onClick={(event) => { event.preventDefault(); navigate(pagePath(page)); }}>{page.title}</a></h2><p className="page-subtitle">{page.location} · {page.mileage}</p></div><a className="route-badge" href={lorPath(page.region, page.lOR)} onClick={(event) => { event.preventDefault(); navigate(lorPath(page.region, page.lOR)); }}><span>LOR</span><strong>{page.lOR}</strong></a></header>
+    <label className="edition-selector">Edition <select value={page.edition} onChange={(event) => { const url = new URL(window.location.href); if (event.target.value === editionsForRegion(page.region)[0].id) url.searchParams.delete("edition"); else url.searchParams.set("edition", event.target.value); window.location.assign(url.pathname + url.search + url.hash); }}>{editionsForRegion(page.region).map((edition, index) => <option key={edition.id} value={edition.id}>{edition.label}{index === 0 ? " (latest)" : ""}</option>)}</select></label>
     <dl className="facts"><div><dt>Sequence</dt><dd>{page.sequence}</dd></div><div><dt>ELR</dt><dd>{page.elr}</dd></div><div><dt>Route</dt><dd>{page.route}</dd></div>{["scotland", "western-wales", "ksw", "lnw-north", "lnw-south", "lne"].includes(page.region) && <div><dt>Route availability</dt><dd>{page.routeAvailability.length ? page.routeAvailability.map((value) => `RA ${value}`).join(" / ") : "Not published"}</dd></div>}<div><dt>Last updated</dt><dd>{page.lastUpdated}</dd></div></dl>
     <a className="report-issue-link" href={issueHref} target="_blank" rel="noreferrer">Something wrong? Report it on GitHub <span aria-hidden="true">↗</span></a>
     <nav className="sequence-nav" aria-label={`${page.lOR} sequence navigation`}>
-      {previous ? <a href={sequenceHref(previous)} onClick={(event) => { followSequence(event, previous); if (!inCollection) { event.preventDefault(); navigate(pagePath(previous)); } }}><span>Previous</span><strong>SEQ {previous.sequence} · PDF page {previous.pdfPage}</strong></a> : <span className="sequence-end">Start of {page.lOR}</span>}
+      {previous ? <a href={sequenceHref(previous)} onClick={(event) => { followSequence(event, previous); if (!inCollection) { event.preventDefault(); navigate(sequenceHref(previous)); } }}><span>Previous</span><strong>SEQ {previous.sequence} · PDF page {previous.pdfPage}</strong></a> : <span className="sequence-end">Start of {page.lOR}</span>}
       <p><span>{page.lOR}</span> SEQ {page.sequence}</p>
-      {next ? <a href={sequenceHref(next)} onClick={(event) => { followSequence(event, next); if (!inCollection) { event.preventDefault(); navigate(pagePath(next)); } }} className="next-link"><span>Next</span><strong>SEQ {next.sequence} · PDF page {next.pdfPage}</strong></a> : <span className="sequence-end sequence-end-right">End of {page.lOR}</span>}
+      {next ? <a href={sequenceHref(next)} onClick={(event) => { followSequence(event, next); if (!inCollection) { event.preventDefault(); navigate(sequenceHref(next)); } }} className="next-link"><span>Next</span><strong>SEQ {next.sequence} · PDF page {next.pdfPage}</strong></a> : <span className="sequence-end sequence-end-right">End of {page.lOR}</span>}
     </nav>
     <section className="schematic-section" aria-label={`PDF page ${page.pdfPage} image extract`}><div className="schematic-heading"><div><p className="section-label">Page {page.pdfPage} extract</p><h3>Location, mileage & running lines</h3></div><p>Direct image crop from the source PDF.</p></div><figure className="pdf-extract"><img src={page.imageSrc} alt={page.imageAlt} /><figcaption>Source: Network Rail Sectional Appendix, PDF page {page.pdfPage}.</figcaption></figure></section>
     <section className="connections-section"><DetailList title="Connections" items={page.connections} connectionTargets={connectionTargets} connectionLORs={connectionLORs} region={page.region} /></section>

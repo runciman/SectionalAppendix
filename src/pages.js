@@ -1,4 +1,8 @@
 const pageModules = import.meta.glob("./data/**/*.js");
+import { baselineEdition, editionsForRegion } from "./editions";
+const editionPages = import.meta.glob("./edition-data/*/data/**/*.js");
+const editionClearance = import.meta.glob("./edition-data/*/route-clearance/*.js");
+const editionOperations = import.meta.glob("./edition-data/*/operational-info/*.js");
 const lorPagesCache = new Map();
 
 const normaliseLocation = (value) => value
@@ -57,11 +61,11 @@ function lastBoundaryPage(pages, alternatives) {
   return -1;
 }
 
-async function lorPages(region, lOR) {
-  const cacheKey = `${region}/${lOR}`;
+async function lorPages(region, lOR, edition) {
+  const cacheKey = `${edition}/${region}/${lOR}`;
   if (!lorPagesCache.has(cacheKey)) {
-    const prefix = `./data/${region}/${lOR}/`;
-    const records = Object.entries(pageModules)
+    const prefix = edition === baselineEdition ? `./data/${region}/${lOR}/` : `./edition-data/${edition}/data/${region}/${lOR}/`;
+    const records = Object.entries(edition === baselineEdition ? pageModules : editionPages)
       .filter(([path]) => path.startsWith(prefix))
       .map(async ([, load]) => (await load()).default);
     lorPagesCache.set(cacheKey, Promise.all(records).then((pages) => pages.sort((a, b) => Number(a.sequence) - Number(b.sequence))));
@@ -83,12 +87,15 @@ function clearanceForPage(segments, page, pages) {
   });
 }
 
-export async function loadPage({ region, lOR, sequence }) {
-  const module = pageModules[`./data/${region}/${lOR}/${sequence}.js`];
+export async function loadPage({ region, lOR, sequence, edition: requestedEdition }) {
+  const available = editionsForRegion(region);
+  const edition = requestedEdition || available[0]?.id;
+  if (!available.some((item) => item.id === edition)) return undefined;
+  const module = edition === baselineEdition ? pageModules[`./data/${region}/${lOR}/${sequence}.js`] : editionPages[`./edition-data/${edition}/data/${region}/${lOR}/${sequence}.js`];
   if (!module) return undefined;
   const page = (await module()).default;
-  const pages = await lorPages(region, lOR);
-  const allRouteClearance = region === "scotland"
+  const pages = await lorPages(region, lOR, edition);
+  const allRouteClearance = edition !== baselineEdition ? ((await editionClearance[`./edition-data/${edition}/route-clearance/${region}.js`]?.())?.default[lOR] || []) : region === "scotland"
     ? ((await import("./route-clearance/scotland")).default[lOR] || [])
     : region === "western-wales"
       ? ((await import("./route-clearance/western-wales")).default[lOR] || [])
@@ -109,12 +116,13 @@ export async function loadPage({ region, lOR, sequence }) {
           : region === "lnw-north" ? "lnw-north"
             : region === "lnw-south" ? "lnw-south"
               : region === "lne" ? "lne" : undefined;
-  const operationalInformation = operationalModule
+  const operationalInformation = edition !== baselineEdition ? ((await editionOperations[`./edition-data/${edition}/operational-info/${region}.js`]?.())?.default[lOR] || []) : operationalModule
     ? ((await import(`./operational-info/${operationalModule}.js`)).default[lOR] || [])
     : [];
   return {
     ...page,
     region,
+    edition,
     routeClearance,
     operationalInformation,
     routeAvailability: [...new Set(routeClearance.map((segment) => segment.routeAvailability).filter(Boolean))],
