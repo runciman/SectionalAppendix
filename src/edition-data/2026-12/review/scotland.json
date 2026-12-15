@@ -1,7 +1,7 @@
 {
   "source": "Scotland Sectional Appendix December 2026.pdf",
   "edition": "2026-12",
-  "throughPage": 150,
+  "throughPage": 175,
   "excluded": {
     "1": "SC1 general instructions, reference material or index",
     "2": "SC1 general instructions, reference material or index",
@@ -152,7 +152,25 @@
     "147": "SC1 general instructions, reference material or index",
     "148": "SC1 general instructions, reference material or index",
     "149": "SC1 general instructions, reference material or index",
-    "150": "SC1 general instructions, reference material or index"
+    "150": "SC1 general instructions, reference material or index",
+    "151": "SC1 general instructions, reference material or index",
+    "152": "SC1 general instructions, reference material or index",
+    "153": "SC1 general instructions, reference material or index",
+    "154": "SC1 general instructions, reference material or index",
+    "155": "SC1 general instructions, reference material or index",
+    "156": "SC1 general instructions, reference material or index",
+    "157": "SC1 general instructions, reference material or index",
+    "158": "SC1 general instructions, reference material or index",
+    "159": "SC1 general instructions, reference material or index",
+    "160": "SC1 general instructions, reference material or index",
+    "161": "SC1 general instructions, reference material or index",
+    "162": "SC1 general instructions, reference material or index",
+    "163": "SC2 module front matter",
+    "164": "SC2 module front matter",
+    "165": "SC2 module front matter",
+    "166": "Intentionally blank page",
+    "167": "SC2 module front matter",
+    "168": "Intentionally blank page"
   },
   "notes": {}
 }
