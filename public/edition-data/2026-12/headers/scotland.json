@@ -4,8 +4,8 @@
   "source": "Scotland Sectional Appendix December 2026.pdf",
   "coverage": {
     "firstPage": 168,
-    "lastPage": 967,
-    "complete": false
+    "lastPage": 972,
+    "complete": true
   },
   "pages": [
     {
@@ -6212,6 +6212,46 @@
       "sequence": "007",
       "elr": [
         "KYL"
+      ]
+    },
+    {
+      "pdfPage": 968,
+      "lOR": "SC205",
+      "sequence": "008",
+      "elr": [
+        "KYL"
+      ]
+    },
+    {
+      "pdfPage": 969,
+      "lOR": "SC205",
+      "sequence": "009",
+      "elr": [
+        "KYL"
+      ]
+    },
+    {
+      "pdfPage": 970,
+      "lOR": "SC205",
+      "sequence": "010",
+      "elr": [
+        "KYL"
+      ]
+    },
+    {
+      "pdfPage": 971,
+      "lOR": "SC207",
+      "sequence": "001",
+      "elr": [
+        "TSO"
+      ]
+    },
+    {
+      "pdfPage": 972,
+      "lOR": "SC207",
+      "sequence": "002",
+      "elr": [
+        "TSO"
       ]
     }
   ]
