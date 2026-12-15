@@ -4,7 +4,7 @@
   "source": "Scotland Sectional Appendix December 2026.pdf",
   "coverage": {
     "firstPage": 168,
-    "lastPage": 592,
+    "lastPage": 617,
     "complete": false
   },
   "pages": [
@@ -3309,6 +3309,198 @@
       "sequence": null,
       "elr": null,
       "note": "Local instructions"
+    },
+    {
+      "pdfPage": 593,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Local instructions"
+    },
+    {
+      "pdfPage": 594,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Local instructions"
+    },
+    {
+      "pdfPage": 595,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "List of module pages and dates"
+    },
+    {
+      "pdfPage": 596,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Table of contents"
+    },
+    {
+      "pdfPage": 597,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Module overview map"
+    },
+    {
+      "pdfPage": 598,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Intentionally blank page"
+    },
+    {
+      "pdfPage": 599,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Table A diagram contents"
+    },
+    {
+      "pdfPage": 600,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Intentionally blank page"
+    },
+    {
+      "pdfPage": 601,
+      "lOR": "SC141",
+      "sequence": "001",
+      "elr": [
+        "WHL"
+      ]
+    },
+    {
+      "pdfPage": 602,
+      "lOR": "SC141",
+      "sequence": "002",
+      "elr": [
+        "WHL"
+      ]
+    },
+    {
+      "pdfPage": 603,
+      "lOR": "SC141",
+      "sequence": "003",
+      "elr": [
+        "WHL"
+      ]
+    },
+    {
+      "pdfPage": 604,
+      "lOR": "SC141",
+      "sequence": "004",
+      "elr": [
+        "WHL"
+      ]
+    },
+    {
+      "pdfPage": 605,
+      "lOR": "SC141",
+      "sequence": "005",
+      "elr": [
+        "WHL"
+      ]
+    },
+    {
+      "pdfPage": 606,
+      "lOR": "SC141",
+      "sequence": "006",
+      "elr": [
+        "WHL"
+      ]
+    },
+    {
+      "pdfPage": 607,
+      "lOR": "SC141",
+      "sequence": "007",
+      "elr": [
+        "WHL"
+      ]
+    },
+    {
+      "pdfPage": 608,
+      "lOR": "SC141",
+      "sequence": "008",
+      "elr": [
+        "WHL"
+      ]
+    },
+    {
+      "pdfPage": 609,
+      "lOR": "SC141",
+      "sequence": "009",
+      "elr": [
+        "WHL"
+      ]
+    },
+    {
+      "pdfPage": 610,
+      "lOR": "SC141",
+      "sequence": "010",
+      "elr": [
+        "WHL"
+      ]
+    },
+    {
+      "pdfPage": 611,
+      "lOR": "SC141",
+      "sequence": "011",
+      "elr": [
+        "WHL"
+      ]
+    },
+    {
+      "pdfPage": 612,
+      "lOR": "SC141",
+      "sequence": "012",
+      "elr": [
+        "WHL"
+      ]
+    },
+    {
+      "pdfPage": 613,
+      "lOR": "SC141",
+      "sequence": "013",
+      "elr": [
+        "WHL"
+      ]
+    },
+    {
+      "pdfPage": 614,
+      "lOR": "SC141",
+      "sequence": "014",
+      "elr": [
+        "WHL"
+      ]
+    },
+    {
+      "pdfPage": 615,
+      "lOR": "SC141",
+      "sequence": "015",
+      "elr": [
+        "WHL"
+      ]
+    },
+    {
+      "pdfPage": 616,
+      "lOR": "SC141",
+      "sequence": "016",
+      "elr": [
+        "WHL"
+      ]
+    },
+    {
+      "pdfPage": 617,
+      "lOR": "SC141",
+      "sequence": "017",
+      "elr": [
+        "WHL"
+      ]
     }
   ]
 }
