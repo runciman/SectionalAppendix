@@ -4,7 +4,7 @@
   "source": "Scotland Sectional Appendix December 2026.pdf",
   "coverage": {
     "firstPage": 168,
-    "lastPage": 317,
+    "lastPage": 342,
     "complete": false
   },
   "pages": [
@@ -1174,6 +1174,204 @@
       "sequence": null,
       "elr": null,
       "note": "Local instructions"
+    },
+    {
+      "pdfPage": 318,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Blank page"
+    },
+    {
+      "pdfPage": 319,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Module pages and dates"
+    },
+    {
+      "pdfPage": 320,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Table of contents"
+    },
+    {
+      "pdfPage": 321,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Module overview map"
+    },
+    {
+      "pdfPage": 322,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Blank page"
+    },
+    {
+      "pdfPage": 323,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Exceptionally poor rail adhesion"
+    },
+    {
+      "pdfPage": 324,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Blank page"
+    },
+    {
+      "pdfPage": 325,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Exceptionally poor rail adhesion"
+    },
+    {
+      "pdfPage": 326,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Blank page"
+    },
+    {
+      "pdfPage": 327,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Table of contents"
+    },
+    {
+      "pdfPage": 328,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Blank page"
+    },
+    {
+      "pdfPage": 329,
+      "lOR": "SC059",
+      "sequence": "001",
+      "elr": [
+        "WCM2"
+      ]
+    },
+    {
+      "pdfPage": 330,
+      "lOR": "SC059",
+      "sequence": "002",
+      "elr": [
+        "WCM2",
+        "AYR1"
+      ]
+    },
+    {
+      "pdfPage": 331,
+      "lOR": "SC059",
+      "sequence": "003",
+      "elr": [
+        "AYR1",
+        "LYE"
+      ]
+    },
+    {
+      "pdfPage": 332,
+      "lOR": "SC059",
+      "sequence": "004",
+      "elr": [
+        "BRD",
+        "AYR1"
+      ]
+    },
+    {
+      "pdfPage": 333,
+      "lOR": "SC059",
+      "sequence": "005",
+      "elr": [
+        "AYR1"
+      ]
+    },
+    {
+      "pdfPage": 334,
+      "lOR": "SC059",
+      "sequence": "006",
+      "elr": [
+        "AYR1",
+        "GOU1"
+      ]
+    },
+    {
+      "pdfPage": 335,
+      "lOR": "SC059",
+      "sequence": "007",
+      "elr": [
+        "AYR1",
+        "AYR2",
+        "AYR3"
+      ]
+    },
+    {
+      "pdfPage": 336,
+      "lOR": "SC059",
+      "sequence": "008",
+      "elr": [
+        "AYR3"
+      ]
+    },
+    {
+      "pdfPage": 337,
+      "lOR": "SC059",
+      "sequence": "009",
+      "elr": [
+        "AYR3"
+      ]
+    },
+    {
+      "pdfPage": 338,
+      "lOR": "SC059",
+      "sequence": "010",
+      "elr": [
+        "AYR3",
+        "AYR4"
+      ]
+    },
+    {
+      "pdfPage": 339,
+      "lOR": "SC059",
+      "sequence": "011",
+      "elr": [
+        "AYR4"
+      ]
+    },
+    {
+      "pdfPage": 340,
+      "lOR": "SC059",
+      "sequence": "012",
+      "elr": [
+        "AYR4"
+      ]
+    },
+    {
+      "pdfPage": 341,
+      "lOR": "SC059",
+      "sequence": "013",
+      "elr": [
+        "AYR4",
+        "AYR5"
+      ]
+    },
+    {
+      "pdfPage": 342,
+      "lOR": "SC059",
+      "sequence": "014",
+      "elr": [
+        "AYR5",
+        "AYR6"
+      ]
     }
   ]
 }
