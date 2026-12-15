@@ -4,7 +4,7 @@
   "source": "Scotland Sectional Appendix December 2026.pdf",
   "coverage": {
     "firstPage": 168,
-    "lastPage": 867,
+    "lastPage": 892,
     "complete": false
   },
   "pages": [
@@ -5434,6 +5434,191 @@
       "sequence": "018",
       "elr": [
         "HGL2"
+      ]
+    },
+    {
+      "pdfPage": 868,
+      "lOR": "SC193",
+      "sequence": "019",
+      "elr": [
+        "HGL2"
+      ]
+    },
+    {
+      "pdfPage": 869,
+      "lOR": "SC193",
+      "sequence": "020",
+      "elr": [
+        "HGL2"
+      ]
+    },
+    {
+      "pdfPage": 870,
+      "lOR": "SC193",
+      "sequence": "021",
+      "elr": [
+        "HGL2"
+      ]
+    },
+    {
+      "pdfPage": 871,
+      "lOR": "SC193",
+      "sequence": "022",
+      "elr": [
+        "HGL2"
+      ]
+    },
+    {
+      "pdfPage": 872,
+      "lOR": "SC193",
+      "sequence": "023",
+      "elr": [
+        "HGL2"
+      ]
+    },
+    {
+      "pdfPage": 873,
+      "lOR": "SC193",
+      "sequence": "024",
+      "elr": [
+        "HGL2",
+        "RSW",
+        "WCK"
+      ]
+    },
+    {
+      "pdfPage": 874,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Table of contents"
+    },
+    {
+      "pdfPage": 875,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Intentionally blank page"
+    },
+    {
+      "pdfPage": 876,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Special working arrangements"
+    },
+    {
+      "pdfPage": 877,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Intentionally blank page"
+    },
+    {
+      "pdfPage": 878,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Table of contents"
+    },
+    {
+      "pdfPage": 879,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Intentionally blank page"
+    },
+    {
+      "pdfPage": 880,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Local instructions"
+    },
+    {
+      "pdfPage": 881,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Local instructions"
+    },
+    {
+      "pdfPage": 882,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Local instructions"
+    },
+    {
+      "pdfPage": 883,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Local instructions"
+    },
+    {
+      "pdfPage": 884,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Local instructions"
+    },
+    {
+      "pdfPage": 885,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Intentionally blank page"
+    },
+    {
+      "pdfPage": 886,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "List of module pages and dates"
+    },
+    {
+      "pdfPage": 887,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Table of contents"
+    },
+    {
+      "pdfPage": 888,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Module overview map"
+    },
+    {
+      "pdfPage": 889,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Intentionally blank page"
+    },
+    {
+      "pdfPage": 890,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Table of contents"
+    },
+    {
+      "pdfPage": 891,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Intentionally blank page"
+    },
+    {
+      "pdfPage": 892,
+      "lOR": "SC195",
+      "sequence": "001",
+      "elr": [
+        "ECN5",
+        "ANI1"
       ]
     }
   ]
