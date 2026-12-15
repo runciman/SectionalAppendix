@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 import re
 import sys
 from pathlib import Path
@@ -20,6 +21,40 @@ def parse_pages(value: str) -> set[int]:
     return pages
 
 
+def validate_headers(path: Path, region: str, expected: set[int], skips: set[int]) -> int:
+    """Check an OCR header inventory independently of complete map records."""
+    inventory = json.loads(path.read_text(encoding="utf-8"))
+    coverage = inventory["coverage"]
+    pages = inventory["pages"]
+    numbers = [row["pdfPage"] for row in pages]
+    if inventory["region"] != region or not inventory["source"]:
+        raise ValueError("Missing source or incorrect region")
+    if numbers != list(range(coverage["firstPage"], coverage["lastPage"] + 1)):
+        raise ValueError("Header inventory has missing, duplicate or unordered pages")
+    if not expected or not expected.issubset(numbers):
+        raise ValueError("Requested pages outside header inventory")
+    seen = set()
+    for row in pages:
+        page = row["pdfPage"]
+        lor, sequence, codes = row["lOR"], row["sequence"], row["elr"]
+        if page in expected and (lor is None) != (page in skips):
+            raise ValueError(f"Page {page}: skip list disagrees with header inventory")
+        if lor is None:
+            if sequence is not None or codes is not None or not row.get("note"):
+                raise ValueError(f"Page {page}: invalid skip")
+            continue
+        if not re.fullmatch(r"[A-Z]{2,4}\d{3,4}", lor) or not re.fullmatch(r"\d{3}", sequence):
+            raise ValueError(f"Page {page}: invalid LOR or sequence")
+        if (lor, sequence) in seen:
+            raise ValueError(f"Page {page}: duplicate {lor}/{sequence}")
+        seen.add((lor, sequence))
+        if (not isinstance(codes, list) or (not codes and not row.get("note"))
+                or any(not re.fullmatch(r"[A-Z]{3}\d?", code) for code in codes)):
+            raise ValueError(f"Page {page}: invalid or unexplained missing ELR")
+    print(f"{len(expected - skips)} headers, {len(skips)} skips")
+    return 0
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--pages", required=True, help="Physical pages, e.g. 455-479")
@@ -30,12 +65,16 @@ def main() -> int:
         help="Region slug under src/data and src/assets (default: scotland)",
     )
     parser.add_argument("--project", type=Path, default=Path("."))
+    parser.add_argument("--headers", type=Path, help="Validate a header-only JSON inventory instead of map records")
     args = parser.parse_args()
     if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", args.region):
         parser.error("--region must be a lowercase URL slug")
     expected, skips = parse_pages(args.pages), parse_pages(args.skips)
     if not skips <= expected:
         parser.error("--skips contains pages outside --pages")
+
+    if args.headers:
+        return validate_headers(args.headers, args.region, expected, skips)
 
     records: dict[int, Path] = {}
     errors: list[str] = []
