@@ -4,7 +4,7 @@
   "source": "Scotland Sectional Appendix December 2026.pdf",
   "coverage": {
     "firstPage": 168,
-    "lastPage": 817,
+    "lastPage": 842,
     "complete": false
   },
   "pages": [
@@ -5045,6 +5045,200 @@
       "elr": [
         "ECN3"
       ]
+    },
+    {
+      "pdfPage": 818,
+      "lOR": "SC191",
+      "sequence": "005",
+      "elr": [
+        "ECN3"
+      ]
+    },
+    {
+      "pdfPage": 819,
+      "lOR": "SC191",
+      "sequence": "006",
+      "elr": [
+        "ECN3"
+      ]
+    },
+    {
+      "pdfPage": 820,
+      "lOR": "SC191",
+      "sequence": "007",
+      "elr": [
+        "ECN3"
+      ]
+    },
+    {
+      "pdfPage": 821,
+      "lOR": "SC191",
+      "sequence": "008",
+      "elr": [
+        "ECN3"
+      ]
+    },
+    {
+      "pdfPage": 822,
+      "lOR": "SC191",
+      "sequence": "009",
+      "elr": [
+        "ECN3",
+        "ECN4"
+      ]
+    },
+    {
+      "pdfPage": 823,
+      "lOR": "SC191",
+      "sequence": "010",
+      "elr": [
+        "ECN4"
+      ]
+    },
+    {
+      "pdfPage": 824,
+      "lOR": "SC191",
+      "sequence": "011",
+      "elr": [
+        "ECN4"
+      ]
+    },
+    {
+      "pdfPage": 825,
+      "lOR": "SC191",
+      "sequence": "012",
+      "elr": [
+        "ECN4",
+        "ECN5"
+      ],
+      "note": "ELR printed one row below the header"
+    },
+    {
+      "pdfPage": 826,
+      "lOR": "SC191",
+      "sequence": "013",
+      "elr": [
+        "ECN5"
+      ]
+    },
+    {
+      "pdfPage": 827,
+      "lOR": "SC191",
+      "sequence": "014",
+      "elr": [
+        "ECN5"
+      ]
+    },
+    {
+      "pdfPage": 828,
+      "lOR": "SC191",
+      "sequence": "015",
+      "elr": [
+        "ECN5"
+      ]
+    },
+    {
+      "pdfPage": 829,
+      "lOR": "SC191",
+      "sequence": "016",
+      "elr": [
+        "ECN5"
+      ]
+    },
+    {
+      "pdfPage": 830,
+      "lOR": "SC191",
+      "sequence": "017",
+      "elr": [
+        "ECN5"
+      ]
+    },
+    {
+      "pdfPage": 831,
+      "lOR": "SC191",
+      "sequence": "018",
+      "elr": [
+        "ECN5"
+      ]
+    },
+    {
+      "pdfPage": 832,
+      "lOR": "SC191",
+      "sequence": "019",
+      "elr": [
+        "ECN5",
+        "ANI1"
+      ]
+    },
+    {
+      "pdfPage": 833,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Intentionally blank page"
+    },
+    {
+      "pdfPage": 834,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Table of contents"
+    },
+    {
+      "pdfPage": 835,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Intentionally blank page"
+    },
+    {
+      "pdfPage": 836,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Special working arrangements"
+    },
+    {
+      "pdfPage": 837,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Intentionally blank page"
+    },
+    {
+      "pdfPage": 838,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Table of contents"
+    },
+    {
+      "pdfPage": 839,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Intentionally blank page"
+    },
+    {
+      "pdfPage": 840,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Local instructions"
+    },
+    {
+      "pdfPage": 841,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Local instructions"
+    },
+    {
+      "pdfPage": 842,
+      "lOR": null,
+      "sequence": null,
+      "elr": null,
+      "note": "Local instructions"
     }
   ]
 }
