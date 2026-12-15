@@ -1,7 +1,7 @@
 {
   "source": "Scotland Sectional Appendix December 2026.pdf",
   "edition": "2026-12",
-  "throughPage": 75,
+  "throughPage": 100,
   "excluded": {
     "1": "SC1 general instructions, reference material or index",
     "2": "SC1 general instructions, reference material or index",
@@ -77,7 +77,32 @@
     "72": "SC1 general instructions, reference material or index",
     "73": "SC1 general instructions, reference material or index",
     "74": "SC1 general instructions, reference material or index",
-    "75": "SC1 general instructions, reference material or index"
+    "75": "SC1 general instructions, reference material or index",
+    "76": "SC1 general instructions, reference material or index",
+    "77": "SC1 general instructions, reference material or index",
+    "78": "SC1 general instructions, reference material or index",
+    "79": "Intentionally blank page",
+    "80": "SC1 general instructions, reference material or index",
+    "81": "SC1 general instructions, reference material or index",
+    "82": "SC1 general instructions, reference material or index",
+    "83": "SC1 general instructions, reference material or index",
+    "84": "SC1 general instructions, reference material or index",
+    "85": "Intentionally blank page",
+    "86": "SC1 general instructions, reference material or index",
+    "87": "SC1 general instructions, reference material or index",
+    "88": "SC1 general instructions, reference material or index",
+    "89": "SC1 general instructions, reference material or index",
+    "90": "Intentionally blank page",
+    "91": "Intentionally blank page",
+    "92": "Intentionally blank page",
+    "93": "SC1 general instructions, reference material or index",
+    "94": "SC1 general instructions, reference material or index",
+    "95": "SC1 general instructions, reference material or index",
+    "96": "SC1 general instructions, reference material or index",
+    "97": "SC1 general instructions, reference material or index",
+    "98": "SC1 general instructions, reference material or index",
+    "99": "SC1 general instructions, reference material or index",
+    "100": "SC1 general instructions, reference material or index"
   },
   "notes": {}
 }
