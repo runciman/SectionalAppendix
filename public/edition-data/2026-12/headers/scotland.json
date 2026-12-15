@@ -4,7 +4,7 @@
   "source": "Scotland Sectional Appendix December 2026.pdf",
   "coverage": {
     "firstPage": 168,
-    "lastPage": 742,
+    "lastPage": 767,
     "complete": false
   },
   "pages": [
@@ -4466,6 +4466,207 @@
       "sequence": "006",
       "elr": [
         "ECN2"
+      ]
+    },
+    {
+      "pdfPage": 743,
+      "lOR": "SC171",
+      "sequence": "007",
+      "elr": [
+        "ECN2"
+      ]
+    },
+    {
+      "pdfPage": 744,
+      "lOR": "SC171",
+      "sequence": "008",
+      "elr": [
+        "ECN2"
+      ]
+    },
+    {
+      "pdfPage": 745,
+      "lOR": "SC171",
+      "sequence": "009",
+      "elr": [
+        "ECN2"
+      ]
+    },
+    {
+      "pdfPage": 746,
+      "lOR": "SC171",
+      "sequence": "010",
+      "elr": [
+        "ECN2"
+      ]
+    },
+    {
+      "pdfPage": 747,
+      "lOR": "SC171",
+      "sequence": "011",
+      "elr": [
+        "ECN2"
+      ]
+    },
+    {
+      "pdfPage": 748,
+      "lOR": "SC171",
+      "sequence": "012",
+      "elr": [
+        "ECN2"
+      ]
+    },
+    {
+      "pdfPage": 749,
+      "lOR": "SC171",
+      "sequence": "013",
+      "elr": [
+        "ECN2"
+      ]
+    },
+    {
+      "pdfPage": 750,
+      "lOR": "SC171",
+      "sequence": "014",
+      "elr": [
+        "ECN2"
+      ]
+    },
+    {
+      "pdfPage": 751,
+      "lOR": "SC171",
+      "sequence": "015",
+      "elr": [
+        "ECN2"
+      ]
+    },
+    {
+      "pdfPage": 752,
+      "lOR": "SC171",
+      "sequence": "016",
+      "elr": [
+        "ECN2"
+      ]
+    },
+    {
+      "pdfPage": 753,
+      "lOR": "SC171",
+      "sequence": "017",
+      "elr": [
+        "ECN2"
+      ]
+    },
+    {
+      "pdfPage": 754,
+      "lOR": "SC171",
+      "sequence": "018",
+      "elr": [
+        "ECN2"
+      ]
+    },
+    {
+      "pdfPage": 755,
+      "lOR": "SC171",
+      "sequence": "019",
+      "elr": [
+        "ECN2"
+      ]
+    },
+    {
+      "pdfPage": 756,
+      "lOR": "SC171",
+      "sequence": "020",
+      "elr": [
+        "ECN2"
+      ]
+    },
+    {
+      "pdfPage": 757,
+      "lOR": "SC171",
+      "sequence": "021",
+      "elr": [
+        "ECN2"
+      ]
+    },
+    {
+      "pdfPage": 758,
+      "lOR": "SC171",
+      "sequence": "022",
+      "elr": [
+        "ECN2"
+      ]
+    },
+    {
+      "pdfPage": 759,
+      "lOR": "SC171",
+      "sequence": "023",
+      "elr": [
+        "ECN2"
+      ]
+    },
+    {
+      "pdfPage": 760,
+      "lOR": "SC171",
+      "sequence": "024",
+      "elr": [
+        "ECN2"
+      ]
+    },
+    {
+      "pdfPage": 761,
+      "lOR": "SC171",
+      "sequence": "025",
+      "elr": [
+        "ECN2"
+      ]
+    },
+    {
+      "pdfPage": 762,
+      "lOR": "SC171",
+      "sequence": "026",
+      "elr": [
+        "ECN2"
+      ]
+    },
+    {
+      "pdfPage": 763,
+      "lOR": "SC171",
+      "sequence": "027",
+      "elr": [
+        "ECN2"
+      ]
+    },
+    {
+      "pdfPage": 764,
+      "lOR": "SC173",
+      "sequence": "001",
+      "elr": [
+        "CWH1"
+      ]
+    },
+    {
+      "pdfPage": 765,
+      "lOR": "SC173",
+      "sequence": "002",
+      "elr": [
+        "CWH1"
+      ]
+    },
+    {
+      "pdfPage": 766,
+      "lOR": "SC173",
+      "sequence": "003",
+      "elr": [
+        "CWH1"
+      ]
+    },
+    {
+      "pdfPage": 767,
+      "lOR": "SC173",
+      "sequence": "004",
+      "elr": [
+        "CWH1",
+        "CWH2"
       ]
     }
   ]
