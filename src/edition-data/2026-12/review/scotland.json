@@ -1,7 +1,7 @@
 {
   "source": "Scotland Sectional Appendix December 2026.pdf",
   "edition": "2026-12",
-  "throughPage": 750,
+  "throughPage": 775,
   "excluded": {
     "1": "SC1 general instructions, reference material or index",
     "2": "SC1 general instructions, reference material or index",
@@ -396,7 +396,8 @@
     "733": "Intentionally blank page",
     "734": "Intentionally blank page",
     "735": "Table A diagram contents",
-    "736": "Intentionally blank page"
+    "736": "Intentionally blank page",
+    "775": "Blank page"
   },
   "notes": {
     "215": "Source ELR blank. Withdrawn table."
