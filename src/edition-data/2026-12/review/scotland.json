@@ -1,7 +1,7 @@
 {
   "source": "Scotland Sectional Appendix December 2026.pdf",
   "edition": "2026-12",
-  "throughPage": 375,
+  "throughPage": 400,
   "excluded": {
     "1": "SC1 general instructions, reference material or index",
     "2": "SC1 general instructions, reference material or index",
@@ -232,7 +232,24 @@
     "325": "Exceptionally poor rail adhesion",
     "326": "Blank page",
     "327": "Table of contents",
-    "328": "Blank page"
+    "328": "Blank page",
+    "384": "Blank page",
+    "385": "Table of contents",
+    "386": "Blank page",
+    "387": "Special working arrangements",
+    "388": "Blank page",
+    "389": "Table of contents",
+    "390": "Local instructions",
+    "391": "Local instructions",
+    "392": "Local instructions",
+    "393": "Local instructions",
+    "394": "Local instructions",
+    "395": "Local instructions",
+    "396": "Local instructions",
+    "397": "Local instructions",
+    "398": "Local instructions",
+    "399": "Local instructions",
+    "400": "Local instructions"
   },
   "notes": {
     "215": "Source ELR blank. Withdrawn table."
