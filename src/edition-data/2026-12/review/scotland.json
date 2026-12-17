@@ -1,7 +1,7 @@
 {
   "source": "Scotland Sectional Appendix December 2026.pdf",
   "edition": "2026-12",
-  "throughPage": 725,
+  "throughPage": 750,
   "excluded": {
     "1": "SC1 general instructions, reference material or index",
     "2": "SC1 general instructions, reference material or index",
@@ -385,7 +385,18 @@
     "722": "Local instructions",
     "723": "Local instructions",
     "724": "Local instructions",
-    "725": "Local instructions"
+    "725": "Local instructions",
+    "726": "Local instructions",
+    "727": "Module pages and dates",
+    "728": "Module contents",
+    "729": "Module overview map",
+    "730": "Exceptionally poor rail adhesion",
+    "731": "Intentionally blank page",
+    "732": "Intentionally blank page",
+    "733": "Intentionally blank page",
+    "734": "Intentionally blank page",
+    "735": "Table A diagram contents",
+    "736": "Intentionally blank page"
   },
   "notes": {
     "215": "Source ELR blank. Withdrawn table."
