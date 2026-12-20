@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
 import * as Swetrix from "swetrix";
-import { loadPage } from "./pages";
+import { editionsForPage, loadPage } from "./pages";
 import { editions, editionsForRegion } from "./editions";
 import "./styles.css";
 
@@ -115,7 +115,7 @@ function App({ route }) {
       <p className="eyebrow">Great Britain Railway Network</p>
       <h1><a className="home-link" href={editionPath("/")} onClick={(event) => { event.preventDefault(); navigate(editionPath("/")); }}>Sectional Appendix</a></h1>
       <p className="intro">Searchable operational reference for indexed Sectional Appendix pages.</p>
-      {(editions.length > 1 || route.edition) && (!route.lOR || hasSearch) && <label className="edition-selector">Edition <select value={route.edition || ""} onChange={event => {
+      {(editions.length > 1 || route.edition) && (!route.sequence || hasSearch || (pages.length > 0 && !selectedPage)) && <label className="edition-selector">Edition <select value={route.edition || ""} onChange={event => {
         const url = new URL(window.location.href);
         if (event.target.value) url.searchParams.set("edition", event.target.value);
         else url.searchParams.delete("edition");
@@ -151,6 +151,28 @@ function RegionIndex({ liveRegions }) {
   return <section className="region-index container" aria-label="Sectional Appendix regions"><div className="region-cards">{regionDefinitions.map((region) => liveRegions.has(region.id) ? <a key={region.id} className="region-card region-card-live" href={regionPath(region.id)} onClick={(event) => { event.preventDefault(); navigate(regionPath(region.id)); }}><span>Available now</span><strong>{region.name}</strong><small>Browse indexed LORs <b aria-hidden="true">→</b></small></a> : <article key={region.id} className="region-card"><span>Coming soon</span><strong>{region.name}</strong><small>Index planned for a future PDF release</small></article>)}</div></section>;
 }
 
+function PageEditions({ page }) {
+  const { region, lOR, sequence, edition } = page;
+  const available = editionsForPage(page);
+  if (!available.length) return null;
+  const latest = editionsForRegion(region)[0].id;
+  const current = available.some(item => item.id === edition) ? edition : "";
+  return <label className="edition-selector page-editions">
+    Edition
+    <select
+      aria-label={`Edition for ${lOR} sequence ${sequence}`}
+      value={current}
+      disabled={available.length === 1 && !!current}
+      onChange={event => navigate(`/${region}/${lOR}/${sequence}?edition=${event.target.value}`)}
+    >
+      {!current && <option value="" disabled>Choose an edition</option>}
+      {available.map(({ id, label }) =>
+        <option key={id} value={id}>{label}{id === latest ? " (latest)" : ""}</option>
+      )}
+    </select>
+  </label>;
+}
+
 function PageDetail({ page, previous, next, connectionTargets, connectionLORs, inCollection = false }) {
   const sequenceHref = (target) => inCollection ? `#${pageAnchor(target)}` : pagePath(target);
   const issueTitle = `${page.lOR} SEQ ${page.sequence} — ${page.title}`;
@@ -163,7 +185,7 @@ function PageDetail({ page, previous, next, connectionTargets, connectionLORs, i
   };
   return <article className="page-detail" id={pageAnchor(page)}>
     <header className="page-header"><div><p className="page-label">PDF page {page.pdfPage} · Module {page.module}</p><h2><a className="page-title-link" href={pagePath(page)} onClick={(event) => { event.preventDefault(); navigate(pagePath(page)); }}>{page.title}</a></h2><p className="page-subtitle">{page.location} · {page.mileage}</p></div><a className="route-badge" href={lorPath(page.region, page.lOR)} onClick={(event) => { event.preventDefault(); navigate(lorPath(page.region, page.lOR)); }}><span>LOR</span><strong>{page.lOR}</strong></a></header>
-    <label className="edition-selector">Edition <select value={page.edition} onChange={(event) => { const url = new URL(window.location.href); if (event.target.value === editionsForRegion(page.region)[0].id) url.searchParams.delete("edition"); else url.searchParams.set("edition", event.target.value); window.location.assign(url.pathname + url.search + url.hash); }}>{editionsForRegion(page.region).map((edition, index) => <option key={edition.id} value={edition.id}>{edition.label}{index === 0 ? " (latest)" : ""}</option>)}</select></label>
+    <PageEditions page={page} />
     <dl className="facts"><div><dt>Sequence</dt><dd>{page.sequence}</dd></div><div><dt>ELR</dt><dd>{page.elr}</dd></div><div><dt>Route</dt><dd>{page.route}</dd></div>{["scotland", "western-wales", "ksw", "lnw-north", "lnw-south", "lne"].includes(page.region) && <div><dt>Route availability</dt><dd>{page.routeAvailability.length ? page.routeAvailability.map((value) => `RA ${value}`).join(" / ") : "Not published"}</dd></div>}<div><dt>Last updated</dt><dd>{page.lastUpdated}</dd></div></dl>
     <a className="report-issue-link" href={issueHref} target="_blank" rel="noreferrer">Something wrong? Report it on GitHub <span aria-hidden="true">↗</span></a>
     <nav className="sequence-nav" aria-label={`${page.lOR} sequence navigation`}>
@@ -246,7 +268,10 @@ function EditionApp() {
   }, []);
   const available = route.region ? editionsForRegion(route.region) : editions;
   if (route.edition && !available.some(item => item.id === route.edition)) {
-    return <main className="container">Edition unavailable. <a href="/">Browse latest editions</a></main>;
+    return <main className="container">
+      <p>Edition unavailable. <a href={window.location.pathname}>Browse latest editions</a></p>
+      {route.sequence && <PageEditions page={route} />}
+    </main>;
   }
   return <App key={route.edition || "latest"} route={route} />;
 }

@@ -87,11 +87,20 @@ function clearanceForPage(segments, page, pages) {
   });
 }
 
+function pageModule(edition, region, lOR, sequence) {
+  const modules = edition === baselineEdition ? pageModules : editionPages;
+  return modules[`${editionRoot(edition)}/data/${region}/${lOR}/${sequence}.js`];
+}
+
+export function editionsForPage({ region, lOR, sequence }) {
+  return editionsForRegion(region).filter(({ id }) => pageModule(id, region, lOR, sequence));
+}
+
 export async function loadPage({ region, lOR, sequence, edition: requestedEdition }) {
   const available = editionsForRegion(region);
   const edition = requestedEdition || available[0]?.id;
   if (!available.some((item) => item.id === edition)) return undefined;
-  const module = edition === baselineEdition ? pageModules[`./data/${region}/${lOR}/${sequence}.js`] : editionPages[`./edition-data/${edition}/data/${region}/${lOR}/${sequence}.js`];
+  const module = pageModule(edition, region, lOR, sequence);
   if (!module) return undefined;
   const page = (await module()).default;
   const pages = await lorPages(region, lOR, edition);

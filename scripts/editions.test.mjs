@@ -40,8 +40,11 @@ test("partial publication isolates search, map records, clearance and operations
   }
   const server = await createServer({ root, server: { middlewareMode: true, hmr: false, ws: false, watch: null }, configFile: false });
   t.after(() => server.close());
-  const { loadPage } = await server.ssrLoadModule("/src/pages.js");
+  const { loadPage, editionsForPage } = await server.ssrLoadModule("/src/pages.js");
   const route = { region: "a", lOR: "AA001", sequence: "001" };
+  assert.deepEqual(editionsForPage(route).map(item => item.id), ["2026-12", "2026-09"]);
+  assert.deepEqual(editionsForPage({ ...route, region: "b" }).map(item => item.id), ["2026-09"]);
+  assert.deepEqual(editionsForPage({ ...route, sequence: "999" }), []);
   for (const [edition, name] of [[undefined,"new"], ["2026-09","old"]]) {
     const page = await loadPage({ ...route, edition });
     assert.equal(page.location, name + " Station");
