@@ -9,7 +9,7 @@ export default {
   title: "Glasgow Central to Stranraer",
   elr: "STR1 / STR2",
   route: "Scotland",
-  lastUpdated: "30/01/2016",
+  lastUpdated: "04/03/2017",
   location: "Girvan – Girvan SB",
   mileage: "61m 50ch to 1m 59ch",
   locations: ["Girvan 0m15ch", "Girvan SB 0m18ch"],

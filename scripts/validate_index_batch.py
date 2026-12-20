@@ -65,6 +65,7 @@ def main() -> int:
         help="Region slug under src/data and src/assets (default: scotland)",
     )
     parser.add_argument("--project", type=Path, default=Path("."))
+    parser.add_argument("--edition", help="Quarterly snapshot under src/edition-data, e.g. 2026-12")
     parser.add_argument("--headers", type=Path, help="Validate a header-only JSON inventory instead of map records")
     args = parser.parse_args()
     if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", args.region):
@@ -78,8 +79,22 @@ def main() -> int:
 
     records: dict[int, Path] = {}
     errors: list[str] = []
-    data_root = args.project / "src/data" / args.region
-    asset_root = (args.project / "src/assets" / args.region).resolve()
+    root = args.project / "src"
+    if args.edition:
+        if not re.fullmatch(r"\d{4}-(03|06|09|12)", args.edition):
+            parser.error("Expected a quarterly edition in YYYY-MM format")
+        root = root / "edition-data" / args.edition
+        review_path = root / "review" / f"{args.region}.json"
+        if review_path.is_file():
+            review = json.loads(review_path.read_text(encoding="utf-8"))
+            if review["edition"] != args.edition:
+                parser.error("Review log edition does not match the snapshot")
+            reviewed_skips = expected.intersection(map(int, review["excluded"]))
+            if args.skips and skips != reviewed_skips:
+                parser.error("Explicit skips disagree with the edition review log")
+            skips = reviewed_skips
+    data_root = root / "data" / args.region
+    asset_root = (root / "assets" / args.region).resolve()
     if not data_root.is_dir() and expected - skips:
         parser.error(f"Region data directory not found: {data_root}")
     for record in data_root.glob("**/[0-9][0-9][0-9].js") if data_root.is_dir() else []:
@@ -105,6 +120,8 @@ def main() -> int:
             crop = (record.parent / image.group(1)).resolve()
             if not crop.is_relative_to(asset_root):
                 errors.append(f"PDF page {page}: crop is outside region assets: {crop}")
+            elif args.edition and crop != asset_root / record.relative_to(data_root).with_suffix(".png"):
+                errors.append(f"PDF page {page}: crop does not match its LOR/SEQ path")
             elif not crop.is_file():
                 errors.append(f"PDF page {page}: missing crop {crop}")
         if not re.search(r"\btranscription:\s*[\"']", source):

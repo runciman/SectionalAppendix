@@ -1,8 +1,8 @@
 const pageModules = import.meta.glob("./data/**/*.js");
-import { baselineEdition, editionsForRegion } from "./editions";
+import { baselineEdition, editionsForRegion, editionRoot } from "./editions";
 const editionPages = import.meta.glob("./edition-data/*/data/**/*.js");
-const editionClearance = import.meta.glob("./edition-data/*/route-clearance/*.js");
-const editionOperations = import.meta.glob("./edition-data/*/operational-info/*.js");
+const clearanceModules = import.meta.glob(["./route-clearance/*.js", "./edition-data/*/route-clearance/*.js"]);
+const operationModules = import.meta.glob(["./operational-info/*.js", "./edition-data/*/operational-info/*.js"]);
 const lorPagesCache = new Map();
 
 const normaliseLocation = (value) => value
@@ -95,30 +95,13 @@ export async function loadPage({ region, lOR, sequence, edition: requestedEditio
   if (!module) return undefined;
   const page = (await module()).default;
   const pages = await lorPages(region, lOR, edition);
-  const allRouteClearance = edition !== baselineEdition ? ((await editionClearance[`./edition-data/${edition}/route-clearance/${region}.js`]?.())?.default[lOR] || []) : region === "scotland"
-    ? ((await import("./route-clearance/scotland")).default[lOR] || [])
-    : region === "western-wales"
-      ? ((await import("./route-clearance/western-wales")).default[lOR] || [])
-      : region === "ksw"
-        ? ((await import("./route-clearance/ksw")).default[lOR] || [])
-        : region === "lnw-north"
-          ? ((await import("./route-clearance/lnw-north")).default[lOR] || [])
-          : region === "lnw-south"
-            ? ((await import("./route-clearance/lnw-south")).default[lOR] || [])
-            : region === "lne"
-              ? ((await import("./route-clearance/lne")).default[lOR] || [])
-      : [];
-  const routeClearance = clearanceForPage(allRouteClearance, page, pages);
-  const operationalModule = region === "scotland" ? "scotland"
-    : region === "anglia" ? "anglia"
-      : region === "western-wales" ? "western-wales"
-        : region === "ksw" ? "ksw"
-          : region === "lnw-north" ? "lnw-north"
-            : region === "lnw-south" ? "lnw-south"
-              : region === "lne" ? "lne" : undefined;
-  const operationalInformation = edition !== baselineEdition ? ((await editionOperations[`./edition-data/${edition}/operational-info/${region}.js`]?.())?.default[lOR] || []) : operationalModule
-    ? ((await import(`./operational-info/${operationalModule}.js`)).default[lOR] || [])
-    : [];
+  const root = editionRoot(edition);
+  const [clearance, operations] = await Promise.all([
+    clearanceModules[`${root}/route-clearance/${region}.js`]?.(),
+    operationModules[`${root}/operational-info/${region}.js`]?.(),
+  ]);
+  const routeClearance = clearanceForPage(clearance?.default[lOR] || [], page, pages);
+  const operationalInformation = operations?.default[lOR] || [];
   return {
     ...page,
     region,

@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
 import * as Swetrix from "swetrix";
 import { loadPage } from "./pages";
-import { editionsForRegion } from "./editions";
+import { editions, editionsForRegion } from "./editions";
 import "./styles.css";
 
 Swetrix.init("A22q3Hfb1XCa", {
@@ -11,9 +11,11 @@ Swetrix.init("A22q3Hfb1XCa", {
 Swetrix.trackViews();
 
 const SearchIcon = () => <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 21-4.35-4.35m2.35-5.15a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0Z" /></svg>;
-const regionPath = (region) => `/${region}`;
-const lorPath = (region, lOR) => `${regionPath(region)}/${lOR}`;
-const pagePath = (page) => `${lorPath(page.region, page.lOR)}/${page.sequence}`;
+const selectedEdition = () => new URLSearchParams(window.location.search).get("edition");
+const editionPath = (path) => selectedEdition() ? `${path}?edition=${encodeURIComponent(selectedEdition())}` : path;
+const regionPath = (region) => editionPath(`/${region}`);
+const lorPath = (region, lOR) => editionPath(`/${region}/${lOR}`);
+const pagePath = ({ region, lOR, sequence }) => editionPath(`/${region}/${lOR}/${sequence}`);
 const collectionKey = (region, lOR) => `${region}:${lOR}`;
 const pageKey = (page) => `${collectionKey(page.region, page.lOR)}:${page.sequence}`;
 const pageAnchor = (page) => `page-${page.region}-${page.lOR}-${page.sequence}`;
@@ -29,8 +31,8 @@ const buildCommitUrl = buildCommit === "unknown" ? undefined : `https://github.c
 
 function readRoute() {
   const [region, rawLOR, rawSequence, ...extra] = window.location.pathname.split("/").filter(Boolean);
-  if (!region || extra.length) return {};
-  return { region, lOR: rawLOR?.toUpperCase(), sequence: rawSequence?.padStart(3, "0"), edition: new URLSearchParams(window.location.search).get("edition") };
+  if (!region || extra.length) return { edition: selectedEdition() };
+  return { region, lOR: rawLOR?.toUpperCase(), sequence: rawSequence?.padStart(3, "0"), edition: selectedEdition() };
 }
 
 function navigate(path) {
@@ -39,9 +41,8 @@ function navigate(path) {
   window.scrollTo({ top: 0 });
 }
 
-function App() {
+function App({ route }) {
   const [query, setQuery] = useState("");
-  const [route, setRoute] = useState(readRoute);
   const [pages, setPages] = useState([]);
   const [resultIds, setResultIds] = useState([]);
   const [searchPage, setSearchPage] = useState(0);
@@ -50,8 +51,23 @@ function App() {
   const [searchReady, setSearchReady] = useState(false);
   const worker = useRef();
   const hasSearch = query.trim().length > 0;
-  useEffect(() => { const edition = route.edition; const valid = !edition || editionsForRegion(route.region).some((item) => item.id === edition); if (!valid) { setPages([]); return; } const manifest = edition ? `pages-manifest-${edition}.json` : "pages-manifest.json"; fetch(`${import.meta.env.BASE_URL}${manifest}`).then((response) => response.json()).then(setPages); setDetails(new Map()); }, [route.edition, route.region]);
-  useEffect(() => { const instance = worker.current = new Worker(new URL("./search-worker.js", import.meta.url), { type: "module" }); instance.postMessage({ type: "initialise", url: `${import.meta.env.BASE_URL}search-index.json` }); instance.onmessage = ({ data }) => { if (data.type === "ready") setSearchReady(true); if (data.type === "results") { setResultIds(data.ids); setSearchTotal(data.total); } }; return () => instance.terminate(); }, []);
+  const suffix = route.edition ? `-${route.edition}` : "";
+  useEffect(() => {
+    const controller = new AbortController();
+    fetch(`${import.meta.env.BASE_URL}pages-manifest${suffix}.json`, { signal: controller.signal })
+      .then(response => response.json()).then(setPages)
+      .catch(error => { if (error.name !== "AbortError") console.error(error); });
+    return () => controller.abort();
+  }, [suffix]);
+  useEffect(() => {
+    const instance = worker.current = new Worker(new URL("./search-worker.js", import.meta.url), { type: "module" });
+    instance.postMessage({ type: "initialise", url: `${import.meta.env.BASE_URL}search-index${suffix}.json` });
+    instance.onmessage = ({ data }) => {
+      if (data.type === "ready") setSearchReady(true);
+      if (data.type === "results") { setResultIds(data.ids); setSearchTotal(data.total); }
+    };
+    return () => instance.terminate();
+  }, [suffix]);
   useEffect(() => { if (searchReady) worker.current?.postMessage({ type: "search", query, page: searchPage, requestId: `${query}:${searchPage}` }); }, [query, searchPage, searchReady]);
   const pageById = useMemo(() => new Map(pages.map((page) => [pageKey(page), page])), [pages]);
   const results = resultIds.map((id) => pageById.get(id.replaceAll(":", ":"))).filter(Boolean);
@@ -76,7 +92,6 @@ function App() {
 
   useEffect(() => {
     const onPopState = (event) => {
-      setRoute(readRoute());
       setQuery(event.state?.searchQuery ?? "");
       setSearchPage(event.state?.searchPage ?? 0);
     };
@@ -87,7 +102,7 @@ function App() {
   const routeIsLive = liveRegions.has(route.region);
   const routePages = route.lOR ? sequenceGroups.get(collectionKey(route.region, route.lOR)) : undefined;
   const selectedPage = routePages?.find((page) => page.sequence === route.sequence);
-  useEffect(() => { let cancelled = false; const wanted = hasSearch ? [] : (routePages || (selectedPage ? [selectedPage] : [])); Promise.all(wanted.filter((page) => !details.has(pageKey(page))).map(async (page) => [pageKey(page), await loadPage({ ...page, edition: route.edition })])).then((loaded) => { if (!cancelled && loaded.length) setDetails((current) => new Map([...current, ...loaded])); }); return () => { cancelled = true; }; }, [route.region, route.lOR, route.sequence, route.edition, pages]);
+  useEffect(() => { let cancelled = false; const wanted = route.sequence ? (selectedPage ? [selectedPage] : []) : (routePages || []); Promise.all(wanted.filter((page) => !details.has(pageKey(page))).map(async (page) => [pageKey(page), await loadPage({ ...page, edition: route.edition })])).then((loaded) => { if (!cancelled && loaded.length) setDetails((current) => new Map([...current, ...loaded])); }); return () => { cancelled = true; }; }, [route.region, route.lOR, route.sequence, route.edition, pages]);
   const showLOR = routeIsLive && route.lOR && !route.sequence && routePages;
   const regionPages = routeIsLive ? pages.filter((page) => page.region === route.region) : [];
   const lorIndex = [...new Set(regionPages.map((page) => page.lOR))].map((lOR) => {
@@ -98,8 +113,17 @@ function App() {
   return <main>
     <section className="hero"><div className="container">
       <p className="eyebrow">Great Britain Railway Network</p>
-      <h1><a className="home-link" href="/" onClick={(event) => { event.preventDefault(); navigate("/"); }}>Sectional Appendix</a></h1>
+      <h1><a className="home-link" href={editionPath("/")} onClick={(event) => { event.preventDefault(); navigate(editionPath("/")); }}>Sectional Appendix</a></h1>
       <p className="intro">Searchable operational reference for indexed Sectional Appendix pages.</p>
+      {(editions.length > 1 || route.edition) && (!route.lOR || hasSearch) && <label className="edition-selector">Edition <select value={route.edition || ""} onChange={event => {
+        const url = new URL(window.location.href);
+        if (event.target.value) url.searchParams.set("edition", event.target.value);
+        else url.searchParams.delete("edition");
+        window.location.assign(url);
+      }}>
+        <option value="">Latest by region</option>
+        {(route.region ? editionsForRegion(route.region) : editions).map(item => <option key={item.id} value={item.id}>{item.label}</option>)}
+      </select></label>}
       <label className="search" htmlFor="appendix-search"><SearchIcon /><input id="appendix-search" type="search" aria-label="Search the sectional appendix" value={query} onChange={(event) => { setQuery(event.target.value); setSearchPage(0); }} placeholder="Search locations, routes, signalling, speeds…" autoComplete="off" />{query && <button type="button" onClick={() => { setQuery(""); setSearchPage(0); }}>Clear</button>}</label>
     </div></section>
 
@@ -108,6 +132,8 @@ function App() {
       <div className="region-heading"><p className="eyebrow">{regionNames.get(route.region) || route.region}</p><h2>Indexed LORs</h2><p>Browse the available line-of-route collections and their sequence entries.</p></div>
       <div className="lor-index">{lorIndex.map(({ lOR, pages, name }) => <a key={lOR} href={lorPath(route.region, lOR)} onClick={(event) => { event.preventDefault(); navigate(lorPath(route.region, lOR)); }}><span className="lor-code">{lOR}</span><strong>{name}</strong><small>{pages.length} indexed {pages.length === 1 ? "entry" : "entries"} <span aria-hidden="true">→</span></small></a>)}</div>
     </section>}
+    {pages.length > 0 && route.lOR && (!routePages || (route.sequence && !selectedPage)) && !hasSearch &&
+      <section className="content container">This entry is unavailable in this edition. <a href={regionPath(route.region)}>Browse this region</a></section>}
     {selectedPage && !hasSearch && details.get(pageKey(selectedPage)) && <section className="content container"><PageDetail page={details.get(pageKey(selectedPage))} previous={routePages[routePages.indexOf(selectedPage) - 1]} next={routePages[routePages.indexOf(selectedPage) + 1]} connectionTargets={connectionTargets} connectionLORs={connectionLORs} /></section>}
     {showLOR && !hasSearch && <section className="content container">
       <div className="result-summary"><p>{route.lOR} sequence entries</p><span>{routePages.length} indexed {routePages.length === 1 ? "page" : "pages"}</span></div>
@@ -126,8 +152,7 @@ function RegionIndex({ liveRegions }) {
 }
 
 function PageDetail({ page, previous, next, connectionTargets, connectionLORs, inCollection = false }) {
-  const editionQuery = page.edition !== editionsForRegion(page.region)[0]?.id ? `?edition=${encodeURIComponent(page.edition)}` : "";
-  const sequenceHref = (target) => inCollection ? `#${pageAnchor(target)}` : `${pagePath(target)}${editionQuery}`;
+  const sequenceHref = (target) => inCollection ? `#${pageAnchor(target)}` : pagePath(target);
   const issueTitle = `${page.lOR} SEQ ${page.sequence} — ${page.title}`;
   const issueHref = `https://github.com/runciman/SectionalAppendix/issues/new?title=${encodeURIComponent(issueTitle)}`;
   const followSequence = (event, target) => {
@@ -170,6 +195,7 @@ const loadingGaugeMeanings = { Y: "Valid", N: "Invalid", R: "Valid with restrict
 function RouteClearance({ segments, region }) {
   const routes = new Map();
   for (const segment of segments) {
+    if (segment.category === "Locomotive gauge") continue;
     const route = routes.get(segment.scope) || { scope: segment.scope, categories: new Map() };
     const category = route.categories.get(segment.category) || { name: segment.category, clearances: [], notes: [], routeAvailability: [] };
     category.clearances.push(...segment.clearances);
@@ -181,8 +207,9 @@ function RouteClearance({ segments, region }) {
     route.categories.set(segment.category, category);
     routes.set(segment.scope, route);
   }
+  if (!routes.size) return null;
   const clearanceTitle = "Route clearance";
-  return <details className="route-clearance"><summary><span><span className="section-label">{clearanceTitle}</span></span><span className="textual-details-toggle">Show</span></summary><div className="route-clearance-body"><p className="route-clearance-intro">Clearance data is taken from Route Clearance tables D1-D5. <b>N</b> means no published clearance; restriction codes retain their source Notes-column text.</p>{[...routes.values()].map((route) => <article className="clearance-segment" key={route.scope}><header><h3>{route.scope}</h3></header>{[...route.categories.values()].filter((category) => category.name !== "Locomotive gauge").map((category) => <section className="clearance-category" key={category.name}><div className="clearance-category-heading"><h4>{category.name}</h4>{category.routeAvailability.map((availability) => <div className="route-availability" key={availability.key}><span>Route availability</span><strong>RA {availability.value}</strong>{availability.restrictions.map(({ code, note }) => <em key={code}>{code}{note ? `: ${note}` : ""}</em>)}</div>)}</div><ul className="clearance-statuses">{category.clearances.map((clearance, index) => { const hasDisplayedNote = clearance.restrictions.some((code) => clearance.restrictionNotes[code]) || (clearance.restrictions.length > 0 && category.notes.length > 0); const meaning = category.name === "Loading gauge" && clearance.raw.includes("*") ? "Valid; W6A lower-gauge restrictions apply" : category.name === "Loading gauge" ? loadingGaugeMeanings[clearance.status] || loadingGaugeMeanings[clearance.status[0]] : clearanceMeanings[clearance.status]; return <li key={`${clearance.type}-${index}`} className={`clearance-status clearance-${clearance.status.toLowerCase().replace(/[^a-z0-9]/g, "")}`}><span className="clearance-type">{category.name === "Locomotives" ? `Class ${clearance.type}` : category.name === "Loading gauge" ? `Loading gauge ${clearance.type}` : clearance.type}</span><strong>{clearance.raw}</strong>{!hasDisplayedNote && <span>{meaning || "Restricted"}</span>}{clearance.restrictions.map((code) => <em key={code}>{code}{clearance.restrictionNotes[code] ? `: ${clearance.restrictionNotes[code]}` : ""}</em>)}</li>; })}</ul>{category.notes.map((note) => <p className="clearance-notes" key={note}><b>Notes:</b> {note}</p>)}</section>)}</article>)}</div></details>;
+  return <details className="route-clearance"><summary><span><span className="section-label">{clearanceTitle}</span></span><span className="textual-details-toggle">Show</span></summary><div className="route-clearance-body"><p className="route-clearance-intro">Clearance data is taken from Route Clearance tables D1-D5. <b>N</b> means no published clearance; restriction codes retain their source Notes-column text.</p>{[...routes.values()].map((route) => <article className="clearance-segment" key={route.scope}><header><h3>{route.scope}</h3></header>{[...route.categories.values()].map((category) => <section className="clearance-category" key={category.name}><div className="clearance-category-heading"><h4>{category.name}</h4>{category.routeAvailability.map((availability) => <div className="route-availability" key={availability.key}><span>Route availability</span><strong>RA {availability.value}</strong>{availability.restrictions.map(({ code, note }) => <em key={code}>{code}{note ? `: ${note}` : ""}</em>)}</div>)}</div><ul className="clearance-statuses">{category.clearances.map((clearance, index) => { const hasDisplayedNote = clearance.restrictions.some((code) => clearance.restrictionNotes[code]) || (clearance.restrictions.length > 0 && category.notes.length > 0); const meaning = category.name === "Loading gauge" && clearance.raw.includes("*") ? "Valid; W6A lower-gauge restrictions apply" : category.name === "Loading gauge" ? loadingGaugeMeanings[clearance.status] || loadingGaugeMeanings[clearance.status[0]] : clearanceMeanings[clearance.status]; return <li key={`${clearance.type}-${index}`} className={`clearance-status clearance-${clearance.status.toLowerCase().replace(/[^a-z0-9]/g, "")}`}><span className="clearance-type">{category.name === "Locomotives" ? `Class ${clearance.type}` : category.name === "Loading gauge" ? `Loading gauge ${clearance.type}` : clearance.type}</span><strong>{clearance.raw}</strong>{!hasDisplayedNote && <span>{meaning || "Restricted"}</span>}{clearance.restrictions.map((code) => <em key={code}>{code}{clearance.restrictionNotes[code] ? `: ${clearance.restrictionNotes[code]}` : ""}</em>)}</li>; })}</ul>{category.notes.map((note) => <p className="clearance-notes" key={note}><b>Notes:</b> {note}</p>)}</section>)}</article>)}</div></details>;
 }
 
 function DetailList({ title, items = [], connectionTargets, connectionLORs, region }) {
@@ -210,4 +237,18 @@ function EmptyState({ query }) {
   return <div className="empty-state"><p className="page-label">No match</p><h2>No indexed page contains “{query}”.</h2><p>Try a location, route code, signalling term, or speed.</p></div>;
 }
 
-createRoot(document.getElementById("root")).render(<App />);
+function EditionApp() {
+  const [route, setRoute] = useState(readRoute);
+  useEffect(() => {
+    const update = () => setRoute(readRoute());
+    window.addEventListener("popstate", update);
+    return () => window.removeEventListener("popstate", update);
+  }, []);
+  const available = route.region ? editionsForRegion(route.region) : editions;
+  if (route.edition && !available.some(item => item.id === route.edition)) {
+    return <main className="container">Edition unavailable. <a href="/">Browse latest editions</a></main>;
+  }
+  return <App key={route.edition || "latest"} route={route} />;
+}
+
+createRoot(document.getElementById("root")).render(<EditionApp />);

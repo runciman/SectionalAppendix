@@ -9,7 +9,7 @@ export default {
   title: "Wemyss Bay Jn to Wemyss Bay",
   elr: "WYS",
   route: "Scotland",
-  lastUpdated: "30/05/2020",
+  lastUpdated: "30/05/2025",
   location: "IBM – Inverkip Tunnel",
   mileage: "5m 22ch to 8m 00ch",
   locations: ["IBM 5m22ch", "Dunrod Loop East End 6m09ch", "Dunrod LC (UWC) 6m18ch", "Dunrod Loop West End 6m31ch", "Inverkip 7m62ch", "Inverkip Tunnel 7m71ch–8m00ch"],

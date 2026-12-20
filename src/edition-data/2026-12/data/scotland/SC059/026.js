@@ -9,7 +9,7 @@ export default {
   title: "Glasgow Central to Stranraer",
   elr: "STR3 / STR4",
   route: "Scotland",
-  lastUpdated: "30/01/2016",
+  lastUpdated: "28/03/2019",
   location: "Little Genoch No2 LC (R/G) – Stranraer Yard GF",
   mileage: "48m 80ch to 53m 15ch",
   locations: ["Little Genoch No2 LC (R/G) 48m80ch", "Stranraer Yard GF 53m05ch"],

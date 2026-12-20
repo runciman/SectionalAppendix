@@ -3,3 +3,6 @@ dist/
 .DS_Store
 __pycache__/
 tmp/
+
+/public/pages-manifest-*.json
+/public/search-index-*.json

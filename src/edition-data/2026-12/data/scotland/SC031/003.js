@@ -9,7 +9,7 @@ export default {
   title: "Gretna Jn. to Glasgow Central (Via Kilmarnock)",
   elr: "GSW",
   route: "Scotland",
-  lastUpdated: "29/06/2013",
+  lastUpdated: "29/06/2023",
   location: "Annan – Annan SB",
   mileage: "107m 40ch to 102m 31ch",
   locations: ["Annan 107m21ch", "Annan SB 107m04ch"],
