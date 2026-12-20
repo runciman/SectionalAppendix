@@ -73,7 +73,7 @@ Tesseract. The Codex workspace already provides these dependencies; on another
 machine install them with your usual package manager, for example:
 
 ```bash
-python3 -m pip install pypdf Pillow
+python3 -m pip install pypdf Pillow numpy
 # macOS with Homebrew
 brew install poppler tesseract
 ```
@@ -117,3 +117,92 @@ Unqualified URLs use each region's newest publication. A URL such as
 `/scotland/SC001/001?edition=2026-09` pins navigation and search to that
 quarter. Only regions published for that quarter are included. Missing
 entries never fall back to a different edition.
+
+## Local OCR and quarterly map comparison
+
+Use Python 3.10+ with Pillow, NumPy and pypdf, plus Poppler's
+`pdftoppm` and Tesseract with English data on PATH. Run from the project
+root. This workflow stages map drafts separately from the website and the
+snapshot copier above. It never stages Git files, commits or deploys.
+
+For a quarterly update, supply the last **reviewed** regional edition.
+For an initial capture, omit `--previous`. Omit `--pages` to inventory
+the entire physical PDF, including exclusions.
+
+```sh
+python3 scripts/process_edition.py --region scotland --edition 2027-03 \
+  --previous 2026-12 --pdf "/path/to/Scotland Sectional Appendix March 2027.pdf" \
+  --pages 168-192 --jobs 4
+```
+
+The command prints its workspace under `tmp/edition-review/`. It processes up
+to 25 selected pages per queue and defaults to four local workers. Rerun the
+same command to resume. The PDF hash, OCR and comparison code, tool versions
+and edition pair identify the workspace. Keep the workspace until review is
+complete. Changing the PDF or tools can create a fresh workspace. Never
+transfer decisions from another PDF without reviewing the source again.
+
+### Review a batch
+
+1. Start with `queues/168-192.txt` or the corresponding JSON. Assign disjoint
+   page ranges to reviewers. Give them the queue, workspace path and review
+   rules. Have them save decisions locally and return only counts, uncertain
+   pages and blockers. One parent process should run the CLI per workspace.
+   `progress.json` tracks the current run and `reports/` retains batch summaries.
+2. Under each physical page number, inspect `preview.png`, the full
+   `page-*.png` render and `table.png` as applicable. Check `text.txt` for
+   text-heavy exclusions. Use `--force-render --pages N` for an ambiguous
+   text-heavy page. A failed table detection requires visual review. Resolve
+   missed tables with the existing manual crop workflow before publication.
+3. Read `source.json` for header confidence and reference context. Only open
+   `words.json` when needed for individual OCR boxes and column assignments.
+   Column boundaries and OCR are suggestions. Verify the full header,
+   diagram, speeds, remarks, connections and crop margins against the PDF.
+4. Copy `proposal.json` to `review.json` in that page's directory. The script
+   refreshes proposals and preserves reviews. Retain the source identifier.
+   Set `action` to `skip` or `uncertain` with a nonempty `reason`, or to
+   `map` with corrected `fields`. Record a genuinely blank ELR in
+   `blankElrReason`. Leave ambiguous dates for review. Set each flag in
+   `checks` to true only after its visual check, including the second
+   connection check. Resolve every OCR reference in `fields.connections`
+   or explain a confirmed false positive in `dismissed`, keyed by e.g.
+   `SC031/001`. Never rely on an empty candidate list as proof.
+5. Rerun with `--generate`. Pending or uncertain pages block their batch.
+   Each validated batch gets a separate draft project under `drafts/`
+   containing route-aligned JS and PNG files, exclusions and validation logs.
+   Follow the current `validatedDraft` path in the batch report. Older draft
+   folders are historical. The script runs the crop audit with `--fix` and
+   the batch validator. Inspect repaired crops and a sample of passing ones.
+6. Review and install the approved maps, crops and exclusions into the
+   matching quarterly snapshot using the publication procedure above.
+   Reconcile all pages in a full run to detect duplicate routes and removals.
+   Rerun the same command with `--generate --check-site` to check installed
+   routes, physical pages and crop hashes, run the edition validator, build
+   and check the diff. Verify the site in the browser and follow the normal
+   parent-owned commit gate. Supplementary tables use their separate builders.
+
+### Interpreting comparisons
+
+Only matching PNG bytes or exact decoded RGB pixels at the original dimensions
+allow a previous transcription to populate a proposal. Historical connections
+remain separate in `prior-connections.json`. Review them against the new source.
+All comparisons use the new edition's original crop for the draft.
+
+For differing images, inspect `comparison.json`, the highlighted
+`changes.png` and up to six `detail-*.png` pairs (previous on the left).
+When registration is required, `raw-delta.png` retains the unthresholded
+aligned differences. A low-contrast or alignment-only result may have no
+highlighted detail. Inspect both originals. A header candidate, minor change
+or low-contrast comparison can still contain an operational change. No
+classification approves a page. Removed routes are reported only after a
+complete reviewed inventory, or by comparing two existing snapshots.
+
+```sh
+python3 scripts/process_edition.py --region scotland --edition 2026-12 \
+  --previous 2026-09 --benchmark
+python3 -m unittest scripts.test_process_edition scripts.test_prepare_index_batch
+```
+
+The benchmark writes per-route results under the target region's workspace.
+It measures image matches and review categories. Actual model token use
+depends on the review material opened.
