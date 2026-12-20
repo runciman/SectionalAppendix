@@ -1,7 +1,7 @@
 {
   "source": "Scotland Sectional Appendix December 2026.pdf",
   "edition": "2026-12",
-  "throughPage": 925,
+  "throughPage": 950,
   "excluded": {
     "1": "SC1 general instructions, reference material or index",
     "2": "SC1 general instructions, reference material or index",
@@ -473,7 +473,9 @@
     "922": "List of module pages and dates",
     "923": "Table of contents",
     "924": "Module overview map",
-    "925": "Table of contents"
+    "925": "Table of contents",
+    "926": "Exceptionally poor rail adhesion table",
+    "927": "Table of contents"
   },
   "notes": {
     "215": "Source ELR blank. Withdrawn table.",
