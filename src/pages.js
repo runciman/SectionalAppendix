@@ -1,5 +1,5 @@
 const pageModules = import.meta.glob("./data/**/*.js");
-import { baselineEdition, editionsForRegion, editionRoot } from "./editions";
+import { baselineEdition, editionsForRegion, editionRoot, pageEditionOptions } from "./editions";
 const editionPages = import.meta.glob("./edition-data/*/data/**/*.js");
 const clearanceModules = import.meta.glob(["./route-clearance/*.js", "./edition-data/*/route-clearance/*.js"]);
 const operationModules = import.meta.glob(["./operational-info/*.js", "./edition-data/*/operational-info/*.js"]);
@@ -93,7 +93,8 @@ function pageModule(edition, region, lOR, sequence) {
 }
 
 export function editionsForPage({ region, lOR, sequence }) {
-  return editionsForRegion(region).filter(({ id }) => pageModule(id, region, lOR, sequence));
+  return pageEditionOptions(`${region}/${lOR}/${sequence}`, region,
+    id => pageModule(id, region, lOR, sequence));
 }
 
 export async function loadPage({ region, lOR, sequence, edition: requestedEdition }) {

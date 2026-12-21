@@ -5,7 +5,7 @@ import { mkdir, mkdtemp, readFile, writeFile, rm, copyFile } from "node:fs/promi
 import { join } from "node:path";
 import { tmpdir } from "node:os";
 import { createServer } from "vite";
-import { editionLabel, publicationList } from "../src/editions.js";
+import { editionLabel, publicationList, pageEditionOptions } from "../src/editions.js";
 
 test("quarterly publications sort across year boundaries", () => {
   assert.deepEqual(publicationList({ "2026-12": ["a"], "2027-03": ["a"] }).map(e => e.label),
@@ -72,4 +72,16 @@ test("December Scotland maps match the reviewed inventory and retain clearance a
       assert.ok(page.operationalInformation.length);
     }
   }
+});
+
+test("page picker distinguishes removals from pending regions and new pages", () => {
+  const septemberOnly = id => id === "2026-09";
+  const options = (path, hasPage = septemberOnly) =>
+    pageEditionOptions(path, path.split("/")[0], hasPage).map(e => [e.id, !!e.removed]);
+  const removed = [["2026-12", true], ["2026-09", false]];
+  assert.deepEqual(options("lne/LN850/001"), removed);
+  assert.deepEqual(options("lne/LN852/001"), [["2026-09", false]]);
+  assert.deepEqual(options("scotland/SC001/001"), removed);
+  assert.deepEqual(options("scotland/SC001/002", id => id === "2026-12"), [["2026-12", false]]);
+  assert.deepEqual(options("scotland/SC001/003", () => false), []);
 });

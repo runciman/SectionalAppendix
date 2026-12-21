@@ -24,4 +24,23 @@ export const editions = publicationList({
   [baselineEdition]: ["scotland", "western-wales", "ksw", "lnw-north", "lnw-south", "lne", "anglia"],
 });
 export const editionsForRegion = (region) => editions.filter(edition => edition.regions.includes(region));
+
+// Reviewed omissions can be known before the whole regional edition goes live.
+// LN850 is missing from December's maps despite its contents entry (PDF p754).
+const removedPages = {
+  "2026-12": new Set(["lne/LN850/001"]),
+};
+
+export function pageEditionOptions(path, region, hasPage) {
+  const options = [];
+  for (const edition of editions.slice().reverse()) {
+    const published = edition.regions.includes(region);
+    if (published && hasPage(edition.id)) {
+      options.push(edition);
+    } else if (options.length && (published || removedPages[edition.id]?.has(path))) {
+      options.push({ ...edition, removed: true });
+    }
+  }
+  return options.reverse();
+}
 export const editionRoot = id => id === baselineEdition ? "." : `./edition-data/${id}`;

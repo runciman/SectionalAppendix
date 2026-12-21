@@ -155,7 +155,7 @@ function PageEditions({ page }) {
   const { region, lOR, sequence, edition } = page;
   const available = editionsForPage(page);
   if (!available.length) return null;
-  const latest = editionsForRegion(region)[0].id;
+  const latest = available[0].id;
   const current = available.some(item => item.id === edition) ? edition : "";
   return <label className="edition-selector page-editions">
     Edition
@@ -166,8 +166,10 @@ function PageEditions({ page }) {
       onChange={event => navigate(`/${region}/${lOR}/${sequence}?edition=${event.target.value}`)}
     >
       {!current && <option value="" disabled>Choose an edition</option>}
-      {available.map(({ id, label }) =>
-        <option key={id} value={id}>{label}{id === latest ? " (latest)" : ""}</option>
+      {available.map(({ id, label, removed }) =>
+        <option key={id} value={id} disabled={removed}>
+          {label}{removed ? " — Page removed" : id === latest ? " (latest)" : ""}
+        </option>
       )}
     </select>
   </label>;
