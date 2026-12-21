@@ -5,18 +5,18 @@ const page219 = {
   lOR: "EA1162",
   sequence: "005",
   elr: "BGK",
-  title: "Ely North Junction to Cambridge",
+  title: "Ely North Jn to Kings Lynn",
   route: "Anglia",
   lastUpdated: "04/10/2025",
   imageSrc: imageSrc,
   imageAlt: "Original source-PDF Table A extract for EA1162 sequence 005.",
-  location: "Ely North Junction to Cambridge",
+  location: "Ely North Jn to Kings Lynn",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Ely North Junction", "Cambridge"],
+  locations: ["Ely North Junction", "Kings Lynn"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "EA1162 sequence 005, Ely North Junction to Cambridge, physical PDF page 219. Ely North Junction to Cambridge. Mileages, signalling and speed restrictions are shown in the source table."
+  transcription: "EA1162 sequence 005, Ely North Jn to Kings Lynn, physical PDF page 219. Mileages, signalling and speed restrictions are shown in the source table."
 };
 
 export default page219;
