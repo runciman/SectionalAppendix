@@ -1,0 +1,20 @@
+import imageSrc from "../../../assets/ksw/SO520/017.png";
+
+export default {
+  imageSrc,
+  pdfPage: 496,
+  lOR: "SO520",
+  sequence: "017",
+  elr: "WPH2",
+  title: "Three Bridges to Portsmouth Harbour",
+  route: "Kent / Sussex",
+  lastUpdated: "25/07/2026",
+  imageAlt: "Original source-PDF table extract from December 2026, physical page 496, SO520 sequence 017.",
+  location: "Hilsea",
+  mileage: "Mileage is shown on the source diagram",
+  locations: ["Hilsea"],
+  connections: [],
+  signalling: ["Signalling details are shown on the source diagram"],
+  speeds: ["Running-line speed restrictions are shown on the source diagram"],
+  transcription: "SO520 sequence 017, Three Bridges to Portsmouth Harbour, physical PDF page 496. Hilsea. Mileages, signalling and speed restrictions are shown in the source table.",
+};

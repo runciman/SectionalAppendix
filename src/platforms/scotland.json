@@ -1,0 +1,35 @@
+{
+  "SC147/002": [
+    {"station": "Reston", "platform": "Platforms", "metres": 270}
+  ],
+  "SC177/002": [
+    {"station": "Cameron Bridge", "platform": "Platform 1 & 2", "metres": 200},
+    {"station": "Leven", "platform": "Platform 1 & 2", "metres": 205}
+  ],
+  "SC195/003": [
+    {"station": "Dyce", "platform": "Platform 1", "metres": 167, "yards": 182},
+    {"station": "Dyce", "platform": "Platform 2", "metres": 162, "yards": 177}
+  ],
+  "SC195/006": [
+    {"station": "Inverurie", "platform": "Platform 1", "metres": 182, "yards": 199},
+    {"station": "Inverurie", "platform": "Platform 2", "metres": 171, "yards": 187}
+  ],
+  "SC195/010": [
+    {"station": "Keith", "platform": "Platform", "metres": 180, "yards": 196}
+  ],
+  "SC195/012": [
+    {"station": "Elgin", "platform": "Platform 1", "metres": 160},
+    {"station": "Elgin", "platform": "Platform 2", "metres": 161}
+  ],
+  "SC195/014": [
+    {"station": "Forres", "platform": "Platform 1", "metres": 160},
+    {"station": "Forres", "platform": "Platform 2", "metres": 160}
+  ],
+  "SC195/015": [
+    {"station": "Nairn", "platform": "Platform 1", "metres": 354},
+    {"station": "Nairn", "platform": "Platform 2", "metres": 239}
+  ],
+  "SC195/016": [
+    {"station": "Inverness Airport", "platform": "Platforms 1 & 2", "metres": 160}
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "SO280/001": [
+    {"station": "Farringdon", "platform": "Platform 3", "metres": 269},
+    {"station": "Farringdon", "platform": "Platform 4", "metres": 269},
+    {"station": "City Thameslink", "platform": "Both", "metres": 275}
+  ],
+  "SO280/002": [
+    {"station": "Blackfriars", "platform": "Platform 1", "metres": 269},
+    {"station": "Blackfriars", "platform": "Platform 2", "metres": 282},
+    {"station": "Blackfriars", "platform": "Platform 3", "metres": 282},
+    {"station": "Blackfriars", "platform": "Platform 4", "metres": 284}
+  ],
+  "SO511/001": [
+    {"station": "Highbury & Islington", "platform": "Platform 1", "metres": 133, "yards": 145},
+    {"station": "Highbury & Islington", "platform": "Platform 2", "metres": 138, "yards": 151},
+    {"station": "Canonbury", "platform": "Platform 1", "metres": 126, "yards": 138},
+    {"station": "Canonbury", "platform": "Platform 2", "metres": 127, "yards": 139}
+  ],
+  "SO511/002": [
+    {"station": "Dalston Junction", "platform": "Platform 1", "metres": 95, "yards": 103},
+    {"station": "Dalston Junction", "platform": "Platform 2", "metres": 90, "yards": 98},
+    {"station": "Dalston Junction", "platform": "Platform 3", "metres": 89, "yards": 97},
+    {"station": "Dalston Junction", "platform": "Platform 4", "metres": 95, "yards": 103},
+    {"station": "Haggerston", "platform": "Platform 1", "metres": 93, "yards": 102},
+    {"station": "Haggerston", "platform": "Platform 2", "metres": 93, "yards": 102},
+    {"station": "Hoxton", "platform": "Platform 1", "metres": 92, "yards": 101},
+    {"station": "Hoxton", "platform": "Platform 2", "metres": 92, "yards": 101}
+  ],
+  "SO511/003": [
+    {"station": "Shoreditch High Street", "platform": "Platform 1", "metres": 101, "yards": 110},
+    {"station": "Shoreditch High Street", "platform": "Platform 2", "metres": 102, "yards": 112},
+    {"station": "Whitechapel", "platform": "Platform 5", "metres": 78.5, "yards": 86},
+    {"station": "Whitechapel", "platform": "Platform 6", "metres": 84, "yards": 92},
+    {"station": "Shadwell", "platform": "Platform 1", "metres": 95, "yards": 104},
+    {"station": "Shadwell", "platform": "Platform 2", "metres": 94, "yards": 103},
+    {"station": "Wapping", "platform": "Platform 1", "metres": 87, "yards": 95},
+    {"station": "Wapping", "platform": "Platform 2", "metres": 80, "yards": 87}
+  ],
+  "SO511/004": [
+    {"station": "Rotherhithe", "platform": "Platform 1", "metres": 73, "yards": 80},
+    {"station": "Rotherhithe", "platform": "Platform 2", "metres": 73, "yards": 80},
+    {"station": "Canada Water", "platform": "Platform 3", "metres": 91, "yards": 99},
+    {"station": "Canada Water", "platform": "Platform 4", "metres": 90, "yards": 99},
+    {"station": "Surrey Quays", "platform": "Platform 1", "metres": 103, "yards": 113},
+    {"station": "Surrey Quays", "platform": "Platform 2", "metres": 104, "yards": 114}
+  ],
+  "SO511/005": [
+    {"station": "New Cross", "platform": "Platform D", "metres": 101, "yards": 110},
+    {"station": "New Cross Gate", "platform": "Platform 1", "metres": 142, "yards": 155}
+  ],
+  "SW120/002": [
+    {"station": "Ash Vale", "platform": "Platform 1", "metres": 169, "yards": 184.8},
+    {"station": "Ash Vale", "platform": "Platform 2", "metres": 175, "yards": 191.4}
+  ],
+  "SW120/005": [
+    {"station": "Bentley (Hampshire)", "platform": "Platform 1", "metres": 125, "yards": 136.7},
+    {"station": "Bentley (Hampshire)", "platform": "Platform 2", "metres": 122, "yards": 133.4}
+  ],
+  "SW120/006": [
+    {"station": "Alton", "platform": "Platform 1", "metres": 167, "yards": 182.6},
+    {"station": "Alton", "platform": "Platform 2", "metres": 172, "yards": 188}
+  ],
+  "SW210/014": [
+    {"station": "Reading", "platform": "Platform 4", "metres": 268, "yards": 293},
+    {"station": "Reading", "platform": "Platform 5", "metres": 268, "yards": 293},
+    {"station": "Reading", "platform": "Platform 6", "metres": 268, "yards": 293}
+  ],
+  "SW260/002": [
+    {"station": "Frimley", "platform": "Platform 1", "metres": 92, "yards": 100.6},
+    {"station": "Frimley", "platform": "Platform 2", "metres": 92, "yards": 100.6}
+  ]
+}

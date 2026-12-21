@@ -1,6 +1,7 @@
 const pageModules = import.meta.glob("./data/**/*.js");
-import { baselineEdition, editionsForRegion, editionRoot, pageEditionOptions } from "./editions";
+import { baselineEdition, editionsForRegion, editionRoot, editionPagePath, pageEditionOptions } from "./editions";
 const editionPages = import.meta.glob("./edition-data/*/data/**/*.js");
+const platformModules = import.meta.glob(["./platforms/*.json", "./edition-data/*/platforms/*.json"]);
 const clearanceModules = import.meta.glob(["./route-clearance/*.js", "./edition-data/*/route-clearance/*.js"]);
 const operationModules = import.meta.glob(["./operational-info/*.js", "./edition-data/*/operational-info/*.js"]);
 const lorPagesCache = new Map();
@@ -92,9 +93,12 @@ function pageModule(edition, region, lOR, sequence) {
   return modules[`${editionRoot(edition)}/data/${region}/${lOR}/${sequence}.js`];
 }
 
-export function editionsForPage({ region, lOR, sequence }) {
-  return pageEditionOptions(`${region}/${lOR}/${sequence}`, region,
-    id => pageModule(id, region, lOR, sequence));
+export function editionsForPage({ region, lOR, sequence, edition }) {
+  const current = edition || editionsForRegion(region)[0]?.id;
+  const path = [region, lOR, sequence].join("/");
+  const pathFor = id => editionPagePath(path, current, id);
+  return pageEditionOptions(path, region, id => pageModule(id, ...pathFor(id).split("/")))
+    .map(option => ({ ...option, path: pathFor(option.id) }));
 }
 
 export async function loadPage({ region, lOR, sequence, edition: requestedEdition }) {
@@ -106,9 +110,10 @@ export async function loadPage({ region, lOR, sequence, edition: requestedEditio
   const page = (await module()).default;
   const pages = await lorPages(region, lOR, edition);
   const root = editionRoot(edition);
-  const [clearance, operations] = await Promise.all([
+  const [clearance, operations, platforms] = await Promise.all([
     clearanceModules[`${root}/route-clearance/${region}.js`]?.(),
     operationModules[`${root}/operational-info/${region}.js`]?.(),
+    platformModules[`${root}/platforms/${region}.json`]?.(),
   ]);
   const routeClearance = clearanceForPage(clearance?.default[lOR] || [], page, pages);
   const operationalInformation = operations?.default[lOR] || [];
@@ -118,6 +123,7 @@ export async function loadPage({ region, lOR, sequence, edition: requestedEditio
     edition,
     routeClearance,
     operationalInformation,
+    platforms: platforms?.default[`${lOR}/${sequence}`] ?? [],
     routeAvailability: [...new Set(routeClearance.map((segment) => segment.routeAvailability).filter(Boolean))],
   };
 }

@@ -1,0 +1,20 @@
+import imageSrc from "../../../assets/anglia/EA1010/001.png";
+
+export default {
+  imageSrc,
+  pdfPage: 110,
+  lOR: "EA1010",
+  sequence: "001",
+  elr: "LTN1 LVS",
+  title: "Liverpool Street to Seven Kings",
+  route: "Anglia",
+  lastUpdated: "23/07/2022",
+  imageAlt: "Original source-PDF table extract from December 2026, physical page 110, EA1010 sequence 001.",
+  location: "Liverpool Street to Seven Kings",
+  mileage: "Mileage is shown on the source diagram",
+  locations: ["Liverpool Street", "Seven Kings"],
+  connections: [],
+  signalling: ["Signalling details are shown on the source diagram"],
+  speeds: ["Running-line speed restrictions are shown on the source diagram"],
+  transcription: "EA1010 sequence 001, Liverpool Street to Seven Kings, physical PDF page 110. Liverpool Street to Seven Kings. Mileages, signalling and speed restrictions are shown in the source table.",
+};

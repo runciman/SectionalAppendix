@@ -1,0 +1,20 @@
+import imageSrc from "../../../assets/anglia/EA1530/005.png";
+
+export default {
+  imageSrc,
+  pdfPage: 348,
+  lOR: "EA1530",
+  sequence: "005",
+  elr: "CCH",
+  title: "Coldham Lane Junction to Haughley Junction",
+  route: "Anglia",
+  lastUpdated: "13/09/2024",
+  imageAlt: "Original source-PDF table extract from December 2026, physical page 348, EA1530 sequence 005.",
+  location: "Coldham Lane Junction to Haughley Junction",
+  mileage: "Mileage is shown on the source diagram",
+  locations: ["Coldham Lane Junction", "Haughley Junction"],
+  connections: [],
+  signalling: ["Signalling details are shown on the source diagram"],
+  speeds: ["Running-line speed restrictions are shown on the source diagram"],
+  transcription: "EA1530 sequence 005, Coldham Lane Junction to Haughley Junction, physical PDF page 348. Coldham Lane Junction to Haughley Junction. Mileages, signalling and speed restrictions are shown in the source table.",
+};

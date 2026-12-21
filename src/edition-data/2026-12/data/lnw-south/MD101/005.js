@@ -1,0 +1,20 @@
+import imageSrc from "../../../assets/lnw-south/MD101/005.png";
+
+export default {
+  imageSrc,
+  pdfPage: 125,
+  lOR: "MD101",
+  sequence: "005",
+  elr: "LEC1 WTS",
+  title: "Euston to Armitage Junction (Exclusive)",
+  route: "lnw-south",
+  lastUpdated: "17/01/2026",
+  imageAlt: "Original source-PDF table extract from December 2026, physical page 125, MD101 sequence 005.",
+  location: "Willesden North Jn / Harlesden Jn",
+  mileage: "Mileage is shown on the source diagram",
+  locations: ["Willesden North Jn / Harlesden Jn"],
+  connections: ["MD166 sequence 004", "MD155 sequence 002", "MD170 sequence 001", "MD137 sequence 001", "MD137 sequence 002", "MD166 sequence 005", "MD166 sequence 006"],
+  signalling: ["Signalling details are shown on the source diagram"],
+  speeds: ["Running-line speed restrictions are shown on the source diagram"],
+  transcription: "MD101 sequence 005, Euston to Armitage Junction (Exclusive), physical PDF page 125. Willesden North Jn / Harlesden Jn. Mileages, signalling and speed restrictions are shown in the source table.",
+};

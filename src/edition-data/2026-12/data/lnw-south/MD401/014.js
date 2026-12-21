@@ -1,0 +1,20 @@
+import imageSrc from "../../../assets/lnw-south/MD401/014.png";
+
+export default {
+  imageSrc,
+  pdfPage: 328,
+  lOR: "MD401",
+  sequence: "014",
+  elr: "DCL",
+  title: "Heyford to Bordesley Jn",
+  route: "Central",
+  lastUpdated: "24/10/2026",
+  imageAlt: "Original source-PDF table extract from December 2026, physical page 328, MD401 sequence 014.",
+  location: "Dorridge",
+  mileage: "Mileage is shown on the source diagram",
+  locations: ["Dorridge"],
+  connections: [],
+  signalling: ["Signalling details are shown on the source diagram"],
+  speeds: ["Running-line speed restrictions are shown on the source diagram"],
+  transcription: "MD401 sequence 014, Heyford to Bordesley Jn, physical PDF page 328. Dorridge. Mileages, signalling and speed restrictions are shown in the source table.",
+};

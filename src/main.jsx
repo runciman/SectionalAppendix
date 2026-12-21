@@ -32,7 +32,13 @@ const buildCommitUrl = buildCommit === "unknown" ? undefined : `https://github.c
 function readRoute() {
   const [region, rawLOR, rawSequence, ...extra] = window.location.pathname.split("/").filter(Boolean);
   if (!region || extra.length) return { edition: selectedEdition() };
-  return { region, lOR: rawLOR?.toUpperCase(), sequence: rawSequence?.padStart(3, "0"), edition: selectedEdition() };
+  const route = { region, lOR: rawLOR?.toUpperCase(), sequence: rawSequence?.padStart(3, "0"), edition: selectedEdition() };
+  // Let old direct links open the last available diagram with its removal notice.
+  if (!route.edition && route.sequence) {
+    const options = editionsForPage(route);
+    if (options[0]?.removed) route.edition = options.find(option => !option.removed)?.id;
+  }
+  return route;
 }
 
 function navigate(path) {
@@ -163,7 +169,10 @@ function PageEditions({ page }) {
       aria-label={`Edition for ${lOR} sequence ${sequence}`}
       value={current}
       disabled={available.length === 1 && !!current}
-      onChange={event => navigate(`/${region}/${lOR}/${sequence}?edition=${event.target.value}`)}
+      onChange={event => {
+        const target = available.find(item => item.id === event.target.value);
+        navigate(`/${target.path}?edition=${target.id}`);
+      }}
     >
       {!current && <option value="" disabled>Choose an edition</option>}
       {available.map(({ id, label, removed }) =>
@@ -173,6 +182,31 @@ function PageEditions({ page }) {
       )}
     </select>
   </label>;
+}
+
+function PlatformLengths({ rows }) {
+  const hasMetres = rows.some(row => row.metres != null);
+  const hasYards = rows.some(row => row.yards != null);
+  return <section className="platform-lengths">
+    <div className="operational-table-wrap">
+      <table>
+        <caption>Platform lengths</caption>
+        <thead><tr>
+          <th scope="col">Station</th><th scope="col">Platform</th>
+          {hasMetres && <th scope="col">Metres</th>}
+          {hasYards && <th scope="col">Yards</th>}
+        </tr></thead>
+        <tbody>{rows.map(({ station, platform, metres, yards }, index) =>
+          <tr key={index}>
+            <td>{station}</td><td>{platform}</td>
+            {hasMetres && <td>{metres ?? "—"}</td>}
+            {hasYards && <td>{yards ?? "—"}</td>}
+          </tr>
+        )}</tbody>
+      </table>
+    </div>
+    <p>Transcribed from this diagram. Some lengths may be missing. Check the original above for restrictions and notes.</p>
+  </section>;
 }
 
 function PageDetail({ page, previous, next, connectionTargets, connectionLORs, inCollection = false }) {
@@ -196,6 +230,7 @@ function PageDetail({ page, previous, next, connectionTargets, connectionLORs, i
       {next ? <a href={sequenceHref(next)} onClick={(event) => { followSequence(event, next); if (!inCollection) { event.preventDefault(); navigate(sequenceHref(next)); } }} className="next-link"><span>Next</span><strong>SEQ {next.sequence} · PDF page {next.pdfPage}</strong></a> : <span className="sequence-end sequence-end-right">End of {page.lOR}</span>}
     </nav>
     <section className="schematic-section" aria-label={`PDF page ${page.pdfPage} image extract`}><div className="schematic-heading"><div><p className="section-label">Page {page.pdfPage} extract</p><h3>Location, mileage & running lines</h3></div><p>Direct image crop from the source PDF.</p></div><figure className="pdf-extract"><img src={page.imageSrc} alt={page.imageAlt} /><figcaption>Source: Network Rail Sectional Appendix, PDF page {page.pdfPage}.</figcaption></figure></section>
+    {page.platforms?.length > 0 && <PlatformLengths rows={page.platforms} />}
     <section className="connections-section"><DetailList title="Connections" items={page.connections} connectionTargets={connectionTargets} connectionLORs={connectionLORs} region={page.region} /></section>
     {page.operationalInformation?.length > 0 && <OperationalInformation items={page.operationalInformation} />}
     {page.routeClearance?.length > 0 && <RouteClearance segments={page.routeClearance} region={page.region} />}
@@ -214,7 +249,7 @@ function OperationalInformation({ items }) {
 }
 
 const clearanceMeanings = { Y: "Permitted", N: "Not cleared", E: "ECS/transit: self-powered", EH: "ECS/transit: dead hauled", H: "Hauled", B: "Restricted possession/emergency use", T: "Tilt permitted" };
-const loadingGaugeMeanings = { Y: "Valid", N: "Invalid", R: "Valid with restrictions", S: "Specific traffic only", "*": "W6A lower-gauge restrictions apply" };
+const loadingGaugeMeanings = { unmarked: "No result shown", Y: "Valid", N: "Invalid", R: "Valid with restrictions", S: "Specific traffic only", "*": "W6A lower-gauge restrictions apply" };
 
 function RouteClearance({ segments, region }) {
   const routes = new Map();
@@ -233,7 +268,7 @@ function RouteClearance({ segments, region }) {
   }
   if (!routes.size) return null;
   const clearanceTitle = "Route clearance";
-  return <details className="route-clearance"><summary><span><span className="section-label">{clearanceTitle}</span></span><span className="textual-details-toggle">Show</span></summary><div className="route-clearance-body"><p className="route-clearance-intro">Clearance data is taken from Route Clearance tables D1-D5. <b>N</b> means no published clearance; restriction codes retain their source Notes-column text.</p>{[...routes.values()].map((route) => <article className="clearance-segment" key={route.scope}><header><h3>{route.scope}</h3></header>{[...route.categories.values()].map((category) => <section className="clearance-category" key={category.name}><div className="clearance-category-heading"><h4>{category.name}</h4>{category.routeAvailability.map((availability) => <div className="route-availability" key={availability.key}><span>Route availability</span><strong>RA {availability.value}</strong>{availability.restrictions.map(({ code, note }) => <em key={code}>{code}{note ? `: ${note}` : ""}</em>)}</div>)}</div><ul className="clearance-statuses">{category.clearances.map((clearance, index) => { const hasDisplayedNote = clearance.restrictions.some((code) => clearance.restrictionNotes[code]) || (clearance.restrictions.length > 0 && category.notes.length > 0); const meaning = category.name === "Loading gauge" && clearance.raw.includes("*") ? "Valid; W6A lower-gauge restrictions apply" : category.name === "Loading gauge" ? loadingGaugeMeanings[clearance.status] || loadingGaugeMeanings[clearance.status[0]] : clearanceMeanings[clearance.status]; return <li key={`${clearance.type}-${index}`} className={`clearance-status clearance-${clearance.status.toLowerCase().replace(/[^a-z0-9]/g, "")}`}><span className="clearance-type">{category.name === "Locomotives" ? `Class ${clearance.type}` : category.name === "Loading gauge" ? `Loading gauge ${clearance.type}` : clearance.type}</span><strong>{clearance.raw}</strong>{!hasDisplayedNote && <span>{meaning || "Restricted"}</span>}{clearance.restrictions.map((code) => <em key={code}>{code}{clearance.restrictionNotes[code] ? `: ${clearance.restrictionNotes[code]}` : ""}</em>)}</li>; })}</ul>{category.notes.map((note) => <p className="clearance-notes" key={note}><b>Notes:</b> {note}</p>)}</section>)}</article>)}</div></details>;
+  return <details className="route-clearance"><summary><span><span className="section-label">{clearanceTitle}</span></span><span className="textual-details-toggle">Show</span></summary><div className="route-clearance-body"><p className="route-clearance-intro">Clearance data is taken from Route Clearance tables D1-D5. <b>N</b> means no published clearance; restriction codes retain their source Notes-column text.</p>{[...routes.values()].map((route) => <article className="clearance-segment" key={route.scope}><header><h3>{route.scope}</h3></header>{[...route.categories.values()].map((category) => <section className="clearance-category" key={category.name}><div className="clearance-category-heading"><h4>{category.name}</h4>{category.routeAvailability.map((availability) => <div className="route-availability" key={availability.key}><span>Route availability</span><strong>RA {availability.value}</strong>{availability.restrictions.map(({ code, note }) => <em key={code}>{code}{note ? `: ${note}` : ""}</em>)}</div>)}</div><ul className="clearance-statuses">{category.clearances.map((clearance, index) => { const hasDisplayedNote = clearance.restrictions.some((code) => clearance.restrictionNotes[code]) || (clearance.restrictions.length > 0 && category.notes.length > 0); const meaning = category.name === "Loading gauge" && clearance.raw.includes("*") ? "Valid; W6A lower-gauge restrictions apply" : category.name === "Loading gauge" ? loadingGaugeMeanings[clearance.status] || loadingGaugeMeanings[clearance.status[0]] : clearanceMeanings[clearance.status]; return <li key={`${clearance.type}-${index}`} className={`clearance-status clearance-${clearance.status.toLowerCase().replace(/[^a-z0-9]/g, "")}`}><span className="clearance-type">{category.name === "Locomotives" ? `Class ${clearance.type}` : category.name === "Loading gauge" ? `Loading gauge ${clearance.type}` : clearance.type}</span><strong>{clearance.raw}</strong>{clearance.status !== "RA" && !hasDisplayedNote && <span>{meaning || "Restricted"}</span>}{clearance.restrictions.map((code) => <em key={code}>{code}{clearance.restrictionNotes[code] ? `: ${clearance.restrictionNotes[code]}` : ""}</em>)}</li>; })}</ul>{category.notes.map((note) => <p className="clearance-notes" key={note}><b>Notes:</b> {note}</p>)}</section>)}</article>)}</div></details>;
 }
 
 function DetailList({ title, items = [], connectionTargets, connectionLORs, region }) {

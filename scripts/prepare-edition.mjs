@@ -1,4 +1,4 @@
-import { cp } from "node:fs/promises";
+import { cp, readdir } from "node:fs/promises";
 import { join } from "node:path";
 import { editionLabel, editionRoot, editionsForRegion } from "../src/editions.js";
 
@@ -9,7 +9,10 @@ if (!previous || previous.id >= id) throw new Error("Supply a live region and a 
 const source = join("src", editionRoot(previous.id));
 const target = join("tmp", "edition-data", id);
 const paths = [`data/${region}`, `assets/${region}`, `operational-info/${region}.js`];
-if (region !== "anglia") paths.push(`route-clearance/${region}.js`);
+for (const [folder, extension] of [["route-clearance", "js"], ["platforms", "json"]]) {
+  const file = region + "." + extension;
+  if ((await readdir(join(source, folder))).includes(file)) paths.push(join(folder, file));
+}
 for (const path of paths) {
   await cp(join(source, path), join(target, path), { recursive: true, force: false, errorOnExist: true });
 }

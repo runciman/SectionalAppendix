@@ -98,7 +98,7 @@ def class_header_index(headers: list[str], fallback: int) -> int:
     )
 
 
-def main() -> None:
+def main(*, align_notes=False, single_note_pages=()) -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("pdf")
     parser.add_argument("--output", default="src/route-clearance/scotland.js")
@@ -145,17 +145,25 @@ def main() -> None:
                     active_ra_index = next((index for index, name in enumerate(headers) if re.match(r"RA(?:\s|$)", name)), ra_index)
                     if active_ra_index is not None:
                         class_start = active_ra_index + 1
-                classes = headers[class_start:-1]
+                # Anglia switches between four and twelve mileage cells. Its
+                # Notes column also sometimes spans two extraction cells.
+                notes_index = next((i for i, name in enumerate(headers) if name.lower().startswith("notes")), len(headers) - 1) if align_notes else len(headers) - 1
+                classes = headers[class_start:notes_index]
                 for row in data_rows:
-                    if not row or not re.fullmatch(r"(?:SC\d{3}|GW\d{3,4}|SO\d{3}|SW\d{3}|NW\d{3,4}|MD\d{3,4}|LN\d{3,4})", clean(row[0])):
+                    if not row or not re.fullmatch(r"(?:SC\d{3}|GW\d{3,4}|SO\d{3}|SW\d{3}|NW\d{3,4}|MD\d{3,4}|LN\d{3,4}|EA\d{3,4})", clean(row[0])):
                         continue
+                    if align_notes:
+                        width = 1 if page_number in single_note_pages else len(headers) - notes_index
+                        row = row[:-width] + [" ".join(filter(None, row[-width:]))]
+                        if ra_index is not None:
+                            active_ra_index = len(row) - len(classes) - 2
                     notes = clean(row[-1])
                     restrictions = note_map(notes)
                     values = []
                     # Continuation pages can restore a full mileage grid even
                     # when the carried header comes from a compact first page.
                     # Class/gauge values are immediately before Notes.
-                    row_class_start = max(class_start, len(row) - len(classes) - 1)
+                    row_class_start = max(2 if align_notes else class_start, len(row) - len(classes) - 1)
                     for name, cell in zip(classes, row[row_class_start:-1]):
                         parsed = status(cell)
                         # Locomotive Gauge tables can contain a published

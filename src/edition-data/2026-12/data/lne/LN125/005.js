@@ -1,0 +1,20 @@
+import imageSrc from "../../../assets/lne/LN125/005.png";
+
+export default {
+  imageSrc,
+  pdfPage: 247,
+  lOR: "LN125",
+  sequence: "005",
+  elr: "SBR",
+  title: "Hitchin, Cambridge Jn to Cambridge",
+  route: "lne",
+  lastUpdated: "12/11/2016",
+  imageAlt: "Original source-PDF table extract from December 2026, physical page 247, LN125 sequence 005.",
+  location: "Foxton / Shelford",
+  mileage: "Mileage is shown on the source diagram",
+  locations: ["Foxton / Shelford"],
+  connections: [],
+  signalling: ["Signalling details are shown on the source diagram"],
+  speeds: ["Running-line speed restrictions are shown on the source diagram"],
+  transcription: "LN125 sequence 005, Hitchin, Cambridge Jn to Cambridge, physical PDF page 247. Foxton / Shelford. Mileages, signalling and speed restrictions are shown in the source table.",
+};

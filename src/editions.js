@@ -20,16 +20,28 @@ export function publicationList(registry) {
 
 // Register only reviewed regional snapshots. Newest publication wins per region.
 export const editions = publicationList({
-  "2026-12": ["scotland"],
+  "2026-12": ["scotland", "western-wales", "ksw", "lnw-north", "lnw-south", "lne", "anglia"],
   [baselineEdition]: ["scotland", "western-wales", "ksw", "lnw-north", "lnw-south", "lne", "anglia"],
 });
 export const editionsForRegion = (region) => editions.filter(edition => edition.regions.includes(region));
 
-// Reviewed omissions can be known before the whole regional edition goes live.
-// LN850 is missing from December's maps despite its contents entry (PDF p754).
-const removedPages = {
-  "2026-12": new Set(["lne/LN850/001"]),
-};
+// The September index used different identifiers for these same diagrams.
+// Translate in both directions since NW6005/004 refers to two distinct pages.
+const correctedKeys = new Map([
+  ["lne/LN706/002", "lne/LN708/001"],
+  ["lnw-north/NW6003/009", "lnw-north/NW6004/001"],
+  ["lnw-north/NW6005/004", "lnw-north/NW6005/002"],
+  ["lnw-north/NW6005/005", "lnw-north/NW6005/003"],
+  ["lnw-north/NW6005/006", "lnw-north/NW6005/004"],
+]);
+const historicalKeys = new Map([...correctedKeys].map(([old, current]) => [current, old]));
+
+export function editionPagePath(path, from, to) {
+  if (from === to) return path;
+  if (from === baselineEdition) return correctedKeys.get(path) ?? path.replace("lne/LN320/", "lne/LN3201/");
+  if (to === baselineEdition) return historicalKeys.get(path) ?? path.replace("lne/LN3201/", "lne/LN320/");
+  return path;
+}
 
 export function pageEditionOptions(path, region, hasPage) {
   const options = [];
@@ -37,7 +49,7 @@ export function pageEditionOptions(path, region, hasPage) {
     const published = edition.regions.includes(region);
     if (published && hasPage(edition.id)) {
       options.push(edition);
-    } else if (options.length && (published || removedPages[edition.id]?.has(path))) {
+    } else if (options.length && published) {
       options.push({ ...edition, removed: true });
     }
   }

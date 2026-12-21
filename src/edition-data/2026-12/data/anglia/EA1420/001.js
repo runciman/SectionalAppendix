@@ -1,0 +1,20 @@
+import imageSrc from "../../../assets/anglia/EA1420/001.png";
+
+export default {
+  imageSrc,
+  pdfPage: 303,
+  lOR: "EA1420",
+  sequence: "001",
+  elr: "THN TLL",
+  title: "Thames Haven Junction to Thames Haven",
+  route: "Anglia",
+  lastUpdated: "30/07/2022",
+  imageAlt: "Original source-PDF table extract from December 2026, physical page 303, EA1420 sequence 001.",
+  location: "Thames Haven Junction to Thames Haven",
+  mileage: "Mileage is shown on the source diagram",
+  locations: ["Thames Haven Junction", "Thames Haven"],
+  connections: ["To/from referenced page — EA1390, sequence 009"],
+  signalling: ["Signalling details are shown on the source diagram"],
+  speeds: ["Running-line speed restrictions are shown on the source diagram"],
+  transcription: "EA1420 sequence 001, Thames Haven Junction to Thames Haven, physical PDF page 303. Thames Haven Junction to Thames Haven. Mileages, signalling and speed restrictions are shown in the source table.",
+};

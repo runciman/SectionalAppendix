@@ -1,0 +1,1184 @@
+{
+  "GW103/001": [
+    {"station": "Paddington", "platform": "Platform 1", "metres": 315, "yards": 344},
+    {"station": "Paddington", "platform": "Platform 2", "metres": 278, "yards": 304},
+    {"station": "Paddington", "platform": "Platform 3", "metres": 278, "yards": 304},
+    {"station": "Paddington", "platform": "Platform 4", "metres": 272, "yards": 297},
+    {"station": "Paddington", "platform": "Platform 5", "metres": 272, "yards": 297},
+    {"station": "Paddington", "platform": "Platform 6", "metres": 258, "yards": 282},
+    {"station": "Paddington", "platform": "Platform 7", "metres": 263, "yards": 287},
+    {"station": "Paddington", "platform": "Platform 8", "metres": 279, "yards": 305},
+    {"station": "Paddington", "platform": "Platform 9", "metres": 286, "yards": 312},
+    {"station": "Paddington", "platform": "Platform 10", "metres": 268, "yards": 293},
+    {"station": "Paddington", "platform": "Platform 11", "metres": 264, "yards": 289},
+    {"station": "Paddington", "platform": "Platform 12", "metres": 290, "yards": 317},
+    {"station": "Paddington", "platform": "Platform 14", "metres": 171, "yards": 187}
+  ],
+  "GW103/009": [
+    {"station": "Acton Main Line", "platform": "Up Main Platform (out of use)", "metres": 153, "yards": 167},
+    {"station": "Acton Main Line", "platform": "Down Relief Platform", "metres": 219, "yards": 239},
+    {"station": "Acton Main Line", "platform": "Up Relief Platform", "metres": 250, "yards": 273}
+  ],
+  "GW103/010": [
+    {"station": "Ealing Broadway", "platform": "Platform 1", "metres": 229, "yards": 250},
+    {"station": "Ealing Broadway", "platform": "Platform 2", "metres": 215, "yards": 235},
+    {"station": "Ealing Broadway", "platform": "Platform 3", "metres": 226, "yards": 247},
+    {"station": "Ealing Broadway", "platform": "Platform 4", "metres": 209, "yards": 228}
+  ],
+  "GW103/011": [
+    {"station": "West Ealing", "platform": "Platform 3", "metres": 205, "yards": 224},
+    {"station": "West Ealing", "platform": "Platform 4", "metres": 216, "yards": 236},
+    {"station": "West Ealing", "platform": "Bay Platform 5", "metres": 114, "yards": 124}
+  ],
+  "GW103/012": [
+    {"station": "Hanwell", "platform": "Down Platform", "metres": 144, "yards": 157},
+    {"station": "Hanwell", "platform": "Up Platform", "metres": 144, "yards": 157}
+  ],
+  "GW103/014": [
+    {"station": "Southall", "platform": "Platform 1", "metres": 211, "yards": 231},
+    {"station": "Southall", "platform": "Platform 2", "metres": 219, "yards": 239},
+    {"station": "Southall", "platform": "Platform 3", "metres": 216, "yards": 236},
+    {"station": "Southall", "platform": "Platform 4", "metres": 218, "yards": 238}
+  ],
+  "GW103/017": [
+    {"station": "Hayes And Harlington", "platform": "Platform 1", "metres": 205, "yards": 224},
+    {"station": "Hayes And Harlington", "platform": "Platform 2", "metres": 205, "yards": 224},
+    {"station": "Hayes And Harlington", "platform": "Platform 3", "metres": 227, "yards": 248},
+    {"station": "Hayes And Harlington", "platform": "Platform 4", "metres": 205, "yards": 224},
+    {"station": "Hayes And Harlington", "platform": "Platform 5", "metres": 203, "yards": 222}
+  ],
+  "GW103/020": [
+    {"station": "West Drayton", "platform": "Platform 1", "metres": 210, "yards": 229},
+    {"station": "West Drayton", "platform": "Platform 2", "metres": 270, "yards": 295},
+    {"station": "West Drayton", "platform": "Platform 3", "metres": 235, "yards": 257},
+    {"station": "West Drayton", "platform": "Platform 4", "metres": 221, "yards": 241},
+    {"station": "West Drayton", "platform": "Platform 5", "metres": 210, "yards": 230}
+  ],
+  "GW103/021": [
+    {"station": "Iver", "platform": "Platform 1", "metres": 183, "yards": 200},
+    {"station": "Iver", "platform": "Platform 2", "metres": 184, "yards": 201},
+    {"station": "Iver", "platform": "Platform 3", "metres": 185, "yards": 202},
+    {"station": "Iver", "platform": "Platform 4", "metres": 185, "yards": 202}
+  ],
+  "GW103/022": [
+    {"station": "Langley", "platform": "Platform 1", "metres": 168, "yards": 183},
+    {"station": "Langley", "platform": "Platform 2", "metres": 168, "yards": 183},
+    {"station": "Langley", "platform": "Platform 3", "metres": 168, "yards": 183},
+    {"station": "Langley", "platform": "Platform 4", "metres": 169, "yards": 185}
+  ],
+  "GW103/023": [
+    {"station": "Slough", "platform": "Platform 1", "metres": 114, "yards": 124},
+    {"station": "Slough", "platform": "Platform 2", "metres": 254, "yards": 278},
+    {"station": "Slough", "platform": "Platform 3", "metres": 253, "yards": 277},
+    {"station": "Slough", "platform": "Platform 4", "metres": 253, "yards": 277},
+    {"station": "Slough", "platform": "Platform 5", "metres": 253, "yards": 277}
+  ],
+  "GW103/024": [
+    {"station": "Burnham", "platform": "Down Platform", "metres": 187, "yards": 204},
+    {"station": "Burnham", "platform": "Up Platform", "metres": 185, "yards": 202}
+  ],
+  "GW103/025": [
+    {"station": "Taplow", "platform": "Platform 3", "metres": 184, "yards": 201},
+    {"station": "Taplow", "platform": "Platform 4", "metres": 177, "yards": 194},
+    {"station": "Maidenhead", "platform": "Platform 1", "metres": 210, "yards": 229},
+    {"station": "Maidenhead", "platform": "Platform 2", "metres": 211, "yards": 230},
+    {"station": "Maidenhead", "platform": "Platform 3", "metres": 254, "yards": 277},
+    {"station": "Maidenhead", "platform": "Platform 4", "metres": 209, "yards": 229},
+    {"station": "Maidenhead", "platform": "Platform 5A", "metres": 120, "yards": 131},
+    {"station": "Maidenhead", "platform": "Platform 5B", "metres": 71, "yards": 77},
+    {"station": "Maidenhead", "platform": "Platform 5A and 5 B combined", "metres": 210, "yards": 229}
+  ],
+  "GW103/027": [
+    {"station": "Twyford", "platform": "Platform 1", "metres": 250, "yards": 273},
+    {"station": "Twyford", "platform": "Platform 2", "metres": 250, "yards": 273},
+    {"station": "Twyford", "platform": "Platform 3", "metres": 250, "yards": 273},
+    {"station": "Twyford", "platform": "Platform 4", "metres": 180, "yards": 197},
+    {"station": "Twyford", "platform": "Platform 5", "metres": 110, "yards": 120}
+  ],
+  "GW103/029": [
+    {"station": "Reading", "platform": "Platform 1", "metres": 124, "yards": 136},
+    {"station": "Reading", "platform": "Platform 2", "metres": 120, "yards": 131},
+    {"station": "Reading", "platform": "Platform 3", "metres": 120, "yards": 131},
+    {"station": "Reading", "platform": "Platform 4", "metres": 268, "yards": 293},
+    {"station": "Reading", "platform": "Platform 5", "metres": 268, "yards": 293},
+    {"station": "Reading", "platform": "Platform 6", "metres": 268, "yards": 293},
+    {"station": "Reading", "platform": "Platform 7", "metres": 304, "yards": 332},
+    {"station": "Reading", "platform": "Platform 8", "metres": 307, "yards": 335},
+    {"station": "Reading", "platform": "Platform 9", "metres": 303, "yards": 331},
+    {"station": "Reading", "platform": "Platform 10", "metres": 320, "yards": 349},
+    {"station": "Reading", "platform": "Platform 11", "metres": 306, "yards": 334},
+    {"station": "Reading", "platform": "Platform 12", "metres": 282, "yards": 308},
+    {"station": "Reading", "platform": "Platform 13", "metres": 282, "yards": 308},
+    {"station": "Reading", "platform": "Platform 14", "metres": 282, "yards": 308},
+    {"station": "Reading", "platform": "Platform 15", "metres": 282, "yards": 308}
+  ],
+  "GW103/032": [
+    {"station": "Tilehurst", "platform": "Platform 1", "metres": 153, "yards": 167},
+    {"station": "Tilehurst", "platform": "Platform 2", "metres": 152, "yards": 166},
+    {"station": "Tilehurst", "platform": "Platform 3", "metres": 153, "yards": 167},
+    {"station": "Tilehurst", "platform": "Platform 4", "metres": 153, "yards": 167},
+    {"station": "Pangbourne", "platform": "Down Platform", "metres": 149, "yards": 163},
+    {"station": "Pangbourne", "platform": "Up Platform", "metres": 149, "yards": 163}
+  ],
+  "GW103/033": [
+    {"station": "Goring & Streatley", "platform": "Platform 1", "metres": 140, "yards": 155},
+    {"station": "Goring & Streatley", "platform": "Platform 2", "metres": 140, "yards": 153},
+    {"station": "Goring & Streatley", "platform": "Platform 3", "metres": 150, "yards": 164},
+    {"station": "Goring & Streatley", "platform": "Platform 4", "metres": 150, "yards": 164},
+    {"station": "Cholsey", "platform": "Platform 1", "metres": 142, "yards": 155},
+    {"station": "Cholsey", "platform": "Platform 2", "metres": 160, "yards": 175},
+    {"station": "Cholsey", "platform": "Platform 3", "metres": 141, "yards": 154},
+    {"station": "Cholsey", "platform": "Platform 4", "metres": 153, "yards": 167}
+  ],
+  "GW103/035": [
+    {"station": "Didcot Parkway", "platform": "Platform 1", "metres": 319, "yards": 349},
+    {"station": "Didcot Parkway", "platform": "Platform 2", "metres": 326, "yards": 357},
+    {"station": "Didcot Parkway", "platform": "Platform 3", "metres": 284, "yards": 310},
+    {"station": "Didcot Parkway", "platform": "Platform 4", "metres": 220, "yards": 241},
+    {"station": "Didcot Parkway", "platform": "Platform 5", "metres": 240, "yards": 262}
+  ],
+  "GW105/003": [
+    {"station": "Swindon", "platform": "Platform 1", "metres": 261, "yards": 285},
+    {"station": "Swindon", "platform": "Platform 2", "metres": 80, "yards": 87},
+    {"station": "Swindon", "platform": "Platform 3", "metres": 282, "yards": 308},
+    {"station": "Swindon", "platform": "Platform 4", "metres": 300, "yards": 328}
+  ],
+  "GW105/005": [
+    {"station": "Chippenham", "platform": "Platform 1", "metres": 239, "yards": 261},
+    {"station": "Chippenham", "platform": "Platform 2", "metres": 239, "yards": 261}
+  ],
+  "GW105/008": [
+    {"station": "Bath Spa", "platform": "Platform 1", "metres": 195, "yards": 213},
+    {"station": "Bath Spa", "platform": "Platform 2", "metres": 279, "yards": 305}
+  ],
+  "GW105/009": [
+    {"station": "Oldfield Park", "platform": "Down Platform", "metres": 129, "yards": 141},
+    {"station": "Oldfield Park", "platform": "Up Platform", "metres": 129, "yards": 141}
+  ],
+  "GW105/010": [
+    {"station": "Keynsham", "platform": "Platform 1", "metres": 209, "yards": 229},
+    {"station": "Keynsham", "platform": "Platform 2", "metres": 209, "yards": 229}
+  ],
+  "GW105/014": [
+    {"station": "Bristol Temple Meads", "platform": "1", "metres": 96, "yards": 105},
+    {"station": "Bristol Temple Meads", "platform": "2", "metres": 161, "yards": 176},
+    {"station": "Bristol Temple Meads", "platform": "3", "metres": 297, "yards": 325},
+    {"station": "Bristol Temple Meads", "platform": "4", "metres": 116, "yards": 127},
+    {"station": "Bristol Temple Meads", "platform": "5", "metres": 152, "yards": 166},
+    {"station": "Bristol Temple Meads", "platform": "6", "metres": 168, "yards": 184},
+    {"station": "Bristol Temple Meads", "platform": "7", "metres": 154, "yards": 168},
+    {"station": "Bristol Temple Meads", "platform": "8", "metres": 147, "yards": 161},
+    {"station": "Bristol Temple Meads", "platform": "9", "metres": 232, "yards": 254},
+    {"station": "Bristol Temple Meads", "platform": "10", "metres": 165, "yards": 180},
+    {"station": "Bristol Temple Meads", "platform": "11", "metres": 223, "yards": 244},
+    {"station": "Bristol Temple Meads", "platform": "12", "metres": 162, "yards": 177},
+    {"station": "Bristol Temple Meads", "platform": "13", "metres": 281, "yards": 307},
+    {"station": "Bristol Temple Meads", "platform": "15", "metres": 276, "yards": 302}
+  ],
+  "GW105/016": [
+    {"station": "Bedminster", "platform": "Platform 1", "metres": 104, "yards": 113},
+    {"station": "Bedminster", "platform": "Platforms 2 and 3", "metres": 93, "yards": 101}
+  ],
+  "GW105/017": [
+    {"station": "Parson Street", "platform": "Platform 1", "metres": 94, "yards": 102},
+    {"station": "Parson Street", "platform": "Platform 2", "metres": 92, "yards": 100}
+  ],
+  "GW105/018": [
+    {"station": "Nailsea & Backwell", "platform": "Down Platform", "metres": 122, "yards": 133},
+    {"station": "Nailsea & Backwell", "platform": "Up Platform", "metres": 121, "yards": 132},
+    {"station": "Yatton", "platform": "Down Platform", "metres": 162, "yards": 177},
+    {"station": "Yatton", "platform": "Up Platform", "metres": 121, "yards": 132}
+  ],
+  "GW105/019": [
+    {"station": "Worle", "platform": "Platforms 1 & 2", "metres": 100, "yards": 109}
+  ],
+  "GW105/021": [
+    {"station": "Highbridge & Burnham", "platform": "Platform 1", "metres": 163, "yards": 178},
+    {"station": "Highbridge & Burnham", "platform": "Platform 2", "metres": 177, "yards": 193}
+  ],
+  "GW105/022": [
+    {"station": "Bridgwater", "platform": "Down Platform 1", "metres": 198, "yards": 217},
+    {"station": "Bridgwater", "platform": "Up Platform 2", "metres": 153, "yards": 164}
+  ],
+  "GW107/001": [
+    {"station": "Weston Milton", "platform": "Platform", "metres": 184, "yards": 201},
+    {"station": "Weston-Super-Mare", "platform": "Platform 1", "metres": 210, "yards": 230},
+    {"station": "Weston-Super-Mare", "platform": "Platform 2", "metres": 312, "yards": 341}
+  ],
+  "GW108/002": [
+    {"station": "Taunton", "platform": "Platform 2", "metres": 336, "yards": 367},
+    {"station": "Taunton", "platform": "Platform 3", "metres": 260, "yards": 284},
+    {"station": "Taunton", "platform": "Platform 4", "metres": 260, "yards": 284},
+    {"station": "Taunton", "platform": "Platform 5", "metres": 380, "yards": 416},
+    {"station": "Taunton", "platform": "Platform 6", "metres": 145, "yards": 159}
+  ],
+  "GW108/004": [
+    {"station": "Tiverton Parkway", "platform": "Platforms 1 & 2", "metres": 248, "yards": 271}
+  ],
+  "GW108/007": [
+    {"station": "Exeter St. Davids", "platform": "Platform 1", "metres": 302, "yards": 330},
+    {"station": "Exeter St. Davids", "platform": "Platform 2", "metres": 102, "yards": 112},
+    {"station": "Exeter St. Davids", "platform": "Platform 3", "metres": 276, "yards": 302},
+    {"station": "Exeter St. Davids", "platform": "Platform 4", "metres": 277, "yards": 303},
+    {"station": "Exeter St. Davids", "platform": "Platform 5", "metres": 350, "yards": 382},
+    {"station": "Exeter St. Davids", "platform": "Platform 6", "metres": 350, "yards": 382}
+  ],
+  "GW108/008": [
+    {"station": "Exeter St Thomas", "platform": "Platform 1", "metres": 102, "yards": 111},
+    {"station": "Exeter St Thomas", "platform": "Platform 2", "metres": 111, "yards": 121},
+    {"station": "Marsh Barton", "platform": "Platform 1", "metres": 124, "yards": 135},
+    {"station": "Marsh Barton", "platform": "Platform 2", "metres": 111, "yards": 121}
+  ],
+  "GW108/009": [
+    {"station": "Starcross", "platform": "Platform 1", "metres": 168, "yards": 184},
+    {"station": "Starcross", "platform": "Platform 2", "metres": 184, "yards": 201},
+    {"station": "Dawlish Warren", "platform": "Platform 1", "metres": 129, "yards": 141},
+    {"station": "Dawlish Warren", "platform": "Platform 2", "metres": 127, "yards": 138}
+  ],
+  "GW108/010": [
+    {"station": "Dawlish", "platform": "Platform 1", "metres": 286, "yards": 312},
+    {"station": "Dawlish", "platform": "Platform 2", "metres": 183, "yards": 200}
+  ],
+  "GW108/011": [
+    {"station": "Teignmouth", "platform": "Platform 1", "metres": 207, "yards": 226},
+    {"station": "Teignmouth", "platform": "Platform 2", "metres": 177, "yards": 194}
+  ],
+  "GW108/012": [
+    {"station": "Newton Abbot", "platform": "Platform 1", "metres": 327, "yards": 358},
+    {"station": "Newton Abbot", "platform": "Platform 2", "metres": 326, "yards": 357},
+    {"station": "Newton Abbot", "platform": "Platform 3", "metres": 327, "yards": 358}
+  ],
+  "GW108/014": [
+    {"station": "Totnes", "platform": "Platform 1", "metres": 193, "yards": 211},
+    {"station": "Totnes", "platform": "Platform 2", "metres": 200, "yards": 218}
+  ],
+  "GW108/015": [
+    {"station": "Ivybridge", "platform": "Platform 1", "metres": 104, "yards": 114},
+    {"station": "Ivybridge", "platform": "Platform 2", "metres": 104, "yards": 114}
+  ],
+  "GW108/019": [
+    {"station": "Plymouth", "platform": "Platform 3", "metres": 78, "yards": 85},
+    {"station": "Plymouth", "platform": "Platform 4", "metres": 298, "yards": 326},
+    {"station": "Plymouth", "platform": "Platform 5", "metres": 300, "yards": 328},
+    {"station": "Plymouth", "platform": "Platform 6", "metres": 260, "yards": 284},
+    {"station": "Plymouth", "platform": "Platform 7", "metres": 298, "yards": 326},
+    {"station": "Plymouth", "platform": "Platform 8", "metres": 300, "yards": 328}
+  ],
+  "GW108/020": [
+    {"station": "Devonport", "platform": "Platform 1", "metres": 100, "yards": 109},
+    {"station": "Devonport", "platform": "Platform 2", "metres": 180, "yards": 197},
+    {"station": "Dockyard", "platform": "Platform 1", "metres": 96, "yards": 105},
+    {"station": "Dockyard", "platform": "Platform 2", "metres": 79, "yards": 86}
+  ],
+  "GW108/021": [
+    {"station": "Keyham", "platform": "Platform 1", "metres": 129, "yards": 141},
+    {"station": "Keyham", "platform": "Platform 2", "metres": 123, "yards": 135},
+    {"station": "St. Budeaux Ferry Road", "platform": "Platform 1", "metres": 124, "yards": 136},
+    {"station": "St. Budeaux Ferry Road", "platform": "Platform 2", "metres": 126, "yards": 138}
+  ],
+  "GW108/022": [
+    {"station": "Saltash", "platform": "Platform 1", "metres": 124, "yards": 136},
+    {"station": "Saltash", "platform": "Platform 2", "metres": 127, "yards": 139},
+    {"station": "St. Germans", "platform": "Platform 1", "metres": 128, "yards": 140},
+    {"station": "St. Germans", "platform": "Platform 2", "metres": 133, "yards": 145}
+  ],
+  "GW108/023": [
+    {"station": "Menheniot", "platform": "Platform 1", "metres": 124, "yards": 136},
+    {"station": "Menheniot", "platform": "Platform 2", "metres": 97, "yards": 106},
+    {"station": "Liskeard", "platform": "Platform 1", "metres": 208, "yards": 227},
+    {"station": "Liskeard", "platform": "Platform 2", "metres": 177, "yards": 194}
+  ],
+  "GW108/025": [
+    {"station": "Bodmin Parkway", "platform": "Platform 1", "metres": 198, "yards": 217},
+    {"station": "Bodmin Parkway", "platform": "Platform 2", "metres": 180, "yards": 197}
+  ],
+  "GW108/026": [
+    {"station": "Lostwithiel", "platform": "Platform 1", "metres": 103, "yards": 113},
+    {"station": "Lostwithiel", "platform": "Platform 2", "metres": 124, "yards": 136}
+  ],
+  "GW108/027": [
+    {"station": "Par", "platform": "Platforms 1 & 2", "metres": 190, "yards": 208},
+    {"station": "Par", "platform": "Platform 3", "metres": 164, "yards": 179}
+  ],
+  "GW108/028": [
+    {"station": "St. Austell", "platform": "Platform 1", "metres": 178, "yards": 195},
+    {"station": "St. Austell", "platform": "Platform 2", "metres": 181, "yards": 198}
+  ],
+  "GW108/030": [
+    {"station": "Truro", "platform": "Platform 1", "metres": 80, "yards": 87},
+    {"station": "Truro", "platform": "Platform 2", "metres": 199, "yards": 218},
+    {"station": "Truro", "platform": "Platform 3", "metres": 219, "yards": 240}
+  ],
+  "GW108/032": [
+    {"station": "Redruth", "platform": "Platform 1", "metres": 169, "yards": 185},
+    {"station": "Redruth", "platform": "Platform 2", "metres": 173, "yards": 189}
+  ],
+  "GW108/033": [
+    {"station": "Camborne", "platform": "Platform 1", "metres": 184, "yards": 201},
+    {"station": "Camborne", "platform": "Platform 2", "metres": 194, "yards": 212}
+  ],
+  "GW108/034": [
+    {"station": "Hayle", "platform": "Platform 1", "metres": 132, "yards": 144},
+    {"station": "Hayle", "platform": "Platform 2", "metres": 135, "yards": 148},
+    {"station": "St. Erth", "platform": "Platform 1", "metres": 177, "yards": 194},
+    {"station": "St. Erth", "platform": "Platform 2", "metres": 176, "yards": 192},
+    {"station": "St. Erth", "platform": "Platform 3", "metres": 106, "yards": 116}
+  ],
+  "GW108/035": [
+    {"station": "Penzance", "platform": "Platform 1", "metres": 265, "yards": 290},
+    {"station": "Penzance", "platform": "Platform 2", "metres": 265, "yards": 290},
+    {"station": "Penzance", "platform": "Platform 3", "metres": 238, "yards": 257},
+    {"station": "Penzance", "platform": "Platform 4", "metres": 225, "yards": 246}
+  ],
+  "GW174/001": [
+    {"station": "West Ealing", "platform": "Bay Platform 5", "metres": 114, "yards": 124}
+  ],
+  "GW174/002": [
+    {"station": "Drayton Green", "platform": "Platform 1", "metres": 53, "yards": 58},
+    {"station": "Drayton Green", "platform": "Platform 2", "metres": 50, "yards": 55},
+    {"station": "Castle Bar Park", "platform": "Platforms 1 & 2", "metres": 50, "yards": 55},
+    {"station": "South Greenford", "platform": "Platform 1", "metres": 49, "yards": 54},
+    {"station": "South Greenford", "platform": "Platform 2", "metres": 51, "yards": 56}
+  ],
+  "GW175/001": [
+    {"station": "Greenford", "platform": "Platform 2", "metres": 83, "yards": 91}
+  ],
+  "GW180/003": [
+    {"station": "Heathrow Central (Terminals 2 & 3)", "platform": "Platforms", "metres": 195, "yards": 213},
+    {"station": "Heathrow Terminal 5", "platform": "Platforms", "metres": 217, "yards": 237}
+  ],
+  "GW180/004": [
+    {"station": "Heathrow Terminal 4", "platform": "Platform 1", "metres": 201, "yards": 220},
+    {"station": "Heathrow Terminal 4", "platform": "Platform 2", "metres": 209, "yards": 228}
+  ],
+  "GW184/001": [
+    {"station": "Slough", "platform": "Platform 1", "metres": 114, "yards": 124},
+    {"station": "Windsor & Eton Central", "platform": "Platform", "metres": 113, "yards": 123}
+  ],
+  "GW185/001": [
+    {"station": "Furze Platt", "platform": "Platform", "metres": 138, "yards": 151}
+  ],
+  "GW185/002": [
+    {"station": "Cookham", "platform": "Platform", "metres": 108, "yards": 118},
+    {"station": "Bourne End", "platform": "Down Platform", "metres": 47},
+    {"station": "Bourne End", "platform": "Up Platform", "metres": 125, "yards": 137}
+  ],
+  "GW185/003": [
+    {"station": "Marlow", "platform": "Platform", "metres": 54, "yards": 59}
+  ],
+  "GW187/001": [
+    {"station": "Twyford", "platform": "Platform 5", "metres": 110, "yards": 120},
+    {"station": "Wargrave", "platform": "Platform", "metres": 156, "yards": 170}
+  ],
+  "GW187/002": [
+    {"station": "Shiplake", "platform": "Platform", "metres": 149, "yards": 153},
+    {"station": "Henley-On-Thames", "platform": "Platform", "metres": 177, "yards": 194}
+  ],
+  "GW200/002": [
+    {"station": "Appleford", "platform": "Both Platforms", "metres": 76, "yards": 83},
+    {"station": "Culham", "platform": "Down Platform", "metres": 107, "yards": 117},
+    {"station": "Culham", "platform": "Up Platform", "metres": 77, "yards": 84}
+  ],
+  "GW200/003": [
+    {"station": "Radley", "platform": "Both Platforms", "metres": 158, "yards": 173}
+  ],
+  "GW200/005": [
+    {"station": "Oxford", "platform": "Platform 1", "metres": 157, "yards": 171},
+    {"station": "Oxford", "platform": "Platform 2", "metres": 161, "yards": 176},
+    {"station": "Oxford", "platform": "Platform 3", "metres": 274, "yards": 299},
+    {"station": "Oxford", "platform": "Platform 4", "metres": 275, "yards": 301}
+  ],
+  "GW200/011": [
+    {"station": "Tackley", "platform": "Both Platforms", "metres": 80, "yards": 87}
+  ],
+  "GW310/001": [
+    {"station": "Hanborough", "platform": "Platform", "metres": 185, "yards": 202},
+    {"station": "Combe", "platform": "Platform", "metres": 46, "yards": 50},
+    {"station": "Finstock", "platform": "Platform", "metres": 40, "yards": 44},
+    {"station": "Charlbury", "platform": "Down Platform", "metres": 180, "yards": 203},
+    {"station": "Charlbury", "platform": "Up Platform", "metres": 186, "yards": 203}
+  ],
+  "GW310/002": [
+    {"station": "Ascott-under-Wychwood", "platform": "Down and Up Platforms", "metres": 71, "yards": 77},
+    {"station": "Shipton", "platform": "Down Platform", "metres": 80, "yards": 87},
+    {"station": "Shipton", "platform": "Up Platform", "metres": 56, "yards": 61},
+    {"station": "Kingham", "platform": "Down Platform", "metres": 154, "yards": 168},
+    {"station": "Kingham", "platform": "Up Platform", "metres": 161, "yards": 176}
+  ],
+  "GW310/003": [
+    {"station": "Moreton-In-Marsh", "platform": "Down Platform", "metres": 198, "yards": 216},
+    {"station": "Moreton-In-Marsh", "platform": "Up Platform", "metres": 183, "yards": 200}
+  ],
+  "GW310/004": [
+    {"station": "Honeybourne", "platform": "Down Platform", "metres": 186, "yards": 203},
+    {"station": "Honeybourne", "platform": "Up Platform", "metres": 186, "yards": 203}
+  ],
+  "GW310/005": [
+    {"station": "Evesham", "platform": "Down Platform", "metres": 186, "yards": 203},
+    {"station": "Evesham", "platform": "Up Platform", "metres": 186, "yards": 203}
+  ],
+  "GW401/002": [
+    {"station": "Ashchurch for Tewkesbury", "platform": "Down Platform", "metres": 97, "yards": 106},
+    {"station": "Ashchurch for Tewkesbury", "platform": "Up Platform", "metres": 97, "yards": 106}
+  ],
+  "GW401/004": [
+    {"station": "Cheltenham Spa", "platform": "Down Platform", "metres": 250, "yards": 273},
+    {"station": "Cheltenham Spa", "platform": "Up Platform", "metres": 280, "yards": 306}
+  ],
+  "GW401/007": [
+    {"station": "Cam & Dursley", "platform": "Down Platform", "metres": 104, "yards": 114},
+    {"station": "Cam & Dursley", "platform": "Up Platform", "metres": 104, "yards": 114}
+  ],
+  "GW401/009": [
+    {"station": "Yate", "platform": "Down Platform", "metres": 103, "yards": 113},
+    {"station": "Yate", "platform": "Up Platform", "metres": 105, "yards": 115}
+  ],
+  "GW450/002": [
+    {"station": "Filton Abbey Wood", "platform": "Platform 1", "metres": 117, "yards": 128},
+    {"station": "Filton Abbey Wood", "platform": "Platform 2", "metres": 126, "yards": 137},
+    {"station": "Filton Abbey Wood", "platform": "Platform 3", "metres": 117, "yards": 128},
+    {"station": "Filton Abbey Wood", "platform": "Platform 4", "metres": 117, "yards": 128},
+    {"station": "Stapleton Road", "platform": "Down Platform", "metres": 211, "yards": 231},
+    {"station": "Stapleton Road", "platform": "Up Platform", "metres": 216, "yards": 236}
+  ],
+  "GW450/003": [
+    {"station": "Lawrence Hill", "platform": "Down Platform", "metres": 114, "yards": 125},
+    {"station": "Lawrence Hill", "platform": "Up Platform", "metres": 116, "yards": 127}
+  ],
+  "GW454/001": [
+    {"station": "Severn Beach", "platform": "Platform", "metres": 86, "yards": 94},
+    {"station": "St. Andrews Road", "platform": "Platform", "metres": 77, "yards": 84}
+  ],
+  "GW454/002": [
+    {"station": "Avonmouth", "platform": "Down Platform", "metres": 92, "yards": 100},
+    {"station": "Avonmouth", "platform": "Up Platform", "metres": 83, "yards": 90},
+    {"station": "Portway Park & Ride (P&R)", "platform": "Platform", "metres": 126, "yards": 138},
+    {"station": "Shirehampton", "platform": "Platform", "metres": 128, "yards": 140}
+  ],
+  "GW454/003": [
+    {"station": "Sea Mills", "platform": "Platform", "metres": 118, "yards": 129}
+  ],
+  "GW454/004": [
+    {"station": "Clifton Down", "platform": "Down Platform", "metres": 108, "yards": 118},
+    {"station": "Clifton Down", "platform": "Up Platform", "metres": 106, "yards": 116},
+    {"station": "Redland", "platform": "Platform", "metres": 120, "yards": 131},
+    {"station": "Montpelier", "platform": "Platform", "metres": 132, "yards": 144}
+  ],
+  "GW480/002": [
+    {"station": "Kemble", "platform": "Down Platform", "metres": 194, "yards": 212},
+    {"station": "Kemble", "platform": "Up Platform", "metres": 180, "yards": 196}
+  ],
+  "GW480/003": [
+    {"station": "Stroud", "platform": "Down Platform", "metres": 185, "yards": 202},
+    {"station": "Stroud", "platform": "Up Platform", "metres": 185, "yards": 202},
+    {"station": "Stonehouse", "platform": "Down Platform", "metres": 156, "yards": 171},
+    {"station": "Stonehouse", "platform": "Up Platform", "metres": 160, "yards": 175}
+  ],
+  "GW500/001": [
+    {"station": "Reading", "platform": "Platform 1", "metres": 124, "yards": 136},
+    {"station": "Reading", "platform": "Platform 2", "metres": 120, "yards": 131}
+  ],
+  "GW500/002": [
+    {"station": "Reading West", "platform": "Down Platform", "metres": 278, "yards": 304},
+    {"station": "Reading West", "platform": "Up Platform", "metres": 158, "yards": 172}
+  ],
+  "GW500/003": [
+    {"station": "Theale", "platform": "Platform 1", "metres": 168, "yards": 184},
+    {"station": "Theale", "platform": "Platform 2", "metres": 168, "yards": 184}
+  ],
+  "GW500/004": [
+    {"station": "Aldermaston", "platform": "Platform 1", "metres": 115, "yards": 126},
+    {"station": "Aldermaston", "platform": "Platform 2", "metres": 105, "yards": 115},
+    {"station": "Midgham", "platform": "Down Platform", "metres": 97, "yards": 106},
+    {"station": "Midgham", "platform": "Up Platform", "metres": 117, "yards": 128},
+    {"station": "Thatcham", "platform": "Platform 1", "metres": 168, "yards": 184},
+    {"station": "Thatcham", "platform": "Platform 2", "metres": 168, "yards": 184}
+  ],
+  "GW500/005": [
+    {"station": "Newbury Racecourse", "platform": "Platform 1", "metres": 89, "yards": 97},
+    {"station": "Newbury Racecourse", "platform": "Platform 2", "metres": 74, "yards": 81},
+    {"station": "Newbury Racecourse", "platform": "Platform 3", "metres": 206, "yards": 225},
+    {"station": "Newbury", "platform": "Down Platform 1", "metres": 291, "yards": 318},
+    {"station": "Newbury", "platform": "Up Platform 2", "metres": 327, "yards": 358},
+    {"station": "Newbury", "platform": "Up Newbury Bay Platform 3 - (PP)", "metres": 129, "yards": 141},
+    {"station": "Kintbury", "platform": "Down Platform 1", "metres": 105, "yards": 115},
+    {"station": "Kintbury", "platform": "Up Platform 2", "metres": 106, "yards": 116}
+  ],
+  "GW500/006": [
+    {"station": "Hungerford", "platform": "Down Platform", "metres": 150, "yards": 164},
+    {"station": "Hungerford", "platform": "Up Platform", "metres": 153, "yards": 167},
+    {"station": "Bedwyn", "platform": "Down Platform", "metres": 121, "yards": 132},
+    {"station": "Bedwyn", "platform": "Up Platform", "metres": 123, "yards": 135}
+  ],
+  "GW500/007": [
+    {"station": "Pewsey", "platform": "Down Platform", "metres": 170, "yards": 186},
+    {"station": "Pewsey", "platform": "Up Platform", "metres": 177, "yards": 194}
+  ],
+  "GW500/012": [
+    {"station": "Bruton", "platform": "Down Platform", "metres": 144, "yards": 157},
+    {"station": "Bruton", "platform": "Up Platform", "metres": 130, "yards": 142}
+  ],
+  "GW500/013": [
+    {"station": "Castle Cary", "platform": "Platform 1", "metres": 198, "yards": 217},
+    {"station": "Castle Cary", "platform": "Platform 2", "metres": 197, "yards": 215},
+    {"station": "Castle Cary", "platform": "Platform 3", "metres": 70, "yards": 77}
+  ],
+  "GW5001/002": [
+    {"station": "Warminster", "platform": "Down Platform", "metres": 121, "yards": 132},
+    {"station": "Warminster", "platform": "Up Platform", "metres": 128, "yards": 140},
+    {"station": "Dilton Marsh", "platform": "Down Platform", "metres": 27, "yards": 29},
+    {"station": "Dilton Marsh", "platform": "Up Platform", "metres": 27, "yards": 29}
+  ],
+  "GW510/001": [
+    {"station": "Trowbridge", "platform": "Down Platform", "metres": 121, "yards": 132},
+    {"station": "Trowbridge", "platform": "Up Platform", "metres": 154, "yards": 168}
+  ],
+  "GW510/002": [
+    {"station": "Bradford-On-Avon", "platform": "Down Platform", "metres": 120, "yards": 131},
+    {"station": "Bradford-On-Avon", "platform": "Up Platform", "metres": 133, "yards": 145},
+    {"station": "Avoncliff", "platform": "Down Platform", "metres": 30, "yards": 33},
+    {"station": "Avoncliff", "platform": "Up Platform", "metres": 30, "yards": 33},
+    {"station": "Freshford", "platform": "Down Platform", "metres": 121, "yards": 132},
+    {"station": "Freshford", "platform": "Up Platform", "metres": 121, "yards": 132}
+  ],
+  "GW523/001": [
+    {"station": "Melksham", "platform": "Platform", "metres": 74.5, "yards": 82}
+  ],
+  "GW560/002": [
+    {"station": "Westbury", "platform": "Platform 1", "metres": 224, "yards": 245},
+    {"station": "Westbury", "platform": "Platform 2", "metres": 315, "yards": 345},
+    {"station": "Westbury", "platform": "Platform 3", "metres": 295, "yards": 322},
+    {"station": "Westbury", "platform": "Platform 1 - (W411-W102)", "metres": 261},
+    {"station": "Westbury", "platform": "Platform 2 - (W311-W402)", "metres": 299}
+  ],
+  "GW570/001": [
+    {"station": "Frome", "platform": "Platform", "metres": 109, "yards": 119}
+  ],
+  "GW600/005": [
+    {"station": "Bristol Parkway", "platform": "All Platforms", "metres": 280, "yards": 306}
+  ],
+  "GW600/006": [
+    {"station": "Patchway", "platform": "Down Platform", "metres": 121, "yards": 132},
+    {"station": "Patchway", "platform": "Up Platform", "metres": 121, "yards": 132}
+  ],
+  "GW600/007": [
+    {"station": "Pilning", "platform": "Down Platform", "metres": 121, "yards": 132},
+    {"station": "Pilning", "platform": "Up Platform", "metres": 120, "yards": 131}
+  ],
+  "GW606/001": [
+    {"station": "Newton St. Cyres", "platform": "Platform", "metres": 120, "yards": 131},
+    {"station": "Crediton", "platform": "Down Platform", "metres": 135, "yards": 148},
+    {"station": "Crediton", "platform": "Up Platform", "metres": 155, "yards": 170}
+  ],
+  "GW606/002": [
+    {"station": "Yeoford", "platform": "Platform", "metres": 136, "yards": 149}
+  ],
+  "GW606/003": [
+    {"station": "Copplestone", "platform": "Platform", "metres": 87, "yards": 95},
+    {"station": "Morchard Road", "platform": "Platform", "metres": 90, "yards": 98},
+    {"station": "Lapford", "platform": "Platform", "metres": 81, "yards": 89},
+    {"station": "Eggesford", "platform": "Down Platform", "metres": 85, "yards": 93},
+    {"station": "Eggesford", "platform": "Up Platform", "metres": 92}
+  ],
+  "GW606/004": [
+    {"station": "Kings Nympton", "platform": "Platform", "metres": 90, "yards": 98},
+    {"station": "Portsmouth Arms", "platform": "Platform", "metres": 74, "yards": 81}
+  ],
+  "GW606/005": [
+    {"station": "Umberleigh", "platform": "Platform", "metres": 139, "yards": 152}
+  ],
+  "GW606/006": [
+    {"station": "Chapelton", "platform": "Platform", "metres": 100, "yards": 109},
+    {"station": "Barnstaple", "platform": "Platform", "metres": 142, "yards": 155}
+  ],
+  "GW608/003": [
+    {"station": "Okehampton", "platform": "Platform 1", "metres": 100, "yards": 110},
+    {"station": "Okehampton", "platform": "Platform 3", "metres": 123, "yards": 134}
+  ],
+  "GW610/001": [
+    {"station": "Cranbrook", "platform": "Platform", "metres": 152, "yards": 166},
+    {"station": "Pinhoe", "platform": "Down Platform", "metres": 150, "yards": 164},
+    {"station": "Pinhoe", "platform": "Up Platform", "metres": 150, "yards": 164}
+  ],
+  "GW610/002": [
+    {"station": "St. James Park", "platform": "Down Platform", "metres": 86, "yards": 94},
+    {"station": "St. James Park", "platform": "Up Platform", "metres": 86, "yards": 94},
+    {"station": "Exeter Central", "platform": "Bay Platform", "metres": 184, "yards": 201},
+    {"station": "Exeter Central", "platform": "Down Platform", "metres": 287, "yards": 314},
+    {"station": "Exeter Central", "platform": "Up Platform", "metres": 276, "yards": 302}
+  ],
+  "GW611/001": [
+    {"station": "Polsloe Bridge", "platform": "Platform", "metres": 184, "yards": 201},
+    {"station": "Digby & Sowton", "platform": "Platform", "metres": 109, "yards": 119},
+    {"station": "Newcourt", "platform": "Platform", "metres": 124, "yards": 135},
+    {"station": "Topsham", "platform": "Down Platform", "metres": 138, "yards": 151},
+    {"station": "Topsham", "platform": "Up Platform", "metres": 123, "yards": 135}
+  ],
+  "GW611/002": [
+    {"station": "Exton", "platform": "Platform", "metres": 128, "yards": 140},
+    {"station": "Lympstone Commando", "platform": "Platform", "metres": 89, "yards": 97},
+    {"station": "Lympstone Village", "platform": "Platform", "metres": 90, "yards": 98},
+    {"station": "Exmouth", "platform": "Platform", "metres": 119, "yards": 130}
+  ],
+  "GW620/001": [
+    {"station": "Torre", "platform": "Down Platform", "metres": 128, "yards": 140},
+    {"station": "Torre", "platform": "Up Platform", "metres": 144, "yards": 157},
+    {"station": "Torquay", "platform": "Down Platform", "metres": 237, "yards": 259},
+    {"station": "Torquay", "platform": "Up Platform", "metres": 232, "yards": 254}
+  ],
+  "GW620/002": [
+    {"station": "Paignton", "platform": "Down Platform", "metres": 220, "yards": 241},
+    {"station": "Paignton", "platform": "Up Platform", "metres": 220, "yards": 241}
+  ],
+  "GW637/001": [
+    {"station": "St. Budeaux Victoria Road", "platform": "Platform", "metres": 110, "yards": 120}
+  ],
+  "GW637/002": [
+    {"station": "Bere Ferrers", "platform": "Platform", "metres": 114, "yards": 125},
+    {"station": "Bere Alston", "platform": "Platform", "metres": 99, "yards": 108}
+  ],
+  "GW637/003": [
+    {"station": "Calstock", "platform": "Platform", "metres": 49, "yards": 54},
+    {"station": "Gunnislake", "platform": "Platform", "metres": 103, "yards": 113}
+  ],
+  "GW640/001": [
+    {"station": "Liskeard", "platform": "Platform", "metres": 120, "yards": 131},
+    {"station": "Coombe", "platform": "Platform", "metres": 30, "yards": 33}
+  ],
+  "GW640/002": [
+    {"station": "St Keyne", "platform": "Platform", "metres": 30, "yards": 33},
+    {"station": "Causeland", "platform": "Platform", "metres": 30, "yards": 33},
+    {"station": "Sandplace", "platform": "Platform", "metres": 30, "yards": 33},
+    {"station": "Looe", "platform": "Platform", "metres": 42, "yards": 46}
+  ],
+  "GW660/002": [
+    {"station": "Luxulyan", "platform": "Platform", "metres": 48, "yards": 53}
+  ],
+  "GW660/003": [
+    {"station": "Bugle", "platform": "Platform", "metres": 70, "yards": 77},
+    {"station": "Roche (1)", "platform": "Platform", "metres": 89, "yards": 97}
+  ],
+  "GW660/005": [
+    {"station": "Quintrell Downs", "platform": "Platform", "metres": 74, "yards": 81},
+    {"station": "Newquay", "platform": "Platform 1", "metres": 242, "yards": 265},
+    {"station": "Newquay", "platform": "Platform 2", "metres": 97, "yards": 106}
+  ],
+  "GW680/001": [
+    {"station": "Perranwell", "platform": "Platform", "metres": 90, "yards": 98},
+    {"station": "Penryn", "platform": "Platform", "metres": 238, "yards": 261}
+  ],
+  "GW680/002": [
+    {"station": "Penmere", "platform": "Platform", "metres": 92, "yards": 101},
+    {"station": "Falmouth Town", "platform": "Platform", "metres": 57, "yards": 62},
+    {"station": "Falmouth Docks", "platform": "Platform", "metres": 65, "yards": 71}
+  ],
+  "GW690/001": [
+    {"station": "St. Erth", "platform": "Platform 3 Bay", "metres": 106, "yards": 116},
+    {"station": "Lelant Saltings", "platform": "Platform", "metres": 140, "yards": 153},
+    {"station": "Lelant", "platform": "Platform", "metres": 105, "yards": 115},
+    {"station": "Carbis Bay", "platform": "Platform", "metres": 138, "yards": 151},
+    {"station": "St Ives", "platform": "Platform", "metres": 123, "yards": 135}
+  ],
+  "GW700/002": [
+    {"station": "Gloucester", "platform": "Platform 1", "metres": 246, "yards": 269},
+    {"station": "Gloucester", "platform": "Platform 2", "metres": 248, "yards": 271},
+    {"station": "Gloucester", "platform": "Platform 3", "metres": 102, "yards": 111},
+    {"station": "Gloucester", "platform": "Platform 4", "metres": 324, "yards": 354}
+  ],
+  "GW700/005": [
+    {"station": "Lydney", "platform": "Down Platform", "metres": 104, "yards": 114},
+    {"station": "Lydney", "platform": "Up Platform", "metres": 98, "yards": 107}
+  ],
+  "GW700/006": [
+    {"station": "Chepstow/Cas-Gwent", "platform": "Down Platform", "metres": 102, "yards": 112},
+    {"station": "Chepstow/Cas-Gwent", "platform": "Up Platform", "metres": 102, "yards": 112}
+  ],
+  "GW700/007": [
+    {"station": "Caldicot", "platform": "Down Platform", "metres": 84, "yards": 91},
+    {"station": "Caldicot", "platform": "Up Platform", "metres": 106, "yards": 116},
+    {"station": "Severn Tunnel Junction / Cyffordd Twnnel Hafren", "platform": "Platform 1", "metres": 145, "yards": 159},
+    {"station": "Severn Tunnel Junction / Cyffordd Twnnel Hafren", "platform": "Platform 2, 3 & 4", "metres": 171, "yards": 187}
+  ],
+  "GW730/006": [
+    {"station": "Craven Arms", "platform": "Down Platform", "metres": 134, "yards": 147},
+    {"station": "Craven Arms", "platform": "Up Platform", "metres": 198, "yards": 217}
+  ],
+  "GW730/007": [
+    {"station": "Ludlow", "platform": "Down Platform", "metres": 104, "yards": 114},
+    {"station": "Ludlow", "platform": "Up Platform", "metres": 132, "yards": 144}
+  ],
+  "GW730/009": [
+    {"station": "Leominster", "platform": "Down Platform", "metres": 97, "yards": 106},
+    {"station": "Leominster", "platform": "Up Platform", "metres": 99, "yards": 108}
+  ],
+  "GW730/012": [
+    {"station": "Hereford", "platform": "Platform 1", "metres": 205, "yards": 224},
+    {"station": "Hereford", "platform": "Platform 2", "metres": 204, "yards": 223},
+    {"station": "Hereford", "platform": "Platform 3", "metres": 221, "yards": 242},
+    {"station": "Hereford", "platform": "Platform 4", "metres": 70, "yards": 77}
+  ],
+  "GW730/015": [
+    {"station": "Abergavenny / Y Fenni", "platform": "Down Platform", "metres": 106, "yards": 116},
+    {"station": "Abergavenny / Y Fenni", "platform": "Up Platform", "metres": 246, "yards": 269}
+  ],
+  "GW731/002": [
+    {"station": "Shrewsbury", "platform": "Platform 3", "metres": 165, "yards": 180},
+    {"station": "Shrewsbury", "platform": "Platform 4", "metres": 308, "yards": 336},
+    {"station": "Shrewsbury", "platform": "Platforms 5 and 6", "metres": 121, "yards": 132},
+    {"station": "Shrewsbury", "platform": "Platform 7", "metres": 288, "yards": 314}
+  ],
+  "GW731/005": [
+    {"station": "Gobowen", "platform": "Down Platform", "metres": 145, "yards": 158},
+    {"station": "Gobowen", "platform": "Up Platform", "metres": 166, "yards": 182}
+  ],
+  "GW731/007": [
+    {"station": "Ruabon", "platform": "Down Platform", "metres": 198, "yards": 217},
+    {"station": "Ruabon", "platform": "Up Platform", "metres": 158, "yards": 173}
+  ],
+  "GW733/006": [
+    {"station": "Newtown", "platform": "Down Platform", "metres": 116, "yards": 127},
+    {"station": "Newtown", "platform": "Up Platform", "metres": 99.5, "yards": 109}
+  ],
+  "GW733/007": [
+    {"station": "Caersws", "platform": "Platform", "metres": 109, "yards": 119}
+  ],
+  "GW733/011": [
+    {"station": "Machynlleth", "platform": "Down Platform", "metres": 142, "yards": 155},
+    {"station": "Machynlleth", "platform": "Up Platform", "metres": 179, "yards": 196}
+  ],
+  "GW733/012": [
+    {"station": "Dovey Junction", "platform": "Total Platform", "metres": 321, "yards": 351}
+  ],
+  "GW733/013": [
+    {"station": "Borth", "platform": "Platform", "metres": 122, "yards": 133},
+    {"station": "Bow Street", "platform": "Platform", "metres": 100, "yards": 109}
+  ],
+  "GW733/014": [
+    {"station": "Aberystwyth", "platform": "Platform", "metres": 245, "yards": 267}
+  ],
+  "GW734/001": [
+    {"station": "Dovey Junction", "platform": "Platform", "metres": 105, "yards": 115}
+  ],
+  "GW734/003": [
+    {"station": "Tywyn", "platform": "Down and Up Platforms", "metres": 125, "yards": 137},
+    {"station": "Tonfanau", "platform": "Platform", "metres": 92, "yards": 101}
+  ],
+  "GW734/004": [
+    {"station": "Llwyngwril", "platform": "Platform", "metres": 52, "yards": 56},
+    {"station": "Fairbourne", "platform": "Platform", "metres": 92, "yards": 101},
+    {"station": "Morfa Mawddach", "platform": "Platform", "metres": 91, "yards": 100}
+  ],
+  "GW734/005": [
+    {"station": "Barmouth", "platform": "Down and Up Platforms", "metres": 231, "yards": 233},
+    {"station": "Llanaber", "platform": "Platform", "metres": 32, "yards": 35}
+  ],
+  "GW734/006": [
+    {"station": "Tal-Y-Bont", "platform": "Platform", "metres": 32, "yards": 35},
+    {"station": "Dyffryn Ardudwy", "platform": "Platform", "metres": 113, "yards": 124},
+    {"station": "Llanbedr", "platform": "Platform", "metres": 32, "yards": 35},
+    {"station": "Pensarn", "platform": "Platform", "metres": 148, "yards": 162}
+  ],
+  "GW734/007": [
+    {"station": "Llandanwg", "platform": "Platform", "metres": 23, "yards": 25},
+    {"station": "Harlech", "platform": "Down Platform", "metres": 208, "yards": 227},
+    {"station": "Harlech", "platform": "Up Platform", "metres": 188, "yards": 206},
+    {"station": "Tygwyn", "platform": "Platform", "metres": 22, "yards": 24}
+  ],
+  "GW734/008": [
+    {"station": "Talsarnau", "platform": "Platform", "metres": 80, "yards": 87},
+    {"station": "Llandecwyn", "platform": "Platform", "metres": 22, "yards": 24},
+    {"station": "Penrhyndeudraeth", "platform": "Platform", "metres": 66, "yards": 72},
+    {"station": "Minffordd", "platform": "Platform", "metres": 118, "yards": 129}
+  ],
+  "GW734/009": [
+    {"station": "Porthmadog", "platform": "Down Platform", "metres": 142, "yards": 155},
+    {"station": "Porthmadog", "platform": "Up Platform", "metres": 143, "yards": 156},
+    {"station": "Criccieth", "platform": "Platform", "metres": 128, "yards": 140}
+  ],
+  "GW734/010": [
+    {"station": "Penychain", "platform": "Platform", "metres": 108, "yards": 118},
+    {"station": "Abererch", "platform": "Platform", "metres": 31, "yards": 34},
+    {"station": "Pwllheli", "platform": "Platform", "metres": 162, "yards": 177}
+  ],
+  "GW735/003": [
+    {"station": "Yorton", "platform": "Down Platform", "metres": 60, "yards": 65},
+    {"station": "Yorton", "platform": "Up Platform", "metres": 50, "yards": 54},
+    {"station": "Wem", "platform": "Down Platform", "metres": 86, "yards": 94},
+    {"station": "Wem", "platform": "Up Platform", "metres": 88, "yards": 96}
+  ],
+  "GW735/004": [
+    {"station": "Prees", "platform": "Down Platform", "metres": 83, "yards": 91},
+    {"station": "Prees", "platform": "Up Platform", "metres": 65, "yards": 71}
+  ],
+  "GW735/005": [
+    {"station": "Whitchurch", "platform": "Down Platform", "metres": 160, "yards": 174},
+    {"station": "Whitchurch", "platform": "Up Platform", "metres": 116, "yards": 126},
+    {"station": "Wrenbury", "platform": "Down Platform", "metres": 101, "yards": 110},
+    {"station": "Wrenbury", "platform": "Up Platform", "metres": 101, "yards": 110}
+  ],
+  "GW735/006": [
+    {"station": "Nantwich", "platform": "Down Platform", "metres": 117, "yards": 127},
+    {"station": "Nantwich", "platform": "Up Platform", "metres": 106, "yards": 115}
+  ],
+  "GW770/001": [
+    {"station": "Ebbw Vale Town", "platform": "Single", "metres": 150, "yards": 164},
+    {"station": "Ebbw Vale Parkway", "platform": "Single", "metres": 100, "yards": 109},
+    {"station": "Llanhilleth", "platform": "Down Platform", "metres": 150, "yards": 164},
+    {"station": "Llanhilleth", "platform": "Up Platform", "metres": 150, "yards": 164},
+    {"station": "Newbridge", "platform": "Down Platform", "metres": 171, "yards": 187},
+    {"station": "Newbridge", "platform": "Up Platform", "metres": 150, "yards": 164}
+  ],
+  "GW770/002": [
+    {"station": "Crosskeys", "platform": "Down Platform", "metres": 97, "yards": 107},
+    {"station": "Crosskeys", "platform": "Up Platform", "metres": 97, "yards": 107},
+    {"station": "Risca", "platform": "Down Platform", "metres": 97, "yards": 107},
+    {"station": "Risca", "platform": "Up Platform", "metres": 97, "yards": 107},
+    {"station": "Rogerstone", "platform": "Platform", "metres": 97, "yards": 107},
+    {"station": "Pye Corner", "platform": "Platform", "metres": 145, "yards": 158}
+  ],
+  "GW810/001": [
+    {"station": "Rhymney/Rhymni", "platform": "Platform", "metres": 127, "yards": 138},
+    {"station": "Pontlottyn", "platform": "Platform", "metres": 127, "yards": 139},
+    {"station": "Tir-Phil", "platform": "Platform 1", "metres": 124, "yards": 136},
+    {"station": "Tir-Phil", "platform": "Platform 2", "metres": 124, "yards": 136},
+    {"station": "Brithdir", "platform": "Platform", "metres": 124, "yards": 135}
+  ],
+  "GW810/002": [
+    {"station": "Bargoed", "platform": "Platform 1", "metres": 126, "yards": 137},
+    {"station": "Bargoed", "platform": "Platform 2", "metres": 124, "yards": 135},
+    {"station": "Gilfach Fargoed", "platform": "Platforms", "metres": 16, "yards": 17}
+  ],
+  "GW810/003": [
+    {"station": "Pengam", "platform": "Platforms", "metres": 124, "yards": 135},
+    {"station": "Hengoed", "platform": "Platforms", "metres": 124, "yards": 135},
+    {"station": "Ystrad Mynach", "platform": "Platforms", "metres": 124, "yards": 135}
+  ],
+  "GW810/004": [
+    {"station": "Llanbradach", "platform": "Platforms", "metres": 124, "yards": 135},
+    {"station": "Energlyn and Churchill Park", "platform": "Platforms", "metres": 126, "yards": 137}
+  ],
+  "GW810/005": [
+    {"station": "Aber", "platform": "Platforms", "metres": 124, "yards": 135},
+    {"station": "Caerphilly / Caerffili", "platform": "Platform 4", "metres": 150, "yards": 164},
+    {"station": "Caerphilly / Caerffili", "platform": "Platforms 2 and 3", "metres": 238, "yards": 260}
+  ],
+  "GW810/006": [
+    {"station": "Lisvane And Thornhill", "platform": "Platforms", "metres": 124, "yards": 135},
+    {"station": "Llanishen", "platform": "Platforms", "metres": 124, "yards": 135},
+    {"station": "Heath High Level / Lefel Uchel Heath", "platform": "Platforms", "metres": 124, "yards": 135}
+  ],
+  "GW828/001": [
+    {"station": "Coryton", "platform": "Platform", "metres": 64, "yards": 71},
+    {"station": "Whitchurch / Eglwys Newydd", "platform": "Platform", "metres": 99, "yards": 107},
+    {"station": "Rhiwbina", "platform": "Platform", "metres": 108, "yards": 117},
+    {"station": "Birchgrove", "platform": "Platform", "metres": 64, "yards": 71},
+    {"station": "Ty Glas", "platform": "Platform", "metres": 65, "yards": 71},
+    {"station": "Heath Low Level / Lefel Isel Heath", "platform": "Platform", "metres": 107, "yards": 116}
+  ],
+  "GW830/001": [
+    {"station": "Merthyr Tydfil", "platform": "Platform", "metres": 105, "yards": 114},
+    {"station": "Pentre Bach", "platform": "Platform", "metres": 142, "yards": 156},
+    {"station": "Troed - Y - Rhiw", "platform": "Platform", "metres": 130, "yards": 152}
+  ],
+  "GW830/002": [
+    {"station": "Merthyr Vale", "platform": "Platform 1", "metres": 100, "yards": 109},
+    {"station": "Merthyr Vale", "platform": "Platform 2", "metres": 94, "yards": 102}
+  ],
+  "GW830/003": [
+    {"station": "Quakers Yard / Mynwent y Crynwr", "platform": "Platform 1", "metres": 94, "yards": 103},
+    {"station": "Quakers Yard / Mynwent y Crynwr", "platform": "Platform 2", "metres": 98, "yards": 107}
+  ],
+  "GW830/004": [
+    {"station": "Abercynon", "platform": "Platform", "metres": 84, "yards": 91}
+  ],
+  "GW830/006": [
+    {"station": "Pontypridd", "platform": "Platform 1", "metres": 150, "yards": 164},
+    {"station": "Pontypridd", "platform": "Platforms 2 and 3", "metres": 124, "yards": 135},
+    {"station": "Trefforest", "platform": "Up Platforms", "metres": 84, "yards": 92},
+    {"station": "Trefforest", "platform": "Down Platform", "metres": 142, "yards": 156}
+  ],
+  "GW830/007": [
+    {"station": "Trefforest Estate", "platform": "Down and Up Platforms", "metres": 124, "yards": 136},
+    {"station": "Taffs Well / Ffynnon Taf", "platform": "Down Platform", "metres": 116, "yards": 127},
+    {"station": "Taffs Well / Ffynnon Taf", "platform": "Up Platform", "metres": 90, "yards": 98}
+  ],
+  "GW830/008": [
+    {"station": "Radyr", "platform": "Platform 1", "metres": 132, "yards": 144},
+    {"station": "Radyr", "platform": "Platform 2", "metres": 108, "yards": 118},
+    {"station": "Radyr", "platform": "Platform 3", "metres": 124, "yards": 136},
+    {"station": "Llandaf", "platform": "Down Platform", "metres": 143, "yards": 156},
+    {"station": "Llandaf", "platform": "Up Platform", "metres": 131, "yards": 143}
+  ],
+  "GW830/009": [
+    {"station": "Cathays", "platform": "Platforms", "metres": 124, "yards": 135}
+  ],
+  "GW830/010": [
+    {"station": "Cardiff Queen Street / Caerdydd Heol y Frenhines", "platform": "Platform 1", "metres": 55, "yards": 60},
+    {"station": "Cardiff Queen Street / Caerdydd Heol y Frenhines", "platform": "Platform 2", "metres": 124, "yards": 135},
+    {"station": "Cardiff Queen Street / Caerdydd Heol y Frenhines", "platform": "Platform 3", "metres": 184, "yards": 201},
+    {"station": "Cardiff Queen Street / Caerdydd Heol y Frenhines", "platform": "Platform 4", "metres": 161, "yards": 176},
+    {"station": "Cardiff Queen Street / Caerdydd Heol y Frenhines", "platform": "Platform 5", "metres": 166, "yards": 181}
+  ],
+  "GW830/011": [
+    {"station": "Cardiff Central / Caerdydd Canolog", "platform": "Platform 4", "metres": 303, "yards": 331},
+    {"station": "Cardiff Central / Caerdydd Canolog", "platform": "Platform 6", "metres": 225, "yards": 246},
+    {"station": "Cardiff Central / Caerdydd Canolog", "platform": "Platform 7", "metres": 225, "yards": 246},
+    {"station": "Cardiff Central / Caerdydd Canolog", "platform": "Platform 8", "metres": 154, "yards": 168}
+  ],
+  "GW830/012": [
+    {"station": "Grangetown", "platform": "Platforms", "metres": 124, "yards": 135}
+  ],
+  "GW830/013": [
+    {"station": "Cogan", "platform": "Down Platform", "metres": 125, "yards": 136},
+    {"station": "Cogan", "platform": "Up Platform", "metres": 109, "yards": 119},
+    {"station": "Eastbrook", "platform": "Platforms", "metres": 90, "yards": 98},
+    {"station": "Dinas Powys", "platform": "Platforms", "metres": 120, "yards": 131},
+    {"station": "Cadoxton / Tregatwg", "platform": "Down Platform", "metres": 125, "yards": 137},
+    {"station": "Cadoxton / Tregatwg", "platform": "Up Platform", "metres": 123, "yards": 135}
+  ],
+  "GW830/014": [
+    {"station": "Barry Docks / Dociau’r Barri", "platform": "Platform", "metres": 148, "yards": 161},
+    {"station": "Barry/Barri", "platform": "Platform 1", "metres": 222, "yards": 243},
+    {"station": "Barry/Barri", "platform": "Platforms 2 and 3", "metres": 138, "yards": 151},
+    {"station": "Barry Island / Ynys-y-Barri", "platform": "Platform", "metres": 99, "yards": 108}
+  ],
+  "GW834/001": [
+    {"station": "Aberdare / Aberdar", "platform": "Platform 1", "metres": 97, "yards": 106},
+    {"station": "Cwmbach", "platform": "Platform 2", "metres": 84, "yards": 92},
+    {"station": "Cwmbach", "platform": "Platform", "metres": 94, "yards": 102}
+  ],
+  "GW834/002": [
+    {"station": "Fernhill", "platform": "Platform", "metres": 94, "yards": 102}
+  ],
+  "GW834/003": [
+    {"station": "Penrhiwceiber", "platform": "Platform", "metres": 94, "yards": 102}
+  ],
+  "GW835/001": [
+    {"station": "Treherbert / Dreherber", "platform": "Platform 1", "metres": 116, "yards": 126},
+    {"station": "Treherbert / Dreherber", "platform": "Platform 2", "metres": 135, "yards": 148}
+  ],
+  "GW835/002": [
+    {"station": "Ynyswen", "platform": "Up Platform (2)", "metres": 86, "yards": 94},
+    {"station": "Ynyswen", "platform": "Down Platform (1)", "metres": 124, "yards": 155},
+    {"station": "Treorchy/Treorci", "platform": "Platform", "metres": 124, "yards": 135},
+    {"station": "Ton Pentre", "platform": "Platform", "metres": 106, "yards": 116}
+  ],
+  "GW835/003": [
+    {"station": "Ystrad Rhondda", "platform": "Platforms", "metres": 124, "yards": 135},
+    {"station": "Llwynpia", "platform": "Platform", "metres": 124, "yards": 135},
+    {"station": "Tonypandy", "platform": "Platform", "metres": 124, "yards": 135}
+  ],
+  "GW835/004": [
+    {"station": "Dinas Rhondda", "platform": "Platform 1", "metres": 100, "yards": 109},
+    {"station": "Dinas Rhondda", "platform": "Platform 2", "metres": 86, "yards": 94},
+    {"station": "Porth", "platform": "Platform 1", "metres": 87, "yards": 95},
+    {"station": "Porth", "platform": "Platform 2", "metres": 132, "yards": 144},
+    {"station": "Trehafod", "platform": "Platforms", "metres": 137, "yards": 149}
+  ],
+  "GW839/001": [
+    {"station": "Cardiff Bay / Bae Caerdydd", "platform": "Platform 1 (out of use)", "metres": 50, "yards": 55},
+    {"station": "Cardiff Bay / Bae Caerdydd", "platform": "Platform 2", "metres": 151, "yards": 165}
+  ],
+  "GW840/001": [
+    {"station": "Danescourt", "platform": "Platforms", "metres": 84, "yards": 92}
+  ],
+  "GW840/002": [
+    {"station": "Fairwater / Tyllgoed", "platform": "Platforms", "metres": 84, "yards": 92},
+    {"station": "Waun-Gron Park", "platform": "Platforms", "metres": 84, "yards": 92},
+    {"station": "Ninian Park", "platform": "Platforms", "metres": 154, "yards": 168}
+  ],
+  "GW864/001": [
+    {"station": "Dingle Road", "platform": "Platform", "metres": 124, "yards": 135},
+    {"station": "Penarth", "platform": "Platform", "metres": 136, "yards": 148}
+  ],
+  "GW870/002": [
+    {"station": "Rhoose", "platform": "Up Platform", "metres": 93, "yards": 101},
+    {"station": "Rhoose", "platform": "Down Platform", "metres": 94, "yards": 102}
+  ],
+  "GW870/005": [
+    {"station": "Bridgend / Pen-Y Bont", "platform": "Down Bay / Platform 1A", "metres": 88, "yards": 97}
+  ],
+  "GW874/001": [
+    {"station": "Bridgend / Pen - Y - Bont", "platform": "Platform 3", "metres": 60, "yards": 66},
+    {"station": "Wildmill", "platform": "Platform", "metres": 84, "yards": 91},
+    {"station": "Sarn", "platform": "Platform", "metres": 84, "yards": 91}
+  ],
+  "GW874/002": [
+    {"station": "Tondu", "platform": "Platform", "metres": 84, "yards": 91},
+    {"station": "Garth", "platform": "Platform", "metres": 84, "yards": 91}
+  ],
+  "GW874/003": [
+    {"station": "Maesteg (Ewenny Road)", "platform": "Platform", "metres": 84, "yards": 91},
+    {"station": "Maesteg", "platform": "Platform", "metres": 87, "yards": 95}
+  ],
+  "GW900/001": [
+    {"station": "Severn Tunnel Junction / Cyffordd Twnnel Hafren", "platform": "Platform 1", "metres": 145, "yards": 159},
+    {"station": "Severn Tunnel Junction / Cyffordd Twnnel Hafren", "platform": "Platforms 2, 3 & 4", "metres": 171, "yards": 187}
+  ],
+  "GW900/006": [
+    {"station": "Newport / Casnewydd", "platform": "Platform 1", "metres": 360, "yards": 394},
+    {"station": "Newport / Casnewydd", "platform": "Platform 2", "metres": 287, "yards": 314},
+    {"station": "Newport / Casnewydd", "platform": "Platform 3", "metres": 311, "yards": 340},
+    {"station": "Newport / Casnewydd", "platform": "Platform 4", "metres": 250, "yards": 273}
+  ],
+  "GW900/011": [
+    {"station": "Cardiff Central / Caerdydd Canolog", "platform": "Platform 0", "metres": 99, "yards": 103},
+    {"station": "Cardiff Central / Caerdydd Canolog", "platform": "Platform 1", "metres": 286, "yards": 312},
+    {"station": "Cardiff Central / Caerdydd Canolog", "platform": "Platform 2", "metres": 285, "yards": 311},
+    {"station": "Cardiff Central / Caerdydd Canolog", "platform": "Platform 3", "metres": 303, "yards": 331},
+    {"station": "Cardiff Central / Caerdydd Canolog", "platform": "Platform 4", "metres": 303, "yards": 331},
+    {"station": "Cardiff Central / Caerdydd Canolog", "platform": "Platform 6", "metres": 225, "yards": 246},
+    {"station": "Cardiff Central / Caerdydd Canolog", "platform": "Platform 7", "metres": 226, "yards": 247},
+    {"station": "Cardiff Central / Caerdydd Canolog", "platform": "Platform 8", "metres": 156, "yards": 170}
+  ],
+  "GW900/014": [
+    {"station": "Llanharan", "platform": "Down and Up Platforms", "metres": 98, "yards": 107},
+    {"station": "Pencoed", "platform": "Up Platform", "metres": 112, "yards": 122},
+    {"station": "Pencoed", "platform": "Down Platform", "metres": 102, "yards": 112}
+  ],
+  "GW900/015": [
+    {"station": "Bridgend / Pen-y-bont", "platform": "Platform 1", "metres": 255, "yards": 279},
+    {"station": "Bridgend / Pen-y-bont", "platform": "Platform 1A", "metres": 88, "yards": 97},
+    {"station": "Bridgend / Pen-y-bont", "platform": "Platform 2", "metres": 255, "yards": 279},
+    {"station": "Bridgend / Pen-y-bont", "platform": "Platform 3", "metres": 60, "yards": 66}
+  ],
+  "GW900/019": [
+    {"station": "Port Talbot Parkway", "platform": "Platform 1", "metres": 277, "yards": 303},
+    {"station": "Port Talbot Parkway", "platform": "Platform 2", "metres": 280, "yards": 306},
+    {"station": "Baglan", "platform": "Down and Up Platforms", "metres": 97, "yards": 106}
+  ],
+  "GW900/020": [
+    {"station": "Neath/Castell-Nedd", "platform": "Down Platform", "metres": 232, "yards": 254},
+    {"station": "Neath/Castell-Nedd", "platform": "Up Platform", "metres": 182, "yards": 199}
+  ],
+  "GW900/021": [
+    {"station": "Llansamlet", "platform": "Down and Up Platforms", "metres": 108, "yards": 118}
+  ],
+  "GW900/022": [
+    {"station": "Gowerton / Tre-Gwyr", "platform": "Down Platform", "metres": 175, "yards": 191},
+    {"station": "Gowerton / Tre-Gwyr", "platform": "Up Platform", "metres": 145, "yards": 158}
+  ],
+  "GW900/024": [
+    {"station": "Llanelli", "platform": "Down Platform", "metres": 170, "yards": 186},
+    {"station": "Llanelli", "platform": "Up Platform", "metres": 184, "yards": 201},
+    {"station": "Pembrey & Burry Port / Pen-bre & Porth Tywyn", "platform": "Down Platform", "metres": 127, "yards": 139},
+    {"station": "Pembrey & Burry Port / Pen-bre & Porth Tywyn", "platform": "Up Platform", "metres": 145, "yards": 159}
+  ],
+  "GW900/025": [
+    {"station": "Kidwelly / Cydweli", "platform": "Down Platform", "metres": 125, "yards": 137},
+    {"station": "Kidwelly / Cydweli", "platform": "Up Platform", "metres": 122, "yards": 133},
+    {"station": "Ferryside / Glanyfferi", "platform": "Down Platform", "metres": 134, "yards": 147},
+    {"station": "Ferryside / Glanyfferi", "platform": "Up Platform", "metres": 93, "yards": 102}
+  ],
+  "GW900/028": [
+    {"station": "Whitland / Hendy-Gwyn", "platform": "Down Platform", "metres": 177, "yards": 194},
+    {"station": "Whitland / Hendy-Gwyn", "platform": "Up Platform", "metres": 178, "yards": 195},
+    {"station": "Whitland / Hendy-Gwyn", "platform": "Bay Platform", "metres": 134, "yards": 146},
+    {"station": "Clunderwen", "platform": "Down Platform", "metres": 134, "yards": 147},
+    {"station": "Clunderwen", "platform": "Up Platform", "metres": 95, "yards": 104}
+  ],
+  "GW900/029": [
+    {"station": "Clarbeston Road", "platform": "Down Platform", "metres": 80, "yards": 87},
+    {"station": "Clarbeston Road", "platform": "Up Platform", "metres": 122, "yards": 133}
+  ],
+  "GW900/030": [
+    {"station": "Fishguard And Goodwick", "platform": "Platform", "metres": 92, "yards": 100},
+    {"station": "Fishguard Harbour / Porthladd Abergwaun", "platform": "Platform", "metres": 299, "yards": 327}
+  ],
+  "GW9001/002": [
+    {"station": "Swansea / Abertawe", "platform": "Platform 1", "metres": 268, "yards": 293},
+    {"station": "Swansea / Abertawe", "platform": "Platform 2", "metres": 272, "yards": 297},
+    {"station": "Swansea / Abertawe", "platform": "Platform 3", "metres": 273, "yards": 298},
+    {"station": "Swansea / Abertawe", "platform": "Platform 4", "metres": 263, "yards": 287}
+  ],
+  "GW910/001": [
+    {"station": "Broome", "platform": "Platform", "metres": 73, "yards": 80},
+    {"station": "Hopton Heath", "platform": "Platform", "metres": 42, "yards": 46}
+  ],
+  "GW910/002": [
+    {"station": "Bucknell", "platform": "Platform", "metres": 73, "yards": 80},
+    {"station": "Knighton / Trefyclawdd", "platform": "Down Platform", "metres": 63, "yards": 69},
+    {"station": "Knighton / Trefyclawdd", "platform": "Up Platform", "metres": 87, "yards": 95},
+    {"station": "Knucklas / Cnuclas", "platform": "Platform", "metres": 80, "yards": 87}
+  ],
+  "GW910/003": [
+    {"station": "Llangynllo", "platform": "Platform", "metres": 63, "yards": 69},
+    {"station": "Llanbister Road", "platform": "Platform", "metres": 80, "yards": 87}
+  ],
+  "GW910/004": [
+    {"station": "Dolau", "platform": "Platform", "metres": 77, "yards": 84},
+    {"station": "Pen-Y-Bont", "platform": "Platform", "metres": 81, "yards": 89}
+  ],
+  "GW910/005": [
+    {"station": "Llandrindod Wells", "platform": "Down Platform", "metres": 98, "yards": 107},
+    {"station": "Llandrindod Wells", "platform": "Up Platform", "metres": 95, "yards": 104},
+    {"station": "Builth Road", "platform": "Platform", "metres": 103, "yards": 113}
+  ],
+  "GW910/006": [
+    {"station": "Cilmeri", "platform": "Platform", "metres": 79, "yards": 86},
+    {"station": "Garth", "platform": "Platform", "metres": 80, "yards": 87},
+    {"station": "Llangammarch", "platform": "Platform", "metres": 108, "yards": 118}
+  ],
+  "GW910/007": [
+    {"station": "Llanwrtyd", "platform": "Up Platform", "metres": 166, "yards": 182},
+    {"station": "Llanwrtyd", "platform": "Down Platform", "metres": 98, "yards": 107},
+    {"station": "Sugar Loaf", "platform": "Platform", "metres": 21, "yards": 23}
+  ],
+  "GW910/008": [
+    {"station": "Cynghordy", "platform": "Platform", "metres": 97, "yards": 106},
+    {"station": "Llandovery / Llanymddyfri", "platform": "Down Platform", "metres": 67, "yards": 73},
+    {"station": "Llandovery / Llanymddyfri", "platform": "Up Platform", "metres": 53, "yards": 58}
+  ],
+  "GW910/009": [
+    {"station": "Llanwrda", "platform": "Platform", "metres": 91, "yards": 100},
+    {"station": "Llangadog", "platform": "Platform", "metres": 85, "yards": 93}
+  ],
+  "GW910/010": [
+    {"station": "Llandeilo", "platform": "Down Platform", "metres": 118, "yards": 129},
+    {"station": "Llandeilo", "platform": "Up Platform", "metres": 72, "yards": 79}
+  ],
+  "GW910/011": [
+    {"station": "Ffairfach", "platform": "Platform", "metres": 34, "yards": 37},
+    {"station": "Llandybie", "platform": "Platform", "metres": 39, "yards": 43},
+    {"station": "Ammanford / Tirydail and Rhydaman", "platform": "Platform", "metres": 109, "yards": 119}
+  ],
+  "GW910/012": [
+    {"station": "Pantyffynnon", "platform": "Platform", "metres": 76, "yards": 83},
+    {"station": "Pontarddulais", "platform": "Platform", "metres": 138, "yards": 151}
+  ],
+  "GW910/013": [
+    {"station": "Llangennech", "platform": "Down Platform", "metres": 53, "yards": 58},
+    {"station": "Llangennech", "platform": "Up Platform", "metres": 53, "yards": 58},
+    {"station": "Bynea / Bynie", "platform": "Down Platform", "metres": 91, "yards": 100},
+    {"station": "Bynea / Bynie", "platform": "Up Platform", "metres": 106, "yards": 116}
+  ],
+  "GW930/001": [
+    {"station": "Carmarthen", "platform": "Down Platform", "metres": 210, "yards": 230},
+    {"station": "Carmarthen", "platform": "Up Platform", "metres": 213, "yards": 233}
+  ],
+  "GW950/001": [
+    {"station": "Whitland / Hendy - Gwyn", "platform": "Bay Platform", "metres": 134, "yards": 146},
+    {"station": "Narberth / Arberth", "platform": "Platform", "metres": 90, "yards": 98}
+  ],
+  "GW950/002": [
+    {"station": "Kilgetty / Cilgeti", "platform": "Platform", "metres": 128, "yards": 140},
+    {"station": "Saundersfoot", "platform": "Platform", "metres": 105, "yards": 115},
+    {"station": "Tenby / Dinbych-y-pysgod", "platform": "Down Platform", "metres": 150, "yards": 164},
+    {"station": "Tenby / Dinbych-y-pysgod", "platform": "Up Platform", "metres": 150, "yards": 164}
+  ],
+  "GW950/003": [
+    {"station": "Penally / Penaluh", "platform": "Platform", "metres": 151, "yards": 165},
+    {"station": "Manorbier / Maenorbyr", "platform": "Platform", "metres": 107, "yards": 117}
+  ],
+  "GW950/004": [
+    {"station": "Lamphey / Llandyfai", "platform": "Platform", "metres": 106, "yards": 116},
+    {"station": "Pembroke / Penfro", "platform": "Platform", "metres": 128, "yards": 140},
+    {"station": "Pembroke Dock / Doc Penfro", "platform": "Platform", "metres": 131, "yards": 143}
+  ],
+  "GW960/002": [
+    {"station": "Johnston", "platform": "Platform", "metres": 110, "yards": 120}
+  ],
+  "GW960/003": [
+    {"station": "Milford Haven", "platform": "Platform", "metres": 94, "yards": 103}
+  ]
+}

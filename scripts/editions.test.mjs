@@ -80,8 +80,78 @@ test("page picker distinguishes removals from pending regions and new pages", ()
     pageEditionOptions(path, path.split("/")[0], hasPage).map(e => [e.id, !!e.removed]);
   const removed = [["2026-12", true], ["2026-09", false]];
   assert.deepEqual(options("lne/LN850/001"), removed);
-  assert.deepEqual(options("lne/LN852/001"), [["2026-09", false]]);
+  assert.deepEqual(options("lne/LN852/001", () => true), [["2026-12", false], ["2026-09", false]]);
   assert.deepEqual(options("scotland/SC001/001"), removed);
   assert.deepEqual(options("scotland/SC001/002", id => id === "2026-12"), [["2026-12", false]]);
   assert.deepEqual(options("scotland/SC001/003", () => false), []);
+});
+
+test("December is available in every region and its maps agree with the review logs", async () => {
+  const read = async name => JSON.parse(await readFile(name, "utf8"));
+  const pages = await read("public/pages-manifest-2026-12.json");
+  const regions = new Set(pages.map(page => page.region));
+  assert.equal(regions.size, 7);
+  assert.equal(new Set(pages.map(page => page.id)).size, 3119);
+  for (const region of regions) {
+    if (region === "scotland") continue;
+    const review = await read(`src/edition-data/2026-12/review/${region}.json`);
+    const regional = pages.filter(page => page.region === region);
+    assert.equal(regional.length + Object.keys(review.excluded).length, review.throughPage);
+    for (const page of regional) {
+      assert.equal(review.included[page.pdfPage], page.lOR + "/" + page.sequence);
+      assert.ok(page.lastUpdated && page.title && page.route, page.id);
+    }
+  }
+});
+
+test("December additions, removals, corrected identifiers and clearance spans", async t => {
+  const server = await createServer({ configFile: false, server: { middlewareMode: true, hmr: false, ws: false, watch: null } });
+  t.after(() => server.close());
+  const { loadPage, editionsForPage } = await server.ssrLoadModule("/src/pages.js");
+  const get = (region, lOR, sequence, edition = "2026-12") => loadPage({ region, lOR, sequence, edition });
+  for (const [region, lOR] of [["lnw-south", "MD350"], ["lne", "LN850"]]) {
+    assert.equal(await get(region, lOR, "001"), undefined);
+    const page = await get(region, lOR, "001", "2026-09");
+    assert.equal(editionsForPage(page)[0].removed, true);
+  }
+  for (const [region, lOR, sequence, pdfPage] of [
+    ["lnw-north", "NW7001", "013", 696], ["lnw-north", "NW7019", "002", 723], ["lnw-south", "MD710", "002", 430],
+  ]) {
+    const page = await get(region, lOR, sequence);
+    assert.equal(page.pdfPage, pdfPage);
+    assert.equal(editionsForPage(page).length, 1);
+  }
+  const salford = await get("lnw-north", "NW6005", "004");
+  assert.equal(editionsForPage(salford)[1].path, "lnw-north/NW6005/006");
+  const derby = await get("lne", "LN320", "038", "2026-09");
+  assert.equal(editionsForPage(derby)[0].path, "lne/LN3201/038");
+  for (const seq of ["009", "015", "021"]) {
+    const page = await get("lnw-south", "MD101", seq);
+    assert.ok(page.routeClearance.some(row => row.pdfPage === 634 && row.scope === "Watford South Jn – Bletchley South Jn" &&
+      row.clearances.some(c => c.type === "387" && c.status === "Y")), seq);
+  }
+  const acton = await get("anglia", "EA1310", "005");
+  assert.ok(acton.routeClearance.some(row => row.pdfPage === 420 && row.scope.includes("Acton East Jn") &&
+    row.clearances.some(c => c.type === "387" && c.status === "EH")));
+  for (const [edition, length] of [["2026-09", 114], ["2026-12", 103]]) {
+    const slough = await get("western-wales", "GW103", "023", edition);
+    assert.equal(slough.platforms[0].metres, length);
+  }
+});
+
+test("December clearance preserves the regional gauge columns and excludes ambiguous rows", async () => {
+  const widths = { anglia: 11, ksw: 8, lne: 10, "lnw-north": 5, "lnw-south": 5, "western-wales": 8 };
+  for (const [region, width] of Object.entries(widths)) {
+    const { default: routes } = await import(`../src/edition-data/2026-12/route-clearance/${region}.js`);
+    const rows = Object.values(routes).flat();
+    assert.ok(rows.every(row => row.clearances.length > 0), region);
+    const gauges = rows.filter(row => row.category === "Loading gauge");
+    assert.ok(gauges.length > 0);
+    for (const row of gauges) {
+      const types = new Set(row.clearances.map(cell => cell.type));
+      assert.equal(types.size, width, region + " " + row.pdfPage);
+      assert.ok([...types].every(type => /^(W\d|GB1)/.test(type)));
+      if (region === "lne") assert.notEqual(row.pdfPage, 1334);
+    }
+  }
 });

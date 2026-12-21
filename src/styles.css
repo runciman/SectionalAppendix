@@ -65,3 +65,14 @@ h1 { margin: 10px 0 8px; font-family: "Source Serif 4", Georgia, serif; font-siz
 }
 .page-editions select { max-width: 100%; min-height: 44px; font-size: 1rem; }
 .page-editions select:focus-visible { outline: 3px solid #bd7800; outline-offset: 2px; }
+
+.platform-lengths { padding: 28px 46px 0; }
+.platform-lengths .operational-table-wrap { border: none; margin: 0; }
+.platform-lengths table { min-width: 0; border: 1px solid #ccc; font-variant-numeric: tabular-nums; }
+.platform-lengths caption { text-align: left; font-size: 1.2rem; font-weight: 700; padding-bottom: 12px; }
+.platform-lengths tr > :nth-child(n+3) { text-align: right; }
+.platform-lengths p { font-size: .82rem; line-height: 1.45; color: #555; margin: 10px 0 0; }
+@media (max-width: 700px) {
+  .platform-lengths { padding: 24px 16px 0; }
+  .platform-lengths table :is(th, td) { padding: 8px 5px; }
+}

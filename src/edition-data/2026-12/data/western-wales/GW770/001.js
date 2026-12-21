@@ -1,0 +1,24 @@
+import imageSrc from "../../../assets/western-wales/GW770/001.png";
+
+export default {
+  imageSrc,
+  pdfPage: 575,
+  documentPage: "355",
+  module: "WR2",
+  published: "April 2009",
+  lOR: "GW770",
+  sequence: "001",
+  title: "Ebbw Vale Town to Gaer Junction (Western Valley Line)",
+  elr: "EBW; WVL",
+  route: "Western",
+  imageAlt: "Original source-PDF table extract from December 2026, physical page 575, GW770 sequence 001.",
+  lastUpdated: "10/08/2024",
+  location: "Ebbw Vale Town to Newbridge",
+  mileage: "19m 67ch to 7m 32ch",
+  locations: ["Ebbw Vale Town - 19m 67ch", "Ebbw Vale Parkway - 18m 35ch", "Cwm Tunnel - approximately 16m 33ch to 16m 39ch", "Aberbeeg Jn - 14m 23ch (change of ELR at 14m 21ch)", "Llanhilleth - 13m 29ch", "Newbridge - 10m 45ch"],
+  connections: [],
+  signalling: ["OT", "Wales Rail Operating Centre (Ebbw) (PJ)", "RA5"],
+  speeds: ["15, 30, 35, 40, 45 and 50 mph"],
+  equipment: ["GSM-R", "Axle Counter area"],
+  transcription: "GW770, sequence 001. Ebbw Vale Town to Newbridge via Ebbw Vale Parkway, Cwm Tunnel, Aberbeeg Jn and Llanhilleth. Ebbw Vale Single, Down Ebbw Vale (DEV) and Up Ebbw Vale (UEV). Wales Rail Operating Centre (Ebbw) (PJ), OT, RA5, GSM-R, Axle Counter area. Speeds shown include 15, 30, 35, 40, 45 and 50 mph.",
+};
