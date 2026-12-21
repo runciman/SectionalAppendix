@@ -27,6 +27,7 @@ const regionDefinitions = [
 ].map(([id, name]) => ({ id, name }));
 const regionNames = new Map(regionDefinitions.map(({ id, name }) => [id, name]));
 const buildCommit = __BUILD_COMMIT__;
+const dataVersion = buildCommit === "unknown" ? "" : `?v=${buildCommit}`;
 const buildCommitUrl = buildCommit === "unknown" ? undefined : `https://github.com/runciman/SectionalAppendix/commit/${buildCommit}`;
 
 function readRoute() {
@@ -60,14 +61,14 @@ function App({ route }) {
   const suffix = route.edition ? `-${route.edition}` : "";
   useEffect(() => {
     const controller = new AbortController();
-    fetch(`${import.meta.env.BASE_URL}pages-manifest${suffix}.json`, { signal: controller.signal })
+    fetch(`${import.meta.env.BASE_URL}pages-manifest${suffix}.json${dataVersion}`, { signal: controller.signal })
       .then(response => response.json()).then(setPages)
       .catch(error => { if (error.name !== "AbortError") console.error(error); });
     return () => controller.abort();
   }, [suffix]);
   useEffect(() => {
     const instance = worker.current = new Worker(new URL("./search-worker.js", import.meta.url), { type: "module" });
-    instance.postMessage({ type: "initialise", url: `${import.meta.env.BASE_URL}search-index${suffix}.json` });
+    instance.postMessage({ type: "initialise", url: `${import.meta.env.BASE_URL}search-index${suffix}.json${dataVersion}` });
     instance.onmessage = ({ data }) => {
       if (data.type === "ready") setSearchReady(true);
       if (data.type === "results") { setResultIds(data.ids); setSearchTotal(data.total); }
