@@ -44,18 +44,10 @@ jobs:
       - name: Trust VPS host key
         env:
           VPS_HOST: ${{ secrets.VPS_HOST }}
-          VPS_KNOWN_HOSTS: ${{ secrets.VPS_KNOWN_HOSTS }}
-          DEPLOY_MCP: ${{ vars.DEPLOY_MCP }}
         run: |
           mkdir -p -m 700 ~/.ssh
-          if [[ -n "$VPS_KNOWN_HOSTS" ]]; then
-            printf '%s\n' "$VPS_KNOWN_HOSTS" >> ~/.ssh/known_hosts
-          elif [[ "$DEPLOY_MCP" == true ]]; then
-            echo "Set VPS_KNOWN_HOSTS before enabling MCP deployment" >&2
-            exit 1
-          else
-            ssh-keyscan -p 2222 -H "$VPS_HOST" >> ~/.ssh/known_hosts
-          fi
+          printf '[%s]:2222 %s\n' "$VPS_HOST" "$(cat deploy/host-key.pub)" > ~/.ssh/known_hosts
+          ssh -p 2222 -o BatchMode=yes -o StrictHostKeyChecking=yes "holu@$VPS_HOST" true
 
       - name: Publish built site
         env:

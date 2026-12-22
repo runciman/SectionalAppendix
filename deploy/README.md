@@ -16,7 +16,7 @@ ssh -t -p 2222 "holu@$VPS_HOST" 'sudo bash sectional-deploy/install.sh admin@exa
 
 The installer creates a dedicated service user and a root-only token file, grants holu passwordless permission to restart only this unit, installs systemd and Nginx configuration, and requests a certificate. Review any Certbot prompts. Check that certificate renewal is scheduled on the VPS. The endpoint will be unavailable until the first deployment. Rerun the installer for changes to the unit or Nginx templates. It preserves the existing token.
 
-4. In GitHub Actions settings, keep the existing VPS_HOST and VPS_SSH_KEY secrets. Add a VPS_KNOWN_HOSTS secret containing a verified OpenSSH known_hosts line for the same host on port 2222. Obtain the Ed25519 public host key from the trusted VPS console with `cat /etc/ssh/ssh_host_ed25519_key.pub`. Format the line as `[your-vps-host]:2222 ssh-ed25519 AAAA...`. Never upload the private host key.
+4. In GitHub Actions settings, keep the existing VPS_HOST and VPS_SSH_KEY secrets. The workflow uses the public host key pinned in deploy/host-key.pub. Verify any replacement against the trusted VPS console before updating that file.
 5. Set the repository **variable** DEPLOY_MCP to `true`. Run **Build and deploy** on main after these files have been pushed. Only trusted maintainers should control workflow code, deployment keys and releases.
 
 ## Connect
