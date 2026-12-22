@@ -1,0 +1,26 @@
+[Unit]
+Description=Sectional Appendix read-only MCP
+After=network.target
+
+[Service]
+User=sectional-mcp
+WorkingDirectory=/opt/sectional-mcp/current
+Environment=NODE_ENV=production PORT=8787 MCP_CACHE_DIR=/var/cache/sectional-mcp
+EnvironmentFile=/etc/sectional-mcp.env
+CacheDirectory=sectional-mcp
+ExecStart=/usr/bin/node mcp/server.mjs --http
+ExecStartPost=/usr/bin/node mcp/smoke.mjs
+TimeoutStartSec=90
+Restart=on-failure
+RestartSec=10
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateDevices=yes
+RestrictSUIDSGID=yes
+CapabilityBoundingSet=
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

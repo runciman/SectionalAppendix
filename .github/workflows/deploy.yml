@@ -10,7 +10,7 @@ permissions:
 
 concurrency:
   group: production-deploy
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   deploy:
@@ -31,6 +31,11 @@ jobs:
       - name: Build site
         run: npm run build
 
+      - name: Test site and MCP transports
+        run: |
+          node --test scripts/*.test.mjs mcp/server.test.mjs
+          bash deploy/test-activation.sh
+
       - name: Load deployment SSH key
         uses: webfactory/ssh-agent@v0.9.0
         with:
@@ -39,10 +44,35 @@ jobs:
       - name: Trust VPS host key
         env:
           VPS_HOST: ${{ secrets.VPS_HOST }}
-        run: ssh-keyscan -p 2222 -H "$VPS_HOST" >> ~/.ssh/known_hosts
+          VPS_KNOWN_HOSTS: ${{ secrets.VPS_KNOWN_HOSTS }}
+          DEPLOY_MCP: ${{ vars.DEPLOY_MCP }}
+        run: |
+          mkdir -p -m 700 ~/.ssh
+          if [[ -n "$VPS_KNOWN_HOSTS" ]]; then
+            printf '%s\n' "$VPS_KNOWN_HOSTS" >> ~/.ssh/known_hosts
+          elif [[ "$DEPLOY_MCP" == true ]]; then
+            echo "Set VPS_KNOWN_HOSTS before enabling MCP deployment" >&2
+            exit 1
+          else
+            ssh-keyscan -p 2222 -H "$VPS_HOST" >> ~/.ssh/known_hosts
+          fi
 
       - name: Publish built site
         env:
           VPS_HOST: ${{ secrets.VPS_HOST }}
           VPS_USER: holu
         run: rsync -az --delete -e "ssh -p 2222" dist/ "$VPS_USER@$VPS_HOST:/var/www/sectional-appendix/"
+
+      - name: Verify published website
+        if: vars.DEPLOY_MCP == 'true'
+        run: |
+          curl --fail --silent --show-error --retry 2 --max-time 30 \
+            "https://sectionalappendix.com/pages-manifest.json?v=$GITHUB_SHA" \
+            -o "$RUNNER_TEMP/served-manifest.json"
+          cmp dist/pages-manifest.json "$RUNNER_TEMP/served-manifest.json"
+
+      - name: Deploy MCP and verify authenticated lookup
+        if: vars.DEPLOY_MCP == 'true'
+        env:
+          VPS_HOST: ${{ secrets.VPS_HOST }}
+        run: bash deploy/publish.sh

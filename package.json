@@ -8,13 +8,17 @@
     "dev": "vite",
     "prebuild": "node scripts/generate-manifests.mjs",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "mcp": "node mcp/server.mjs",
+    "mcp:http": "node mcp/server.mjs --http"
   },
   "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "@vitejs/plugin-react": "latest",
     "react": "latest",
     "react-dom": "latest",
     "swetrix": "^4.7.0",
-    "vite": "latest"
+    "vite": "latest",
+    "zod": "^4.6.7"
   }
 }
