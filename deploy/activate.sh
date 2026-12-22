@@ -20,9 +20,10 @@ restart() {
   sudo -n /usr/bin/systemctl restart sectional-mcp.service
 }
 activate "$release"
-# systemctl waits for the authenticated ExecStartPost smoke test.
+# systemctl waits for the anonymous ExecStartPost smoke test.
 if ! restart || [[ $(curl --max-time 15 -sS -o /dev/null -w '%{http_code}' \
-  -X POST https://mcp.sectionalappendix.com/mcp) != 401 ]]; then
+  -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' \
+  --data '{"jsonrpc":"2.0","id":1,"method":"tools/list"}' https://mcp.sectionalappendix.com/mcp) != 200 ]]; then
   echo 'MCP verification failed' >&2
   if [[ -n $previous ]]; then
     activate "$previous"

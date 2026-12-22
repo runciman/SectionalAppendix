@@ -29,7 +29,7 @@ For stdio, let the client launch Node directly. Adjust the absolute path for you
 }
 ```
 
-For Streamable HTTP, run `npm run mcp:http` and connect a local MCP client to `http://127.0.0.1:8787/mcp`. Set PORT to change the port. This stateless endpoint binds only to loopback and has no authentication. Keep this development listener private. For authenticated production hosting see the [Ubuntu deployment guide](../deploy/README.md).
+For Streamable HTTP, run `npm run mcp:http` and connect a local MCP client to `http://127.0.0.1:8787/mcp`. Set PORT to change the port. This stateless endpoint binds only to loopback and has no authentication. Keep this development listener private. Connect anonymously at `https://mcp.sectionalappendix.com/mcp`. For production hosting see the [Ubuntu deployment guide](../deploy/README.md).
 
 ## Example session
 

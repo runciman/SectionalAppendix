@@ -8,7 +8,7 @@ cd "$work"
 prefix=release-0123456789abcdef0123456789abcdef01234567-10
 npm() { return 0; }
 sudo() { echo "$(readlink current)" >> restarts; [[ $(readlink current) != "$prefix-3" ]]; }
-curl() { echo "${STATUS:-401}"; }
+curl() { echo "${STATUS:-200}"; }
 export -f npm sudo curl
 export prefix
 prepare() {
@@ -25,7 +25,7 @@ prepare 3
 if bash "$script" "$prefix-3"; then exit 1; fi
 [[ $(readlink current) == "$prefix-2" && $(tail -1 restarts) == "$prefix-2" ]]
 prepare 4
-if STATUS=200 bash "$script" "$prefix-4"; then exit 1; fi
+if STATUS=401 bash "$script" "$prefix-4"; then exit 1; fi
 [[ $(readlink current) == "$prefix-2" && $(tail -1 restarts) == "$prefix-2" ]]
 prepare 5
 bash "$script" "$prefix-5"

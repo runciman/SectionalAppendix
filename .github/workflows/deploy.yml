@@ -66,7 +66,7 @@ jobs:
             -o "$RUNNER_TEMP/served-manifest.json"
           cmp dist/pages-manifest.json "$RUNNER_TEMP/served-manifest.json"
 
-      - name: Deploy MCP and verify authenticated lookup
+      - name: Deploy MCP and verify anonymous lookup
         if: vars.DEPLOY_MCP == 'true'
         env:
           VPS_HOST: ${{ secrets.VPS_HOST }}

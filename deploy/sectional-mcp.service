@@ -6,7 +6,6 @@ After=network.target
 User=sectional-mcp
 WorkingDirectory=/opt/sectional-mcp/current
 Environment=NODE_ENV=production PORT=8787 MCP_CACHE_DIR=/var/cache/sectional-mcp
-EnvironmentFile=/etc/sectional-mcp.env
 CacheDirectory=sectional-mcp
 ExecStart=/usr/bin/node mcp/server.mjs --http
 ExecStartPost=/usr/bin/node mcp/smoke.mjs

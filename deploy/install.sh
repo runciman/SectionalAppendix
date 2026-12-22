@@ -11,12 +11,6 @@ command -v npm >/dev/null
 id sectional-mcp &>/dev/null || useradd --system --no-create-home --shell /usr/sbin/nologin sectional-mcp
 install -d -m 755 -o holu /opt/sectional-mcp
 install -d -m 755 /var/www/sectional-mcp-acme
-if [[ ! -e /etc/sectional-mcp.env ]]; then
-  token=$(openssl rand -hex 32)
-  (umask 077; printf 'MCP_TOKEN=%s\n' "$token" > /etc/sectional-mcp.env)
-fi
-chown root:root /etc/sectional-mcp.env
-chmod 600 /etc/sectional-mcp.env
 install -m 644 sectional-mcp.service /etc/systemd/system/
 systemctl daemon-reload
 systemctl enable sectional-mcp.service
@@ -44,4 +38,4 @@ fi
 certbot certonly --webroot -w /var/www/sectional-mcp-acme --cert-name "$domain" -d "$domain" \
   --email "$1" --keep-until-expiring --deploy-hook 'systemctl reload nginx'
 publish_config mcp-http.conf mcp-https.conf
-echo 'Ready for MCP deployment. The token is stored in /etc/sectional-mcp.env.'
+echo 'Ready for MCP deployment.'

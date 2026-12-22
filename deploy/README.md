@@ -14,27 +14,20 @@ scp -P 2222 -r deploy "holu@$VPS_HOST:sectional-deploy"
 ssh -t -p 2222 "holu@$VPS_HOST" 'sudo bash sectional-deploy/install.sh admin@example.com'
 ```
 
-The installer creates a dedicated service user and a root-only token file, grants holu passwordless permission to restart only this unit, installs systemd and Nginx configuration, and requests a certificate. Review any Certbot prompts. Check that certificate renewal is scheduled on the VPS. The endpoint will be unavailable until the first deployment. Rerun the installer for changes to the unit or Nginx templates. It preserves the existing token.
+The installer creates a dedicated service user, grants holu passwordless permission to restart only this unit, installs systemd and Nginx configuration, and requests a certificate. Review any Certbot prompts. Check that certificate renewal is scheduled on the VPS. The endpoint will be unavailable until the first deployment. Rerun the installer for changes to the unit or Nginx templates.
 
 4. In GitHub Actions settings, keep the existing VPS_HOST and VPS_SSH_KEY secrets. The workflow uses the public host key pinned in deploy/host-key.pub. Verify any replacement against the trusted VPS console before updating that file.
 5. Set the repository **variable** DEPLOY_MCP to `true`. Run **Build and deploy** on main after these files have been pushed. Only trusted maintainers should control workflow code, deployment keys and releases.
 
 ## Connect
 
-Use Streamable HTTP at `https://mcp.sectionalappendix.com/mcp`. In a private SSH session read the token with `sudo cat /etc/sectional-mcp.env`. Store just the value after MCP_TOKEN= in the client's secret store. Send it as `Authorization: Bearer <token>`. Keep tokens out of URLs, CI logs and chat.
+Use Streamable HTTP at `https://mcp.sectionalappendix.com/mcp` with authentication set to None. All eight read-only tools are public. Older units may still require /etc/sectional-mcp.env to exist until the unit is updated. The server ignores its contents.
 
-This is a shared read-only credential. Use a client supporting custom bearer headers. OAuth discovery and browser sign-in are not provided. The server accepts clients that omit Origin or send the exact HTTPS origin for this host. Nginx limits requests to 64 KiB and five per second per source IP with a burst of 20.
-
-To rotate the token, run these commands on the VPS and update clients.
-
-```sh
-sudo bash -ec 'token=$(openssl rand -hex 32); umask 077; printf "MCP_TOKEN=%s\\n" "$token" > /etc/sectional-mcp.env.new; mv /etc/sectional-mcp.env.new /etc/sectional-mcp.env'
-sudo systemctl restart sectional-mcp.service
-```
+The server accepts clients that omit Origin or send the exact HTTPS origin for this host. Nginx limits requests to 64 KiB and five per second per source IP with a burst of 20.
 
 ## Verification and recovery
 
-The workflow builds, runs tests, publishes the website, compares the live manifest to the build, then installs MCP dependencies in a fresh release. It switches the current symlink and restarts the unit. The unit checks that credentials are required and runs an authenticated search and diagram lookup. The deployment also requires an unauthenticated HTTPS POST to return 401.
+The workflow builds, runs tests, publishes the website, compares the live manifest to the build, then installs MCP dependencies in a fresh release. It switches the current symlink and restarts the unit. The unit runs an anonymous search and diagram lookup. The deployment also checks for HTTP 200 on a public tools/list request.
 
 If the restart or HTTPS check fails, the script restores the previous MCP release when available. The website remains on the newly published build. For a failed first deployment, inspect the logs and rerun the workflow after correcting the issue. Setting DEPLOY_MCP to false pauses updates and leaves the existing service running.
 
@@ -42,7 +35,7 @@ If the restart or HTTPS check fails, the script restores the previous MCP releas
 sudo systemctl status sectional-mcp.service
 sudo journalctl -u sectional-mcp.service -n 60 --no-pager
 sudo nginx -t
-curl -i -X POST https://mcp.sectionalappendix.com/mcp
+curl -i -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' --data '{"jsonrpc":"2.0","id":1,"method":"tools/list"}' https://mcp.sectionalappendix.com/mcp
 ```
 
 To disable the service immediately, run `sudo systemctl disable --now sectional-mcp.service` and pause MCP deployments. Remove the dedicated Nginx configuration before reusing port 8787.

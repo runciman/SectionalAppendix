@@ -1,4 +1,3 @@
-import { timingSafeEqual } from "node:crypto";
 import { readFile } from "node:fs/promises";
 import { isDeepStrictEqual } from "node:util";
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
@@ -135,23 +134,12 @@ function makeServer() {
 
 if (process.argv.includes("--http")) {
   const production = process.env.NODE_ENV === "production";
-  const token = process.env.MCP_TOKEN;
-  if ((production || token !== undefined) && !/^[a-f0-9]{64}$/.test(token ?? "")) {
-    throw new Error("HTTP production mode requires MCP_TOKEN (32 random bytes in lowercase hex).");
-  }
-  const expected = token && Buffer.from("Bearer " + token);
   const app = createMcpExpressApp();
   app.disable("x-powered-by");
   app.use("/mcp", (req, res, next) => {
     if (!production && req.headers["x-sectional-proxy"]) return res.sendStatus(403);
     const origin = production ? "https://mcp.sectionalappendix.com" : "http://" + req.headers.host;
     if (req.headers.origin !== undefined && req.headers.origin !== origin) return res.sendStatus(403);
-    if (expected) {
-      const supplied = Buffer.from(req.headers.authorization ?? "");
-      if (supplied.length !== expected.length || !timingSafeEqual(supplied, expected)) {
-        return res.set("WWW-Authenticate", 'Bearer realm="sectional-appendix"').sendStatus(401);
-      }
-    }
     next();
   });
   app.post("/mcp", async (req, res) => {

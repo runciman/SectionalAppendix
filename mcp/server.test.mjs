@@ -53,23 +53,17 @@ test("stateless HTTP accepts MCP requests on loopback", async t => {
   assert.equal((await fetch(url, { method: "POST", headers: { Origin: "https://example.org" } })).status, 403);
 });
 
-test("production HTTP requires credentials and validates origins", async t => {
-  const token = "a".repeat(64);
-  const start = value => spawn(process.execPath, ["mcp/server.mjs", "--http"], {
-    env: { ...process.env, PORT: "0", NODE_ENV: "production", MCP_TOKEN: value }
+test("production allows anonymous lookup even with the old unit environment", async t => {
+  const child = spawn(process.execPath, ["mcp/server.mjs", "--http"], {
+    env: { ...process.env, PORT: "0", NODE_ENV: "production", MCP_TOKEN: "a".repeat(64) }
   });
-  const missing = start("");
-  assert.match((await once(missing.stderr, "data"))[0].toString(), /requires MCP_TOKEN/);
-  const child = start(token);
   t.after(() => child.kill());
   const [line] = await once(child.stderr, "data");
   const url = new URL(line.toString().match(/http:\/\/\S+/)[0]);
-  const headers = { Authorization: "Bearer " + token, Origin: "https://mcp.sectionalappendix.com" };
-  for (const authorization of ["", "Bearer " + "b".repeat(64)]) {
-    const res = await fetch(url, { method: "POST", headers: { authorization } });
-    assert.equal(res.status, 401);
-    assert.match(res.headers.get("www-authenticate"), /^Bearer/);
-  }
+  const headers = { Origin: "https://mcp.sectionalappendix.com" };
+  assert.equal((await fetch(url)).status, 405);
+  const anonymous = await connect(t, new StreamableHTTPClientTransport(url));
+  assert.ok((await anonymous("search_appendix", { query: "Balgray" })).total);
   assert.equal((await fetch(url, { method: "POST", headers: { ...headers, Origin: "https://example.org" } })).status, 403);
   const call = await connect(t, new StreamableHTTPClientTransport(url, { requestInit: { headers } }));
   assert.ok((await call("list_editions")).editions.length);
