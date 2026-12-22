@@ -136,6 +136,18 @@ if (process.argv.includes("--http")) {
   const production = process.env.NODE_ENV === "production";
   const app = createMcpExpressApp();
   app.disable("x-powered-by");
+  // Only this public availability check supports cross-origin browser reads.
+  app.get("/mcp", async (req, res, next) => {
+    if (req.query.status !== "1") return next();
+    res.set("Access-Control-Allow-Origin", "*").set("Cache-Control", "no-store");
+    try {
+      const { pages, rows } = await indexFor();
+      if (rows.length && rows.length === pages.size) return res.json({ status: "ok" });
+    } catch (error) {
+      console.error(error);
+    }
+    res.status(503).json({ status: "unavailable" });
+  });
   app.use("/mcp", (req, res, next) => {
     if (!production && req.headers["x-sectional-proxy"]) return res.sendStatus(403);
     const origin = production ? "https://mcp.sectionalappendix.com" : "http://" + req.headers.host;

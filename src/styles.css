@@ -76,3 +76,24 @@ h1 { margin: 10px 0 8px; font-family: "Source Serif 4", Georgia, serif; font-siz
   .platform-lengths { padding: 24px 16px 0; }
   .platform-lengths table :is(th, td) { padding: 8px 5px; }
 }
+
+.site-footer .container { flex-wrap: wrap; }
+.mcp { max-width: 780px; padding: 38px 0 64px; line-height: 1.55; color: #111; }
+.mcp a { color: inherit; text-underline-offset: 3px; }
+.mcp h1 { margin: 44px 0 16px; }
+.mcp h1 + p { font-size: 1.16rem; }
+.mcp h2 { font-size: 1.35rem; margin: 32px 0 10px; }
+.mcp-box { background: white; border: 1px solid #aaa; padding: 20px; margin: 24px 0; font-size: .91rem; }
+.mcp-box h2 { margin: 0; font-size: 1rem; }
+.mcp-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+.mcp-row code { font-size: 1.1rem; user-select: all; overflow-wrap: anywhere; }
+.mcp-row button { cursor: pointer; background: #111; color: white; border: none; padding: 12px 18px; font-weight: bold; }
+.mcp-status::before { display: inline-block; content: ""; width: 9px; height: 9px; background: #888; border-radius: 50%; margin-right: 7px; }
+.mcp-status[data-online=true]::before { background: #167344; }
+.mcp details, .mcp dl div { padding: 12px 0; border-bottom: 1px solid #ccc; }
+.mcp summary { cursor: pointer; font-weight: bold; }
+.mcp details p { margin: 12px 0; }
+.mcp aside, .mcp pre { background: #f2f2f2; padding: 16px; border-left: 3px solid #222; white-space: pre-wrap; overflow-wrap: anywhere; }
+.mcp dl div { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr)); }
+.mcp dt { font-weight: bold; }
+.mcp dd { margin: 0; }

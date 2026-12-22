@@ -62,6 +62,9 @@ test("production allows anonymous lookup even with the old unit environment", as
   const url = new URL(line.toString().match(/http:\/\/\S+/)[0]);
   const headers = { Origin: "https://mcp.sectionalappendix.com" };
   assert.equal((await fetch(url)).status, 405);
+  const status = await fetch(url + "?status=1", { headers: { Origin: "https://sectionalappendix.com" } });
+  assert.equal(status.headers.get("access-control-allow-origin"), "*");
+  assert.deepEqual(await status.json(), { status: "ok" });
   const anonymous = await connect(t, new StreamableHTTPClientTransport(url));
   assert.ok((await anonymous("search_appendix", { query: "Balgray" })).total);
   assert.equal((await fetch(url, { method: "POST", headers: { ...headers, Origin: "https://example.org" } })).status, 403);

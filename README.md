@@ -2,6 +2,44 @@
 
 A searchable React/Vite reference for indexed regional Sectional Appendix pages. Scotland is the first live region.
 
+## Connect your AI with MCP
+
+[![MCP supported](https://img.shields.io/badge/MCP-supported-167344)](https://sectionalappendix.com/mcp)
+
+Use the [connection guide](https://sectionalappendix.com/mcp) to connect a compatible assistant to the public, read-only server. Choose **Streamable HTTP**, enter `https://mcp.sectionalappendix.com/mcp` and select **None** for authentication. No local installation or API key is required.
+
+Try asking “Which diagram shows Balgray? Show me the source scan and compare the September and December 2026 editions.”
+
+- Find records with `search_appendix` and `list_editions`.
+- Inspect diagrams with `get_page`, `get_source_scan` and `get_connections`.
+- Check indexed data with `get_platform_lengths`, `get_route_clearance` and `compare_editions`.
+
+### Codex
+
+Add this entry to [your Codex configuration](https://developers.openai.com/codex/mcp/) in `~/.codex/config.toml`.
+
+```toml
+[mcp_servers.sectional_appendix]
+url = "https://mcp.sectionalappendix.com/mcp"
+```
+
+### VS Code
+
+Merge this server into your [VS Code MCP configuration](https://code.visualstudio.com/docs/agent-customization/mcp-servers) in `.vscode/mcp.json`.
+
+```json
+{
+  "servers": {
+    "sectional_appendix": {
+      "type": "http",
+      "url": "https://mcp.sectionalappendix.com/mcp"
+    }
+  }
+}
+```
+
+See the [MCP tool examples and local setup](mcp/README.md). OCR may contain errors or omissions. Verify information against the official Network Rail publication before operational use.
+
 ## Run locally
 
 Install a current LTS release of [Node.js](https://nodejs.org/), then from the project directory run:
