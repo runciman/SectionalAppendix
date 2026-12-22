@@ -1,6 +1,5 @@
 import { timingSafeEqual } from "node:crypto";
 import { readFile } from "node:fs/promises";
-import { fileURLToPath } from "node:url";
 import { isDeepStrictEqual } from "node:util";
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
@@ -45,25 +44,19 @@ async function search({ query, edition, region, offset, limit }) {
   return { total: matches.length, offset, results };
 }
 
-// Use the site's glob imports and clearance matcher without opening a Vite listener.
-let loader;
-async function createLoader() {
-  const { createServer } = await import("vite");
-  const vite = await createServer({
-    root: fileURLToPath(root), configFile: false, logLevel: "silent",
-    optimizeDeps: { noDiscovery: true },
-    cacheDir: process.env.MCP_CACHE_DIR,
-    server: { middlewareMode: true, hmr: false, ws: false, watch: null },
-  });
-  const { loadPage } = await vite.ssrLoadModule("/src/pages.js");
-  return { vite, loadPage };
-}
-async function lookup(input) {
-  loader ??= createLoader();
-  const { loadPage } = await loader;
-  const page = await loadPage(input);
-  if (!page) return;
-  const { imageSrc, operationalInformation, routeClearance, ...record } = page;
+// Load one precomputed record per request, without a Vite server or module cache.
+async function lookup({ region, lOR, sequence, edition = latest(region) }) {
+  const file = new URL(`tmp/mcp-pages/${edition}/${region}-${lOR}-${sequence}.json`, root);
+  let page;
+  try {
+    page = JSON.parse(await readFile(file, "utf8"));
+  } catch (error) {
+    if (error.code !== "ENOENT") throw error;
+    const { pages } = await indexFor(edition);
+    if (pages.has([region, lOR, sequence].join(":"))) throw error;
+    return;
+  }
+  const { imageSrc, routeClearance, ...record } = page;
   return { record: { ...record, url: link(page) }, imageSrc, routeClearance };
 }
 
@@ -106,7 +99,7 @@ function makeServer() {
         if (error instanceof InputError) return { isError: true, content: [{ type: "text", text: error.message }] };
         console.error(error);
         return { isError: true, content: [{ type: "text", text: error.code === "ENOENT"
-          ? "Missing data. Run node scripts/generate-manifests.mjs and restart." : "Unable to load data. Check server logs." }] };
+          ? "Missing data. Run npm run build:mcp and restart." : "Unable to load data. Check server logs." }] };
       }
     });
   }
@@ -176,5 +169,4 @@ if (process.argv.includes("--http")) {
 } else {
   const server = makeServer();
   await server.connect(new StdioServerTransport());
-  process.stdin.on("end", async () => (await loader)?.vite.close());
 }

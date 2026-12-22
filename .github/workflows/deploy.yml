@@ -31,6 +31,9 @@ jobs:
       - name: Build site
         run: npm run build
 
+      - name: Prepare MCP records
+        run: node --max-old-space-size=4096 mcp/build-pages.mjs
+
       - name: Test site and MCP transports
         run: |
           node --test scripts/*.test.mjs mcp/server.test.mjs

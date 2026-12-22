@@ -12,6 +12,6 @@ if ssh -p 2222 "$remote" "test -d '$base/current'"; then
 fi
 # Hard-link unchanged crops against the active release to limit transfers and disk usage.
 rsync -azRc --chmod=D755,F644 "${reuse[@]}" -e 'ssh -p 2222' \
-  package.json package-lock.json src/ mcp/ public/pages-manifest*.json public/search-index*.json \
+  package.json package-lock.json src/ mcp/ tmp/mcp-pages/ public/pages-manifest*.json public/search-index*.json \
   "$remote:$base/$release/"
 ssh -p 2222 "$remote" "cd '$base' && bash -s -- '$release'" < deploy/activate.sh

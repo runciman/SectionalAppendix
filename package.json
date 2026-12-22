@@ -10,7 +10,8 @@
     "build": "vite build",
     "preview": "vite preview",
     "mcp": "node mcp/server.mjs",
-    "mcp:http": "node mcp/server.mjs --http"
+    "mcp:http": "node mcp/server.mjs --http",
+    "build:mcp": "node scripts/generate-manifests.mjs && node --max-old-space-size=4096 mcp/build-pages.mjs"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.3",

@@ -8,11 +8,11 @@ Use Node.js 22.12+ and run these commands from the repository root.
 
 ```sh
 npm ci
-node scripts/generate-manifests.mjs
+npm run build:mcp
 node --test mcp/server.test.mjs
 ```
 
-Regenerate the manifests and restart the server after each data update. The website build also generates them. Keep the full checkout available. The static website deployment only publishes dist/ and does not start this server.
+Run npm run build:mcp and restart after each data update. This generates the search indexes and resolves page records in tmp/mcp-pages so the serving process only reads individual JSON files. Keep the full checkout available. The static website deployment only publishes dist/ and does not start this server.
 
 ## Connect a client
 
