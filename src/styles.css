@@ -97,3 +97,14 @@ h1 { margin: 10px 0 8px; font-family: "Source Serif 4", Georgia, serif; font-siz
 .mcp dl div { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr)); }
 .mcp dt { font-weight: bold; }
 .mcp dd { margin: 0; }
+
+.match-filters, .match-heading { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.match-filters { margin-bottom: 18px; }
+.match-filters button { padding: 8px 13px; color: #222; background: white; border: 1px solid #aaa; border-radius: 4px; cursor: pointer; font-size: .88rem; }
+.match-filters button:hover { border-color: #111; }
+.match-filters button[aria-pressed=true] { color: white; background: #222; border-color: #222; }
+.match-heading { justify-content: space-between; }
+.search-result .match-kind { color: #222; background: #eee; padding: 3px 8px; border-radius: 3px; font-weight: 600; }
+.search-result strong { font-size: 1.12rem; }
+.search-result { overflow-wrap: anywhere; }
+.match-detail { font-size: .94rem; }

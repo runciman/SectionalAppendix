@@ -17,6 +17,17 @@ function stringField(source, name) {
   const literal = match[1];
   return literal.startsWith('"') ? JSON.parse(literal) : literal.slice(1, -1).replace(/\\(['\\])/g, "$1");
 }
+// Read the quoted entries in a literal string array without executing the data module.
+function stringList(source, name) {
+  const start = source.match(new RegExp(fieldName(name) + "\\s*:\\s*\\["));
+  if (!start) return [];
+  const item = /\s*(?:"((?:\\.|[^"\\])*)"|'((?:\\.|[^'\\])*)')\s*,?/y;
+  item.lastIndex = start.index + start[0].length;
+  const values = [];
+  let match;
+  while ((match = item.exec(source))) values.push((match[1] ?? match[2]).replace(/\\(['"\\])/g, "$1"));
+  return values;
+}
 function numberField(source, name) { const match = source.match(new RegExp(`${fieldName(name)}\\s*:\\s*(\\d+)`)); return match ? Number(match[1]) : undefined; }
 async function readPlatforms(source, region) {
   try {
@@ -38,13 +49,18 @@ async function makeRecords(sourceRoot, region, platforms) { return Promise.all((
     yards != null && `${yards}yd ${yards}yds ${yards} yards ${yards} yd`,
   ].filter(Boolean).join(" ")).join(" ");
   const text = terms ? source + " " + terms : source;
-  return { ...record, searchText: `${record.id} ${text.replace(/[^a-z0-9]+/gi, " ")}`.toLowerCase() };
+  const context = {
+    locations: stringList(source, "locations").filter(value => value !== record.location),
+    connections: stringList(source, "connections"),
+    stations: [...new Set(lengths.map(row => row.station))],
+  };
+  return { ...record, context, searchText: `${record.id} ${text.replace(/[^a-z0-9]+/gi, " ")}`.toLowerCase() };
 })); }
 async function writeIndexes(suffix, records) {
   records.sort((a, b) => a.region.localeCompare(b.region) || (a.pdfPage ?? 0) - (b.pdfPage ?? 0));
-  const pages = records.map(({ searchText, ...record }) => record);
-  const search = records.map(({ id, searchText, title, location, lOR, sequence, region }) =>
-    ({ id, searchText, title, location, lOR, sequence, region }));
+  const pages = records.map(({ searchText, context, ...record }) => record);
+  const search = records.map(({ id, searchText, title, location, lOR, sequence, region, context }) =>
+    ({ id, searchText, title, location, lOR, sequence, region, ...context }));
   await writeFile(join(outputRoot, `pages-manifest${suffix}.json`), JSON.stringify(pages));
   await writeFile(join(outputRoot, `search-index${suffix}.json`), JSON.stringify(search));
 }

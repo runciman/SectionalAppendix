@@ -52,9 +52,9 @@ function navigate(path) {
 function App({ route }) {
   const [query, setQuery] = useState("");
   const [pages, setPages] = useState([]);
-  const [resultIds, setResultIds] = useState([]);
+  const [response, setResponse] = useState(null);
+  const [filter, setFilter] = useState("All");
   const [searchPage, setSearchPage] = useState(0);
-  const [searchTotal, setSearchTotal] = useState(0);
   const [details, setDetails] = useState(new Map());
   const [searchReady, setSearchReady] = useState(false);
   const worker = useRef();
@@ -72,13 +72,25 @@ function App({ route }) {
     instance.postMessage({ type: "initialise", url: `${import.meta.env.BASE_URL}search-index${suffix}.json${dataVersion}` });
     instance.onmessage = ({ data }) => {
       if (data.type === "ready") setSearchReady(true);
-      if (data.type === "results") { setResultIds(data.ids); setSearchTotal(data.total); }
+      if (data.type === "results") setResponse(data);
     };
     return () => instance.terminate();
   }, [suffix]);
-  useEffect(() => { if (searchReady) worker.current?.postMessage({ type: "search", query, page: searchPage, requestId: `${query}:${searchPage}` }); }, [query, searchPage, searchReady]);
+  useEffect(() => {
+    if (searchReady && query.trim()) worker.current?.postMessage({ type: "search", query });
+  }, [query, searchReady]);
   const pageById = useMemo(() => new Map(pages.map((page) => [pageKey(page), page])), [pages]);
-  const results = resultIds.map((id) => pageById.get(id.replaceAll(":", ":"))).filter(Boolean);
+  const groups = response?.query === query ? response.groups : {};
+  const all = Object.values(groups).flat();
+  const matches = groups[filter] ?? all;
+  const searchTotal = matches.length;
+  const results = matches.slice(searchPage * 50, (searchPage + 1) * 50);
+  const categories = Object.entries(groups).filter(([, hits]) => hits.length);
+  function changeQuery(value) {
+    setQuery(value);
+    setFilter("All");
+    setSearchPage(0);
+  }
   const liveRegions = useMemo(() => new Set(pages.map((page) => page.region)), [pages]);
   const sequenceGroups = useMemo(() => pages.reduce((groups, page) => {
     const key = collectionKey(page.region, page.lOR);
@@ -92,14 +104,14 @@ function App({ route }) {
   const connectionLORs = useMemo(() => new Map(pages.map((page) => [page.lOR, page.region])), [pages]);
 
   const openSearchResult = (page) => {
-    window.history.replaceState({ searchQuery: query, searchPage }, "", window.location.href);
-    setQuery("");
-    setSearchPage(0);
+    window.history.replaceState({ searchQuery: query, searchPage, filter }, "", window.location.href);
+    changeQuery("");
     navigate(pagePath(page));
   };
 
   useEffect(() => {
     const onPopState = (event) => {
+      setFilter(event.state?.filter ?? "All");
       setQuery(event.state?.searchQuery ?? "");
       setSearchPage(event.state?.searchPage ?? 0);
     };
@@ -132,7 +144,7 @@ function App({ route }) {
         <option value="">Latest by region</option>
         {(route.region ? editionsForRegion(route.region) : editions).map(item => <option key={item.id} value={item.id}>{item.label}</option>)}
       </select></label>}
-      <label className="search" htmlFor="appendix-search"><SearchIcon /><input id="appendix-search" type="search" aria-label="Search the sectional appendix" value={query} onChange={(event) => { setQuery(event.target.value); setSearchPage(0); }} placeholder="Search locations, routes, signalling, speeds…" autoComplete="off" />{query && <button type="button" onClick={() => { setQuery(""); setSearchPage(0); }}>Clear</button>}</label>
+      <label className="search" htmlFor="appendix-search"><SearchIcon /><input id="appendix-search" type="search" aria-label="Search the sectional appendix" value={query} onChange={(event) => changeQuery(event.target.value)} placeholder="Search locations, routes, signalling, speeds…" autoComplete="off" />{query && <button type="button" onClick={() => changeQuery("")}>Clear</button>}</label>
     </div></section>
 
     {!routeIsLive && !hasSearch && <RegionIndex liveRegions={liveRegions} />}
@@ -148,11 +160,41 @@ function App({ route }) {
       <div className="lor-collection-layout"><aside className="sequence-sidebar"><p className="section-label">Sequence index</p><nav aria-label={`${route.lOR} sequence index`}>{routePages.map((page) => <a key={pageKey(page)} href={`#${pageAnchor(page)}`}><strong>SEQ {page.sequence}</strong><span>{page.location}</span></a>)}</nav></aside><div className="page-results">{routePages.map((page, index) => details.get(pageKey(page)) && <PageDetail key={pageKey(page)} page={details.get(pageKey(page))} previous={routePages[index - 1]} next={routePages[index + 1]} connectionTargets={connectionTargets} connectionLORs={connectionLORs} inCollection />)}</div></div>
     </section>}
     {hasSearch && <section className="content container" aria-live="polite">
+      {response?.query !== query || !pages.length ? <p>Searching…</p> : <>
       <div className="result-summary"><p>{searchTotal} {searchTotal === 1 ? "page" : "pages"} found</p><span>{pages.length} indexed PDF pages</span></div>
-      {results.length ? <><div className="search-results">{results.map((page) => <a key={pageKey(page)} className="search-result" href={pagePath(page)} onClick={(event) => { event.preventDefault(); openSearchResult(page); }}><span>{page.region} · {page.lOR} · SEQ {page.sequence}</span><strong>{page.title}</strong><small>{page.location}</small></a>)}</div>{searchTotal > 50 && <nav className="search-pagination" aria-label="Search result pages"><button type="button" disabled={searchPage === 0} onClick={() => setSearchPage((page) => page - 1)}>Previous</button><span>Showing {searchPage * 50 + 1}–{Math.min((searchPage + 1) * 50, searchTotal)} of {searchTotal}</span><button type="button" disabled={(searchPage + 1) * 50 >= searchTotal} onClick={() => setSearchPage((page) => page + 1)}>Next</button></nav>}</> : <EmptyState query={query} />}
+      {categories.length > 1 && <div className="match-filters" role="group" aria-label="Filter by match type">
+        {[["All", all], ...categories].map(([kind, hits]) =>
+          <button key={kind} aria-pressed={kind === filter} onClick={() => { setFilter(kind); setSearchPage(0); }}>
+            {kind} ({hits.length})
+          </button>)}
+      </div>}
+      {results.length ? <><div className="search-results">{results.map(hit =>
+        <SearchResult key={hit.id} page={pageById.get(hit.id)} hit={hit} open={openSearchResult} />
+      )}</div>{searchTotal > 50 && <nav className="search-pagination" aria-label="Search result pages"><button type="button" disabled={searchPage === 0} onClick={() => setSearchPage((page) => page - 1)}>Previous</button><span>Showing {searchPage * 50 + 1}–{Math.min((searchPage + 1) * 50, searchTotal)} of {searchTotal}</span><button type="button" disabled={(searchPage + 1) * 50 >= searchTotal} onClick={() => setSearchPage((page) => page + 1)}>Next</button></nav>}</> : <EmptyState query={query} />}
+      </>}
     </section>}
     <footer className="site-footer"><div className="container"><span>All data provided by <a href="https://www.networkrail.co.uk/industry-and-commercial/information-for-operators/national-electronic-sectional-appendix/" target="_blank" rel="noreferrer">Network Rail's Sectional Appendix</a>.</span><a href="/mcp">Connect your AI</a><span className="build-reference">Build {buildCommitUrl ? <a href={buildCommitUrl} target="_blank" rel="noreferrer"><code>{buildCommit.slice(0, 7)}</code></a> : <code>unknown</code>}</span></div></footer>
   </main>;
+}
+
+function SearchResult({ page, hit, open }) {
+  if (!page) return null;
+  const mileage = /[0-9]/.test(page.mileage) ? page.mileage : "";
+  const facts = [page.elr && `ELR ${page.elr}`, mileage, page.pdfPage && `PDF p. ${page.pdfPage}`].filter(Boolean);
+  return <a className="search-result" href={pagePath(page)} onClick={event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    open(page);
+  }}>
+    <div className="match-heading">
+      <span>{regionNames.get(page.region)} · {page.lOR} · SEQ {page.sequence}</span>
+      {hit.kind !== "Other" && <span className="match-kind">{hit.kind} match</span>}
+    </div>
+    <strong>{page.location || page.title}</strong>
+    {hit.detail && <div className="match-detail">{hit.detail}</div>}
+    {page.location && page.title !== page.location && <span>Route · {page.title}</span>}
+    <small>{facts.join(" · ")}</small>
+  </a>;
 }
 
 function RegionIndex({ liveRegions }) {
