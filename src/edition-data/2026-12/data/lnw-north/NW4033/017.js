@@ -15,9 +15,9 @@ export default {
   lastUpdated: "15/02/2025",
   location: "Drigg approach",
   mileage: "See source diagram",
-  locations: ["Drigg approach"],
+  locations: ["Bootle (Cumbria)", "Drigg approach"],
   connections: [],
   signalling: ["Drigg SB", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW4033 sequence 017, Carnforth North Jn to Carlisle South Jn via Barrow, Module NW4, physical PDF page 497, document page 74. Table A covers Drigg approach, with mileage, running lines, speed restrictions, Drigg SB signalling, GSM-R and associated remarks.",
+  transcription: "NW4033 sequence 017, Carnforth North Jn to Carlisle South Jn via Barrow, Module NW4, physical PDF page 497, document page 74. Table A covers Drigg approach, with mileage, running lines, speed restrictions, Drigg SB signalling, GSM-R and associated remarks. Station labels: Bootle (Cumbria).",
 };

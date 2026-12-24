@@ -15,9 +15,9 @@ export default {
   lastUpdated: "25/04/2026",
   location: "Twickenham route toward Virginia Water",
   mileage: "Mileage from 19m 43ch shown",
-  locations: ["Virginia Water"],
+  locations: ["Egham", "Virginia Water"],
   connections: [],
   signalling: ["GSM-R", "TCB Basingstoke ROC (BEF)", "DC: Raynes Park"],
   speeds: ["20 and 40 mph restrictions shown"],
-  transcription: "SW210 sequence 008, Clapham Junction to Reading, physical PDF page 817, document page 181. Twickenham route toward Virginia Water, with Basingstoke ROC signalling and speeds.",
+  transcription: "SW210 sequence 008, Clapham Junction to Reading, physical PDF page 817, document page 181. Twickenham route toward Virginia Water, with Basingstoke ROC signalling and speeds. Station labels: Egham.",
 };

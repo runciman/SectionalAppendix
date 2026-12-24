@@ -15,9 +15,9 @@ export default {
   lastUpdated: "09/03/2024",
   location: "Settle and Settle Junction",
   mileage: "See source diagram",
-  locations: ["Settle and Settle Junction"],
+  locations: ["Settle", "Settle and Settle Junction"],
   connections: [],
   signalling: ["York ROC / local signal box details are shown on the source table", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW9901 sequence 004, Gargrave to Carlisle South Jn, ELR SAC, Module NW10, physical PDF page 879, document page 10. Table A covers Settle and Settle Junction, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks.",
+  transcription: "NW9901 sequence 004, Gargrave to Carlisle South Jn, ELR SAC, Module NW10, physical PDF page 879, document page 10. Table A covers Settle and Settle Junction, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks. Station labels: Settle.",
 };

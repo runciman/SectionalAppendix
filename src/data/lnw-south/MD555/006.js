@@ -12,11 +12,11 @@ const page401 = {
   imageAlt: "Original source-PDF Table A extract for MD555 sequence 006.",
   location: "Water Orton East Jn",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Water Orton East Jn"],
+  locations: ["Water Orton", "Water Orton East Jn"],
   connections: ["MD501 sequence 003"],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "MD555 sequence 006, Nuneaton North Jn to Water Orton East Jn, physical PDF page 401. Water Orton East Jn. Mileages, signalling and speed restrictions are shown in the source table."
+  transcription: "MD555 sequence 006, Nuneaton North Jn to Water Orton East Jn, physical PDF page 401. Water Orton East Jn. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Water Orton."
 };
 
 export default page401;

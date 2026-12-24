@@ -26,6 +26,9 @@ test("stdio tools return edition-specific data and original scan", async t => {
   await call("get_page", { ...page, sequence: "999" }, true);
   await call("get_source_scan", { ...page, region: "../" }, true);
   await call("compare_editions", { ...page, from, to: from }, true);
+  const matches = await call("search_appendix", { query: "crs:ecr", edition: to });
+  assert.equal(matches.results[0].id, "ksw:SO500:009");
+  assert.deepEqual(matches.results[0].matchedStation, { code: "ECR", name: "East Croydon" });
   const query = "Balgray";
   assert.equal((await call("search_appendix", { query, edition: from })).total, 0);
   assert.equal((await call("search_appendix", { query, edition: to })).results[0].id, "scotland:SC053:001");

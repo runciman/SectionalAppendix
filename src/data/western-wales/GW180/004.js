@@ -15,7 +15,7 @@ const page320 = {
   lastUpdated: "23/05/2026",
   location: "Heathrow Central branch to Heathrow Terminal 4",
   mileage: "23965m to 26520m",
-  locations: [
+  stationAliases: ["Heathrow Terminal 4 Rail"], locations: [
     "Branch start - 23965m",
     "Pier 7 Escape Shaft - 24301m",
     "Sealand Road Escape Shaft - 25389m",

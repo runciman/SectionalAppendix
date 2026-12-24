@@ -15,9 +15,9 @@ export default {
   lastUpdated: "27/09/2025",
   location: "Formby area",
   mileage: "See source diagram",
-  locations: ["Formby area"],
+  locations: ["Hightown", "Formby", "Freshfield", "Ainsdale", "Formby area"],
   connections: [],
   signalling: ["Merseyrail signalling and control details are shown on the source table", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW8001 sequence 010, Hunts Cross West Jn to Southport, Module NW8, physical PDF page 769, document page 21. Table A covers Formby area, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks.",
+  transcription: "NW8001 sequence 010, Hunts Cross West Jn to Southport, Module NW8, physical PDF page 769, document page 21. Table A covers Formby area, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks. Station labels: Hightown, Formby, Freshfield, Ainsdale.",
 };

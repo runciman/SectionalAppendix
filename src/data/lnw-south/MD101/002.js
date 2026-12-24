@@ -11,7 +11,7 @@ const page123 = {
   imageAlt: "Original source-PDF Table A extract for MD101 sequence 002.",
   location: "Euston / Park Street Tunnels",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Euston / Park Street Tunnels"],
+  stationAliases: ["London Euston"], locations: ["Euston / Park Street Tunnels"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],

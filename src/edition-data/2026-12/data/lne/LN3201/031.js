@@ -12,9 +12,9 @@ export default {
   imageAlt: "Original source-PDF table extract from December 2026, physical page 439, LN3201 sequence 031.",
   location: "Sileby",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Sileby"],
+  locations: ["Syston", "Sileby"],
   connections: ["Melton Mowbray, LN3615 sequence 011", "Melton Mowbray, LN3234 sequence 001"],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "LN3201 sequence 031, St. Pancras to Tapton Jn (via Derby), physical PDF page 439. Sileby. Mileages, signalling and speed restrictions are shown in the source table.",
+  transcription: "LN3201 sequence 031, St. Pancras to Tapton Jn (via Derby), physical PDF page 439. Sileby. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Syston.",
 };

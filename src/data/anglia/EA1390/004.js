@@ -12,11 +12,11 @@ const page290 = {
   imageAlt: "Original source-PDF Table A extract for EA1390 sequence 004.",
   location: "Barking Tilbury Line Junction East to Pitsea Junction",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Barking Tilbury Line Junction East", "Pitsea Junction"],
+  locations: ["Rainham", "Barking Tilbury Line Junction East", "Pitsea Junction"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "EA1390 sequence 004, Barking Tilbury Line Junction East to Pitsea Junction, physical PDF page 290. Barking Tilbury Line Junction East to Pitsea Junction. Mileages, signalling and speed restrictions are shown in the source table."
+  transcription: "EA1390 sequence 004, Barking Tilbury Line Junction East to Pitsea Junction, physical PDF page 290. Barking Tilbury Line Junction East to Pitsea Junction. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Rainham."
 };
 
 export default page290;

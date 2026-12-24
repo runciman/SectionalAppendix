@@ -15,7 +15,7 @@ export default {
   lastUpdated: "07/12/2019",
   location: "Warrington West to Halewood",
   mileage: "approximately 17m onward",
-  locations: ["Warrington West", "Sankey", "Widnes", "Hough Green", "Halewood"],
+  stationAliases: ["Sankey for Penketh"], locations: ["Warrington West", "Sankey", "Widnes", "Hough Green", "Halewood"],
   connections: [],
   signalling: ["TCB", "Warrington Central signal box", "GSM-R"],
   speeds: ["route speeds are shown; see source"],

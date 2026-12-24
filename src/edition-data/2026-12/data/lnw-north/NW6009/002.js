@@ -15,9 +15,9 @@ export default {
   lastUpdated: "04/10/2025",
   location: "Walkden and Atherton",
   mileage: "See source diagram",
-  locations: ["Walkden and Atherton"],
+  locations: ["Walkden", "Atherton", "Hag Fold", "Daisy Hill", "Walkden and Atherton"],
   connections: ["NW6013 sequence 001"],
   signalling: ["Manchester ROC / Manchester Piccadilly SCC / Wigan Wallgate SB as shown", "TCB", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW6009 sequence 002, Windsor Bridge North Jn to Southport, Module NW6, physical PDF page 651, document page 29. Table A covers Walkden and Atherton, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks.",
+  transcription: "NW6009 sequence 002, Windsor Bridge North Jn to Southport, Module NW6, physical PDF page 651, document page 29. Table A covers Walkden and Atherton, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks. Station labels: Walkden, Atherton, Hag Fold, Daisy Hill.",
 };

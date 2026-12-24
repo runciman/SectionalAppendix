@@ -12,9 +12,9 @@ export default {
   imageAlt: "Original source-PDF table extract from December 2026, physical page 238, LN120 sequence 001.",
   location: "Wood Green South Jn",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Wood Green South Jn"],
+  locations: ["Bowes Park", "Palmers Green", "Winchmore Hill", "Grange Park", "Enfield Chase", "Wood Green South Jn"],
   connections: ["See LN101, sequence 005"],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "LN120 sequence 001, Wood Green South Jn to Langley Jn via Hertford, physical PDF page 238. Wood Green South Jn. Mileages, signalling and speed restrictions are shown in the source table.",
+  transcription: "LN120 sequence 001, Wood Green South Jn to Langley Jn via Hertford, physical PDF page 238. Wood Green South Jn. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Bowes Park, Palmers Green, Winchmore Hill, Grange Park, Enfield Chase.",
 };

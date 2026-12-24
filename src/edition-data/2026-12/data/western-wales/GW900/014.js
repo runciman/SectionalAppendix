@@ -15,10 +15,10 @@ export default {
   lastUpdated: "05/09/2026",
   location: "Llanharan and Pencoed",
   mileage: "approximately 183m 72ch to 189m 75ch",
-  locations: ["Llanharan and Pencoed"],
+  locations: ["Llanharan", "Pencoed", "Llanharan and Pencoed"],
   connections: ["Connections and junction routes are shown on the source diagram"],
   signalling: ["TCB Wales Rail Operating Centre", "GSM-R", "Axle-counter areas are shown"],
   speeds: ["Multiple line-specific speed indications are shown; refer to the source extract for exact line alignment"],
   equipment: "The source diagram shows line-specific electrification, junction, platform and signalling details where applicable.",
-  transcription: "GW900, sequence 014. Pilning to Fishguard Harbour, ELR SWM2, Wales route; WR2 physical PDF page 654, document page 430, last updated 05/09/2026. Covers Llanharan and Pencoed, approximately 183m 72ch to 189m 75ch. TCB Wales Rail Operating Centre; GSM-R; axle-counter areas and multiple line-specific speed indications are shown. Exact speeds and transitions remain aligned to the source extract. Known low rail adhesion Up Main 188m48ch to 187m39ch.",
+  transcription: "GW900, sequence 014. Pilning to Fishguard Harbour, ELR SWM2, Wales route; WR2 physical PDF page 654, document page 430, last updated 05/09/2026. Covers Llanharan and Pencoed, approximately 183m 72ch to 189m 75ch. TCB Wales Rail Operating Centre; GSM-R; axle-counter areas and multiple line-specific speed indications are shown. Exact speeds and transitions remain aligned to the source extract. Known low rail adhesion Up Main 188m48ch to 187m39ch. Station labels: Llanharan, Pencoed.",
 };

@@ -15,10 +15,10 @@ export default {
   lastUpdated: "20/07/2024",
   location: "Cornbrook to Trafford Park",
   mileage: "approximately 32m 20ch onward",
-  locations: ["Cornbrook", "Trafford Park East Junction", "Trafford Park"],
+  stationAliases: ["Manchester United Football Club"], locations: ["United FC Halt", "Cornbrook", "Trafford Park East Junction", "Trafford Park"],
   connections: ["Manchester Oxford Road", "Trafford Park lines"],
   signalling: ["TCB", "Manchester ROC Oxford Road Workstation", "GSM-R"],
   speeds: ["route and junction speeds are shown; see source"],
   equipment: "Trafford Park junctions, loops and ELR transitions are shown.",
-  transcription: "NW6003 sequence 002, Castlefield Jn to Allerton Jn, ELRs MAJ, TPS1, TPS2 and TPS3. Physical PDF page 632, document page 20. Cornbrook and Trafford Park junctions; TCB and GSM-R.",
+  transcription: "NW6003 sequence 002, Castlefield Jn to Allerton Jn, ELRs MAJ, TPS1, TPS2 and TPS3. Physical PDF page 632, document page 20. Cornbrook and Trafford Park junctions; TCB and GSM-R. Station labels: United FC Halt.",
 };

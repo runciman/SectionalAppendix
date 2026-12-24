@@ -12,9 +12,9 @@ export default {
   imageAlt: "Original source-PDF table extract from December 2026, physical page 539, LN3615 sequence 002.",
   location: "Helpston Jn",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Helpston Jn"],
+  locations: ["Stamford", "Helpston Jn"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "LN3615 sequence 002, Helpston Jn to Syston South Jn, physical PDF page 539. Helpston Jn. Mileages, signalling and speed restrictions are shown in the source table.",
+  transcription: "LN3615 sequence 002, Helpston Jn to Syston South Jn, physical PDF page 539. Helpston Jn. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Stamford.",
 };

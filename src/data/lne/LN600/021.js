@@ -12,11 +12,11 @@ const page356 = {
   imageAlt: "Original source-PDF Table A extract for LN600 sequence 021.",
   location: "Morpeth",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Morpeth"],
+  locations: ["Pegswood", "Morpeth"],
   connections: ["Hepscott Junction, LN696 sequence 001", "Hepscott Junction, LN694 sequence 002"],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "LN600 sequence 021, Shaftholme Jn. to Reston GSP, physical PDF page 356. Morpeth. Mileages, signalling and speed restrictions are shown in the source table."
+  transcription: "LN600 sequence 021, Shaftholme Jn. to Reston GSP, physical PDF page 356. Morpeth. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Pegswood."
 };
 
 export default page356;

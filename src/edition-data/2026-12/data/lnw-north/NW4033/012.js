@@ -15,9 +15,9 @@ export default {
   lastUpdated: "27/09/2025",
   location: "Askam area",
   mileage: "See source diagram",
-  locations: ["Askam area"],
+  locations: ["Askam", "Kirkby-In-Furness", "Askam area"],
   connections: [],
   signalling: ["Askam SB", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW4033 sequence 012, Carnforth North Jn to Carlisle South Jn via Barrow, Module NW4, physical PDF page 492, document page 69. Table A covers Askam area, with mileage, running lines, speed restrictions, Askam SB signalling, GSM-R and associated remarks.",
+  transcription: "NW4033 sequence 012, Carnforth North Jn to Carlisle South Jn via Barrow, Module NW4, physical PDF page 492, document page 69. Table A covers Askam area, with mileage, running lines, speed restrictions, Askam SB signalling, GSM-R and associated remarks. Station labels: Askam, Kirkby-In-Furness.",
 };

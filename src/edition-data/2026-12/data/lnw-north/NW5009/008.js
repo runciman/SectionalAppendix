@@ -15,9 +15,9 @@ export default {
   lastUpdated: "30/08/2022",
   location: "Kidsgrove and Kidsgrove Jn",
   mileage: "See source diagram",
-  locations: ["Kidsgrove and Kidsgrove Jn"],
+  locations: ["Kidsgrove", "Kidsgrove and Kidsgrove Jn"],
   connections: ["NW1005 sequence 001"],
   signalling: ["Stoke-on-Trent SCC / Manchester ROC as shown", "TCB", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW5009 sequence 008, Colwich Jn to Cheadle Hulme, ELR CMD2 / CMD1, Module NW5, physical PDF page 572, document page 35. Table A covers Kidsgrove and Kidsgrove Jn, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks.",
+  transcription: "NW5009 sequence 008, Colwich Jn to Cheadle Hulme, ELR CMD2 / CMD1, Module NW5, physical PDF page 572, document page 35. Table A covers Kidsgrove and Kidsgrove Jn, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks. Station labels: Kidsgrove.",
 };

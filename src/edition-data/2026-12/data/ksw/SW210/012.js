@@ -15,9 +15,9 @@ export default {
   lastUpdated: "25/04/2026",
   location: "Wokingham Junction",
   mileage: "Wokingham Junction 36m 35ch; bracketed mileage shown",
-  locations: ["Wokingham Junction", "Bracknell", "Crowthorne"],
+  locations: ["Wokingham", "Winnersh", "Winnersh Triangle", "Wokingham Junction", "Bracknell", "Crowthorne"],
   connections: ["Bracknell", "Crowthorne, SW265 sequence 004"],
   signalling: ["GSM-R", "TCB Basingstoke ROC (BEF)", "DC: Eastleigh"],
   speeds: ["30, 40, 45 and 70 mph restrictions shown"],
-  transcription: "SW210 sequence 012, Clapham Junction to Reading, physical PDF page 821, document page 185. Wokingham Junction with Bracknell and Crowthorne connections, bracketed mileage and speeds.",
+  transcription: "SW210 sequence 012, Clapham Junction to Reading, physical PDF page 821, document page 185. Wokingham Junction with Bracknell and Crowthorne connections, bracketed mileage and speeds. Station labels: Wokingham, Winnersh, Winnersh Triangle.",
 };

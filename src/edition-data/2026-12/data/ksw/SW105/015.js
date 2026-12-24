@@ -15,7 +15,7 @@ export default {
   lastUpdated: "21/10/2023",
   location: "Farnborough",
   mileage: "Farnborough 33m 17ch",
-  locations: ["Farnborough"],
+  stationAliases: ["Farnborough Main"], locations: ["Farnborough"],
   connections: [],
   signalling: ["GSM-R", "TCB Woking SB", "DC: Eastleigh"],
   speeds: ["90 and 100 mph restrictions shown"],

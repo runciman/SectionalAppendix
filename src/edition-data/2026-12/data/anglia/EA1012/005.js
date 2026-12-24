@@ -12,9 +12,9 @@ export default {
   imageAlt: "Original source-PDF table extract from December 2026, physical page 149, EA1012 sequence 005.",
   location: "Ipswich to Trowse Junction",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Ipswich", "Trowse Junction"],
+  locations: ["Diss", "Ipswich", "Trowse Junction"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "EA1012 sequence 005, Ipswich to Trowse Junction, physical PDF page 149. Ipswich to Trowse Junction. Mileages, signalling and speed restrictions are shown in the source table.",
+  transcription: "EA1012 sequence 005, Ipswich to Trowse Junction, physical PDF page 149. Ipswich to Trowse Junction. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Diss.",
 };

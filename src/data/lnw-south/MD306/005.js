@@ -12,13 +12,13 @@ const page262 = {
   imageAlt: "Original source-PDF Table A extract for MD306 sequence 005.",
   location: "Camp Hill / Moseley connection",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Camp Hill / Moseley connection"],
+  locations: ["Kings Norton", "Camp Hill / Moseley connection"],
   connections: [
     "Connection — MD570, sequence 004",
   ],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "MD306 sequence 005, Birmingham New Street to Ashchurch (Excl.) (via Dunhampstead), physical PDF page 262. Camp Hill / Moseley connection. Mileages, signalling and speed restrictions are shown in the source table."
+  transcription: "MD306 sequence 005, Birmingham New Street to Ashchurch (Excl.) (via Dunhampstead), physical PDF page 262. Camp Hill / Moseley connection. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Kings Norton."
 };
 
 export default page262;

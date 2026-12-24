@@ -14,10 +14,10 @@ export default {
   lastUpdated: "04/11/2017",
   location: "Deansgate and Manchester Central area",
   mileage: "See source diagram",
-  locations: ["Deansgate and Manchester Central area"],
+  locations: ["Deansgate", "Deansgate and Manchester Central area"],
   connections: ["NW6003 sequence 001", "NW6004 sequence 001"],
   signalling: ["Manchester Piccadilly SCC / Manchester ROC as shown", "TCB", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW6001 sequence 003, Manchester Piccadilly East Jn. to Euxton Jn., Module NW6, physical PDF page 623, document page 13. Table A covers Deansgate and Manchester Central area, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks.",
+  transcription: "NW6001 sequence 003, Manchester Piccadilly East Jn. to Euxton Jn., Module NW6, physical PDF page 623, document page 13. Table A covers Deansgate and Manchester Central area, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks. Station labels: Deansgate.",
   elr: "COL",
 };

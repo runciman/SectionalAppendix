@@ -15,9 +15,9 @@ export default {
   lastUpdated: "22/09/2018",
   location: "Edgeley Jn No.2 to Mickle Trafford",
   mileage: "See source diagram",
-  locations: ["Edgeley Jn No.2", "Mickle Trafford"],
+  locations: ["Navigation Road", "Edgeley Jn No.2", "Mickle Trafford"],
   connections: ["NW3027 sequence 001"],
   signalling: ["TCB", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW3023 sequence 003, Edgeley Jn No.2 to Mickle Trafford, ELR SJD / CDM1, Module NW3 physical PDF page 369, document page 68, last updated 22/09/2018. Locations include Edgeley Jn No.2; Mickle Trafford. The source Table A diagram shows mileage, running lines, speed restrictions, signalling and associated remarks.",
+  transcription: "NW3023 sequence 003, Edgeley Jn No.2 to Mickle Trafford, ELR SJD / CDM1, Module NW3 physical PDF page 369, document page 68, last updated 22/09/2018. Locations include Edgeley Jn No.2; Mickle Trafford. The source Table A diagram shows mileage, running lines, speed restrictions, signalling and associated remarks. Station labels: Navigation Road.",
 };

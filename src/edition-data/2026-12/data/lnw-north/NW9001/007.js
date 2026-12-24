@@ -15,9 +15,9 @@ export default {
   lastUpdated: "16/05/2026",
   location: "Edgeley Jn No.1 area",
   mileage: "See source diagram",
-  locations: ["Edgeley Jn No.1 area"],
+  locations: ["Woodsmoor", "Davenport", "Edgeley Jn No.1 area"],
   connections: ["NW5001 sequence 008"],
   signalling: ["Signalling and control details are shown on the source table", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram where present."],
-  transcription: "NW9001 sequence 007, Earles Sidings (Incl.) to Edgeley Jn No.1, Module NW9, physical PDF page 826, document page 17. Standard Table A entry.",
+  transcription: "NW9001 sequence 007, Earles Sidings (Incl.) to Edgeley Jn No.1, Module NW9, physical PDF page 826, document page 17. Standard Table A entry. Station labels: Woodsmoor, Davenport.",
 };

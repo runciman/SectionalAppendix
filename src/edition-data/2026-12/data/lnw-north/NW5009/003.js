@@ -15,9 +15,9 @@ export default {
   lastUpdated: "10/05/2025",
   location: "Stoke Jn and Stoke-on-Trent area",
   mileage: "See source diagram",
-  locations: ["Stoke Jn and Stoke-on-Trent area"],
+  locations: ["Barlaston", "Wedgwood", "Stoke Jn and Stoke-on-Trent area"],
   connections: ["NW5010 sequence 001"],
   signalling: ["Stoke-on-Trent SCC / Manchester ROC as shown", "TCB", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW5009 sequence 003, Colwich Jn to Cheadle Hulme, ELR CMD2, Module NW5, physical PDF page 567, document page 30. Table A covers Stoke Jn and Stoke-on-Trent area, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks.",
+  transcription: "NW5009 sequence 003, Colwich Jn to Cheadle Hulme, ELR CMD2, Module NW5, physical PDF page 567, document page 30. Table A covers Stoke Jn and Stoke-on-Trent area, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks. Station labels: Barlaston, Wedgwood.",
 };

@@ -15,7 +15,7 @@ export default {
   lastUpdated: "28/05/2016",
   location: "Canning Street Jn to Conway Park",
   mileage: "1m 60ch to 2m 24ch",
-  locations: ["Canning Street Jn", "Hamilton Square", "Hamilton Square Jn", "Conway Park"],
+  stationAliases: ["Birkenhead Hamilton Square"], locations: ["Canning Street Jn", "Hamilton Square", "Hamilton Square Jn", "Conway Park"],
   connections: ["NW8013 sequence 001"],
   signalling: ["TCB Merseyrail SB", "GSM-R", "AWS not provided", "Lines underground except Conway Park station"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],

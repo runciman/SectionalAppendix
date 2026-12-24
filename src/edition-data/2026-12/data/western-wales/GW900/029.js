@@ -15,10 +15,10 @@ export default {
   lastUpdated: "05/09/2026",
   location: "Clunderwen to Letterston",
   mileage: "approximately 270m to 280m",
-  locations: ["Clunderwen Road", "Clarbeston Road Junction and signal box", "Spittal Tunnel", "Letterston"],
+  locations: ["Clarbeston Road", "Clunderwen Road", "Clarbeston Road Junction and signal box", "Spittal Tunnel", "Letterston"],
   connections: ["To Haverfordwest GW960 sequence 001", "To Trecwn"],
   signalling: ["GSM-R", "Source table identifies the applicable signal box or control workstation"],
   speeds: ["Line-specific speed indications are shown; refer to source extract for exact alignment"],
   equipment: "Level crossings, platforms and signalling equipment are shown where applicable.",
-  transcription: "GW900, sequence 029. Pilning To Fishguard Harbour, ELR SWM2; CRL; NPF, Wales route; WR2 physical PDF page 669, document page 445, last updated 05/09/2026. Covers Clunderwen to Letterston, approximately 270m to 280m. Locations: Clunderwen Road; Clarbeston Road Junction and signal box; Spittal Tunnel; Letterston. Source diagram shows GSM-R, signalling/workstation control, level crossings, platforms and line-specific speed indications; exact dense-diagram alignment is preserved in the source extract.",
+  transcription: "GW900, sequence 029. Pilning To Fishguard Harbour, ELR SWM2; CRL; NPF, Wales route; WR2 physical PDF page 669, document page 445, last updated 05/09/2026. Covers Clunderwen to Letterston, approximately 270m to 280m. Locations: Clunderwen Road; Clarbeston Road Junction and signal box; Spittal Tunnel; Letterston. Source diagram shows GSM-R, signalling/workstation control, level crossings, platforms and line-specific speed indications; exact dense-diagram alignment is preserved in the source extract. Station labels: Clarbeston Road.",
 };

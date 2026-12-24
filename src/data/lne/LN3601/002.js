@@ -12,11 +12,11 @@ const page533 = {
   imageAlt: "Original source-PDF Table A extract for LN3601 sequence 002.",
   location: "Kettering",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Kettering"],
+  locations: ["Corby", "Kettering"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "LN3601 sequence 002, Kettering North Jn to Manton Jn, physical PDF page 533. Kettering. Mileages, signalling and speed restrictions are shown in the source table."
+  transcription: "LN3601 sequence 002, Kettering North Jn to Manton Jn, physical PDF page 533. Kettering. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Corby."
 };
 
 export default page533;

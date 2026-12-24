@@ -12,9 +12,9 @@ export default {
   imageAlt: "Original source-PDF table extract from December 2026, physical page 128, MD101 sequence 008.",
   location: "North Wembley Jn / North Wembley / South Kenton / Kenton",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["North Wembley Jn / North Wembley / South Kenton / Kenton"],
+  locations: ["Harrow & Wealdstone", "North Wembley Jn / North Wembley / South Kenton / Kenton"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "MD101 sequence 008, Euston to Armitage Junction (Exclusive), physical PDF page 128. North Wembley Jn / North Wembley / South Kenton / Kenton. Mileages, signalling and speed restrictions are shown in the source table.",
+  transcription: "MD101 sequence 008, Euston to Armitage Junction (Exclusive), physical PDF page 128. North Wembley Jn / North Wembley / South Kenton / Kenton. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Harrow & Wealdstone.",
 };

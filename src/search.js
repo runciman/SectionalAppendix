@@ -9,6 +9,20 @@ function searchTerms(query) {
 }
 
 export function searchIndex(index, query) {
+  const code = /^(crs:\s*)?([a-z]{3})$/i.exec(query.trim());
+  if (code) {
+    const target = code[2].toUpperCase();
+    const direct = [];
+    const routes = [];
+    const other = [];
+    for (const entry of index) {
+      const station = entry.crs?.find(item => item.code === target);
+      if (station && !station.routeOnly) direct.push({ ...entry, matchedStation: station });
+      else if (station && !code[1]) routes.push({ ...entry, matchedStation: station });
+      else if (!code[1] && entry.searchText.includes(target.toLowerCase())) other.push(entry);
+    }
+    return direct.concat(routes, other);
+  }
   const terms = searchTerms(query);
   if (!terms.length) { return []; }
   const phrase = terms.join(" ");
@@ -26,6 +40,12 @@ export function groupedResults(index, query) {
   const groups = { Location: [], Connection: [], "Route title": [], Other: [] };
   for (const entry of searchIndex(index, query)) {
     const { id, location, locations = [], stations = [], connections = [], title } = entry;
+    if (entry.matchedStation) {
+      const { name, code } = entry.matchedStation;
+      const kind = entry.matchedStation.routeOnly ? "Route title" : "Location";
+      groups[kind].push({ id, kind, detail: `${name} (${code})` });
+      continue;
+    }
     const place = [location, ...locations, ...stations].find(matches);
     const reference = !place && connections.find(matches);
     const kind = place ? "Location" : reference ? "Connection" : matches(title) ? "Route title" : "Other";

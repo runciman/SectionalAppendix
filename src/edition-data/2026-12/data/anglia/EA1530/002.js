@@ -12,9 +12,9 @@ export default {
   imageAlt: "Original source-PDF table extract from December 2026, physical page 345, EA1530 sequence 002.",
   location: "Coldham Lane Junction to Haughley Junction",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Coldham Lane Junction", "Haughley Junction"],
+  locations: ["Dullingham", "Coldham Lane Junction", "Haughley Junction"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "EA1530 sequence 002, Coldham Lane Junction to Haughley Junction, physical PDF page 345. Coldham Lane Junction to Haughley Junction. Mileages, signalling and speed restrictions are shown in the source table.",
+  transcription: "EA1530 sequence 002, Coldham Lane Junction to Haughley Junction, physical PDF page 345. Coldham Lane Junction to Haughley Junction. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Dullingham.",
 };

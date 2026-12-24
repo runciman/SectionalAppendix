@@ -12,11 +12,11 @@ const page232 = {
   imageAlt: "Original source-PDF Table A extract for LN101 sequence 029.",
   location: "Rossington",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Rossington"],
+  locations: ["Doncaster", "Rossington"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "LN101 sequence 029, Kings Cross to Shaftholme Jn, physical PDF page 232. Rossington. Mileages, signalling and speed restrictions are shown in the source table."
+  transcription: "LN101 sequence 029, Kings Cross to Shaftholme Jn, physical PDF page 232. Rossington. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Doncaster."
 };
 
 export default page232;

@@ -12,9 +12,9 @@ export default {
   imageAlt: "Original source-PDF table extract from December 2026, physical page 433, MD712 sequence 002.",
   location: "Amersham",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Amersham"],
+  locations: ["Stoke Mandeville", "Amersham"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "MD712 sequence 002, Amersham (Exclusive) to Aylesbury, physical PDF page 433. Amersham. Mileages, signalling and speed restrictions are shown in the source table.",
+  transcription: "MD712 sequence 002, Amersham (Exclusive) to Aylesbury, physical PDF page 433. Amersham. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Stoke Mandeville.",
 };

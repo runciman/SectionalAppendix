@@ -15,9 +15,9 @@ export default {
   lastUpdated: "04/04/2026",
   location: "Hazel Grove East Jn",
   mileage: "See source diagram",
-  locations: ["Hazel Grove East Jn"],
+  locations: ["New Mills Newtown", "Disley", "Middlewood", "Hazel Grove East Jn"],
   connections: ["NW9001 sequence 006"],
   signalling: ["Signalling and control details are shown on the source table", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW9021 sequence 003, Buxton to Hazel Grove East Jn., Module NW9, physical PDF page 854, document page 41. Table A covers Hazel Grove East Jn, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks.",
+  transcription: "NW9021 sequence 003, Buxton to Hazel Grove East Jn., Module NW9, physical PDF page 854, document page 41. Table A covers Hazel Grove East Jn, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks. Station labels: New Mills Newtown, Disley, Middlewood.",
 };

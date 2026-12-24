@@ -12,9 +12,9 @@ export default {
   imageAlt: "Original source-PDF table extract from December 2026, physical page 171, EA1090 sequence 003.",
   location: "Colchester to Clacton-on-Sea",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Colchester", "Clacton-on-Sea"],
+  locations: ["Wivenhoe", "Alresford", "Colchester", "Clacton-on-Sea"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "EA1090 sequence 003, Colchester to Clacton-on-Sea, physical PDF page 171. Colchester to Clacton-on-Sea. Mileages, signalling and speed restrictions are shown in the source table.",
+  transcription: "EA1090 sequence 003, Colchester to Clacton-on-Sea, physical PDF page 171. Colchester to Clacton-on-Sea. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Wivenhoe, Alresford.",
 };

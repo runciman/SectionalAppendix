@@ -15,10 +15,10 @@ export default {
   lastUpdated: "02/07/2022",
   location: "Ashburys to Ardwick Junction",
   mileage: "route mileage transitions shown",
-  locations: ["Ashburys", "Ardwick Junction"],
+  locations: ["Ardwick", "Ashburys", "Ardwick Junction"],
   connections: ["Manchester Piccadilly", "Longsight", "NW7025 sequence 002", "NW5001 sequence 013"],
   signalling: ["TCB", "Manchester East SCC", "GSM-R"],
   speeds: ["junction and approach speeds are shown; see source"],
   equipment: "Ardwick junction approaches and multiple Manchester lines are shown.",
-  transcription: "NW5015 sequence 005, Hadfield to Ardwick Jn, ELRs HAJ, AYS and PPA3. Physical PDF page 591, document page 50. Ashburys to Ardwick Junction; TCB and GSM-R.",
+  transcription: "NW5015 sequence 005, Hadfield to Ardwick Jn, ELRs HAJ, AYS and PPA3. Physical PDF page 591, document page 50. Ashburys to Ardwick Junction; TCB and GSM-R. Station labels: Ardwick.",
 };

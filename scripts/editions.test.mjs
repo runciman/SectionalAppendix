@@ -25,6 +25,9 @@ test("partial publication isolates search, map records, clearance and operations
   await put("src/editions.js", registry.replace(/export const editions = publicationList\([^;]+;/,
     'export const editions = publicationList({"2026-09":["a","b"],"2026-12":["a"]});'));
   await put("scripts/generate-manifests.mjs", await readFile("scripts/generate-manifests.mjs"));
+  for (const file of ["station-codes.mjs", "station-codes.json"]) {
+    await copyFile("scripts/" + file, join(root, "scripts", file));
+  }
   await copyFile("src/pages.js", join(root, "src/pages.js"));
   for (const [base, region, name] of [["src","a","old"], ["src","b","other"], ["src/edition-data/2026-12","a","new"]]) {
     await put(`${base}/data/${region}/AA001/001.js`, `export default { location: "${name} Station", sequence: "001" };`);

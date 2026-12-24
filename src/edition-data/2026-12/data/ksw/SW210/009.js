@@ -15,9 +15,9 @@ export default {
   lastUpdated: "25/04/2026",
   location: "Virginia Water",
   mileage: "Virginia Water 23m 15ch; surrounding mileage shown",
-  locations: ["Virginia Water"],
+  locations: ["Longcross", "Sunningdale", "Virginia Water"],
   connections: ["To/from Chertsey SW255 sequence 001"],
   signalling: ["GSM-R", "Basingstoke ROC Ascot Workstation 3", "Axle counter area"],
   speeds: ["Differential speeds shown"],
-  transcription: "SW210 sequence 009, Clapham Junction to Reading, physical PDF page 818, document page 182. Virginia Water, Chertsey connection, axle counters, differential speeds and Ascot Workstation signalling.",
+  transcription: "SW210 sequence 009, Clapham Junction to Reading, physical PDF page 818, document page 182. Virginia Water, Chertsey connection, axle counters, differential speeds and Ascot Workstation signalling. Station labels: Longcross, Sunningdale.",
 };

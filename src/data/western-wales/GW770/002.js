@@ -6,7 +6,7 @@ const page571 = {
   imageSrc,
   imageAlt: "Original source-PDF table extract from physical page 571 showing GW770 sequence 002, Crosskeys to Park North Junction, with the complete location, mileage, running-lines, speed-restrictions, signalling and remarks table.",
   lastUpdated: "10/08/2024", location: "Crosskeys to Park North Junction", mileage: "7m 32ch to 1m 42ch",
-  locations: [
+  stationAliases: ["Risca & Pontymister"], locations: [
     "Crosskeys - 7m 06ch",
     "Lime Kiln crossing - 6m 15ch",
     "Risca - 5m 12ch",

@@ -15,10 +15,10 @@ export default {
   lastUpdated: "28/12/2016",
   location: "Glazebrook to Warrington Central",
   mileage: "approximately 13m onward",
-  locations: ["Glazebrook", "Padgate", "Warrington Central"],
+  locations: ["Birchwood", "Glazebrook", "Padgate", "Warrington Central"],
   connections: [],
   signalling: ["Absolute block", "Glazebrook East Junction signal box", "Warrington Central signal box", "GSM-R"],
   speeds: ["route speeds are shown; see source"],
   equipment: "Glazebrook, Padgate and Warrington Central platforms are shown.",
-  transcription: "NW6003 sequence 005, Castlefield Jn to Allerton Jn, ELR MAJ. Physical PDF page 635, document page 23. Glazebrook, Padgate and Warrington Central; absolute block and GSM-R.",
+  transcription: "NW6003 sequence 005, Castlefield Jn to Allerton Jn, ELR MAJ. Physical PDF page 635, document page 23. Glazebrook, Padgate and Warrington Central; absolute block and GSM-R. Station labels: Birchwood.",
 };

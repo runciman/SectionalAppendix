@@ -15,9 +15,9 @@ export default {
   lastUpdated: "27/09/2025",
   location: "Romiley and Ashburys approach",
   mileage: "See source diagram",
-  locations: ["Romiley and Ashburys approach"],
+  locations: ["Brinnington", "Reddish North", "Ryder Brow", "Belle Vue", "Romiley and Ashburys approach"],
   connections: ["NW5015 sequence 004"],
   signalling: ["Signalling and control details are shown on the source table", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW9007 sequence 004, New Mills South Jn to Ashburys East Jn, Module NW9, physical PDF page 842, document page 29. Table A covers Romiley and Ashburys approach, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks.",
+  transcription: "NW9007 sequence 004, New Mills South Jn to Ashburys East Jn, Module NW9, physical PDF page 842, document page 29. Table A covers Romiley and Ashburys approach, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks. Station labels: Brinnington, Reddish North, Ryder Brow, Belle Vue.",
 };

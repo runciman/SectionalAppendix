@@ -15,9 +15,9 @@ export default {
   lastUpdated: "15/02/2025",
   location: "Aughton Park and Ormskirk",
   mileage: "See source diagram",
-  locations: ["Aughton Park and Ormskirk"],
+  locations: ["Maghull North", "Town Green", "Aughton Park", "Ormskirk", "Aughton Park and Ormskirk"],
   connections: ["NW7007 sequence 004"],
   signalling: ["Merseyrail signalling and control details are shown on the source table", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW8005 sequence 004, Sandhills Jn to Ormskirk, Module NW8, physical PDF page 776, document page 27. Table A covers Aughton Park and Ormskirk, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks.",
+  transcription: "NW8005 sequence 004, Sandhills Jn to Ormskirk, Module NW8, physical PDF page 776, document page 27. Table A covers Aughton Park and Ormskirk, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks. Station labels: Maghull North, Town Green, Aughton Park, Ormskirk.",
 };

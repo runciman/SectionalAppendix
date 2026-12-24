@@ -15,9 +15,9 @@ export default {
   lastUpdated: "27/09/2025",
   location: "Maghull area",
   mileage: "See source diagram",
-  locations: ["Maghull area"],
+  locations: ["Aintree", "Old Roan", "Maghull", "Maghull area"],
   connections: ["NW8007 sequence 002"],
   signalling: ["Merseyrail signalling and control details are shown on the source table", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW8005 sequence 003, Sandhills Jn to Ormskirk, Module NW8, physical PDF page 775, document page 26. Table A covers Maghull area, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks.",
+  transcription: "NW8005 sequence 003, Sandhills Jn to Ormskirk, Module NW8, physical PDF page 775, document page 26. Table A covers Maghull area, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks. Station labels: Aintree, Old Roan, Maghull.",
 };

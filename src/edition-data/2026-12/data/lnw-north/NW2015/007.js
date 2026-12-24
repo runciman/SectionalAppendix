@@ -15,10 +15,10 @@ export default {
   lastUpdated: "01/02/2025",
   location: "St Helens Junction to Whiston",
   mileage: "approximately 12m 20ch to 5m 40ch",
-  locations: ["St Helens Junction", "Lea Green", "Lea Green level crossing", "Rainhill", "Whiston"],
+  locations: ["Huyton", "St Helens Junction", "Lea Green", "Lea Green level crossing", "Rainhill", "Whiston"],
   connections: ["NW2023 sequence 004"],
   signalling: ["TCB", "Warrington PSB", "Manchester ROC Liverpool Workstation", "GSM-R"],
   speeds: ["route speed indications are shown; see source"],
   equipment: "Platform lengths and an exceptionally poor rail adhesion section are stated.",
-  transcription: "NW2015 sequence 007, Ordsall Lane Jn to Edge Hill, ELR DSE. Physical PDF page 256, document page 32A. St Helens Junction, Lea Green, Rainhill and Whiston; TCB and GSM-R; exceptionally poor rail adhesion is noted on the Chat Moss lines.",
+  transcription: "NW2015 sequence 007, Ordsall Lane Jn to Edge Hill, ELR DSE. Physical PDF page 256, document page 32A. St Helens Junction, Lea Green, Rainhill and Whiston; TCB and GSM-R; exceptionally poor rail adhesion is noted on the Chat Moss lines. Station labels: Huyton.",
 };

@@ -12,11 +12,11 @@ const page434 = {
   imageAlt: "Original source-PDF Table A extract for LN320 sequence 027.",
   location: "Leicester",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Leicester"],
+  locations: ["Market Harborough", "Leicester"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "LN320 sequence 027, St. Pancras to Tapton Jn (via Derby), physical PDF page 434. Leicester. Mileages, signalling and speed restrictions are shown in the source table."
+  transcription: "LN320 sequence 027, St. Pancras to Tapton Jn (via Derby), physical PDF page 434. Leicester. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Market Harborough."
 };
 
 export default page434;

@@ -15,7 +15,7 @@ export default {
   lastUpdated: "14/11/2026",
   location: "Heathrow Central branch to Heathrow Terminal 4",
   mileage: "23965m to 26520m",
-  locations: ["Branch start - 23965m", "Pier 7 Escape Shaft - 24301m", "Sealand Road Escape Shaft - 25389m", "Heathrow Terminal 4 - 26520m"],
+  stationAliases: ["Heathrow Terminal 4 Rail"], locations: ["Branch start - 23965m", "Pier 7 Escape Shaft - 24301m", "Sealand Road Escape Shaft - 25389m", "Heathrow Terminal 4 - 26520m"],
   connections: ["GW180, sequence 003 toward Heathrow Central"],
   signalling: ["TCB, Thames Valley Signalling Centre, RA8 Heathrow; ERTMS Level 2 overlay; ATP; GSM-R."],
   speeds: ["Up and Down Terminal 4 lines are bi-directional; terminal approach restrictions shown."],

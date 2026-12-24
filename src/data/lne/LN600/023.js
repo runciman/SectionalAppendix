@@ -12,11 +12,11 @@ const page358 = {
   imageAlt: "Original source-PDF Table A extract for LN600 sequence 023.",
   location: "Chathill",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Chathill"],
+  locations: ["Acklington", "Chathill"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "LN600 sequence 023, Shaftholme Jn. to Reston GSP, physical PDF page 358. Chathill. Mileages, signalling and speed restrictions are shown in the source table."
+  transcription: "LN600 sequence 023, Shaftholme Jn. to Reston GSP, physical PDF page 358. Chathill. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Acklington."
 };
 
 export default page358;

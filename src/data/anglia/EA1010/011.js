@@ -11,11 +11,11 @@ const page120 = {
   imageAlt: "Original source-PDF Table A extract for EA1010 sequence 011.",
   location: "Liverpool Street to Seven Kings",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Liverpool Street", "Seven Kings"],
+  locations: ["Forest Gate", "Liverpool Street", "Seven Kings"],
   connections: ["To Woodgrange Park Junction — EA1030, sequence 001"],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "EA1010 sequence 011, Liverpool Street to Seven Kings, physical PDF page 120. Liverpool Street to Seven Kings. Mileages, signalling and speed restrictions are shown in the source table."
+  transcription: "EA1010 sequence 011, Liverpool Street to Seven Kings, physical PDF page 120. Liverpool Street to Seven Kings. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Forest Gate."
 };
 
 export default page120;

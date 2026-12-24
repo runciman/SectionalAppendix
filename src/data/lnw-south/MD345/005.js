@@ -12,11 +12,11 @@ const page307 = {
   imageAlt: "Original source-PDF Table A extract for MD345 sequence 005.",
   location: "Bloxwich North",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Bloxwich North"],
+  locations: ["Landywood", "Bloxwich North"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "MD345 sequence 005, Bescot Jn to Rugeley North Jn (Excl.), physical PDF page 307. Bloxwich North. Mileages, signalling and speed restrictions are shown in the source table."
+  transcription: "MD345 sequence 005, Bescot Jn to Rugeley North Jn (Excl.), physical PDF page 307. Bloxwich North. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Landywood."
 };
 
 export default page307;

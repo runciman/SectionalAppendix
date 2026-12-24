@@ -1,3 +1,4 @@
+import { stationCodes } from "./station-codes.mjs";
 import { access, mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import { join, relative, sep } from "node:path";
 import { editions, editionRoot, editionsForRegion } from "../src/editions.js";
@@ -52,8 +53,10 @@ async function makeRecords(sourceRoot, region, platforms) { return Promise.all((
   const context = {
     locations: stringList(source, "locations").filter(value => value !== record.location),
     connections: stringList(source, "connections"),
-    stations: [...new Set(lengths.map(row => row.station))],
+    stations: [...new Set([...lengths.map(row => row.station), ...stringList(source, "stationAliases")])],
   };
+  const crs = stationCodes(record, context);
+  if (crs.length) context.crs = crs;
   return { ...record, context, searchText: `${record.id} ${text.replace(/[^a-z0-9]+/gi, " ")}`.toLowerCase() };
 })); }
 async function writeIndexes(suffix, records) {

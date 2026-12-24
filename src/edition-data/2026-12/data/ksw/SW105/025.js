@@ -15,9 +15,9 @@ export default {
   lastUpdated: "02/05/2015",
   location: "Stoneham Junction to Swaythling",
   mileage: "74m 37ch to 75m 56ch",
-  locations: ["Stoneham Junction", "Southampton Airport", "Swaythling"],
+  locations: ["Southampton Airport (Parkway)", "Stoneham Junction", "Southampton Airport", "Swaythling"],
   connections: [],
   signalling: ["GSM-R", "TCB Eastleigh SB", "DC: Eastleigh"],
   speeds: ["Running-line and junction restrictions shown"],
-  transcription: "SW105 sequence 025, physical PDF page 686, document page 50. Stoneham Junction through Southampton Airport to Swaythling, 74m 37ch to 75m 56ch; signalling and speed restrictions shown.",
+  transcription: "SW105 sequence 025, physical PDF page 686, document page 50. Stoneham Junction through Southampton Airport to Swaythling, 74m 37ch to 75m 56ch; signalling and speed restrictions shown. Station labels: Southampton Airport (Parkway).",
 };

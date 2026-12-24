@@ -11,11 +11,11 @@ const page360 = {
   imageAlt: "Original source-PDF Table A extract for MD430 sequence 005.",
   location: "Hagley",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Hagley"],
+  locations: ["Blakedown", "Hagley"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "MD430 sequence 005, Droitwich Spa to Stourbridge North Jn, physical PDF page 360. Hagley. Mileages, signalling and speed restrictions are shown in the source table."
+  transcription: "MD430 sequence 005, Droitwich Spa to Stourbridge North Jn, physical PDF page 360. Hagley. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Blakedown."
 };
 
 export default page360;

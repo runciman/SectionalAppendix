@@ -12,11 +12,11 @@ const page883 = {
   imageAlt: "Original source-PDF Table A extract for LN924 sequence 001.",
   location: "Apperley Junction to Ilkley",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Apperley Junction", "Ilkley"],
+  locations: ["Guiseley", "Menston", "Burley-In-Wharfedale", "Apperley Junction", "Ilkley"],
   connections: ["Leeds, LN922 sequence 002", "Dockfield Junction, LN926 sequence 001"],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "LN924 sequence 001, Apperley Junction to Ilkley, physical PDF page 883. Apperley Junction to Ilkley. Mileages, signalling and speed restrictions are shown in the source table."
+  transcription: "LN924 sequence 001, Apperley Junction to Ilkley, physical PDF page 883. Apperley Junction to Ilkley. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Guiseley, Menston, Burley-In-Wharfedale."
 };
 
 export default page883;

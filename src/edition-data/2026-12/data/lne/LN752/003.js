@@ -12,9 +12,9 @@ export default {
   imageAlt: "Original source-PDF table extract from December 2026, physical page 635, LN752 sequence 003.",
   location: "Wrawby Junction to Marshgate Junction",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Wrawby Junction", "Marshgate Junction"],
+  locations: ["Crowle", "Thorne South", "Wrawby Junction", "Marshgate Junction"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "LN752 sequence 003, Wrawby Junction to Marshgate Junction, physical PDF page 635. Wrawby Junction to Marshgate Junction. Mileages, signalling and speed restrictions are shown in the source table. Godnew Bridge LC at 14m08ch.",
+  transcription: "LN752 sequence 003, Wrawby Junction to Marshgate Junction, physical PDF page 635. Wrawby Junction to Marshgate Junction. Mileages, signalling and speed restrictions are shown in the source table. Godnew Bridge LC at 14m08ch. Station labels: Crowle, Thorne South.",
 };

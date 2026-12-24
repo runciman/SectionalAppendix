@@ -15,9 +15,9 @@ export default {
   lastUpdated: "09/03/2024",
   location: "Corby Gates and Petteril Bridge Jn",
   mileage: "See source diagram",
-  locations: ["Corby Gates and Petteril Bridge Jn"],
+  locations: ["Wetheral", "Corby Gates and Petteril Bridge Jn"],
   connections: ["LN682 sequence 008", "NW9901 sequence 018"],
   signalling: ["Signalling and signal-box details are shown on the source table", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW9909 sequence 001, Corby Gates to Petteril Bridge Jn., Module NW10, physical PDF page 901, document page 24. Table A covers Corby Gates and Petteril Bridge Jn, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks.",
+  transcription: "NW9909 sequence 001, Corby Gates to Petteril Bridge Jn., Module NW10, physical PDF page 901, document page 24. Table A covers Corby Gates and Petteril Bridge Jn, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks. Station labels: Wetheral.",
 };

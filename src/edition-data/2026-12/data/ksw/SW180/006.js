@@ -15,9 +15,9 @@ export default {
   lastUpdated: "29/08/2022",
   location: "Betchworth Tunnel toward Kingsfold",
   mileage: "Betchworth Tunnel 22m 60ch–22m 73ch; Blackbrook Substation 25m 30ch",
-  locations: ["Betchworth Tunnel", "Stonebridge TP Hut", "Blackbrook Substation"],
+  locations: ["Ockley", "Betchworth Tunnel", "Stonebridge TP Hut", "Blackbrook Substation"],
   connections: [],
   signalling: ["GSM-R", "TCB Dorking SB (CBK)", "Three Bridges ASC Panel 7A", "DC: Brighton"],
   speeds: ["40 and 75 mph restrictions shown"],
-  transcription: "SW180 sequence 006, Raynes Park to Horsham, physical PDF page 793, document page 157. Betchworth Tunnel, Stonebridge and Blackbrook, with nearby footpath crossings and signalling transition.",
+  transcription: "SW180 sequence 006, Raynes Park to Horsham, physical PDF page 793, document page 157. Betchworth Tunnel, Stonebridge and Blackbrook, with nearby footpath crossings and signalling transition. Station labels: Ockley.",
 };

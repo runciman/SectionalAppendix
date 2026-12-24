@@ -15,9 +15,9 @@ export default {
   lastUpdated: "07/08/2021",
   location: "Bolton route approach",
   mileage: "See source diagram",
-  locations: ["Bolton route approach"],
+  locations: ["Farnworth", "Moses Gate", "Bolton route approach"],
   connections: [],
   signalling: ["Manchester Piccadilly SCC / Manchester ROC as shown", "TCB", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW6001 sequence 007, Manchester Piccadilly East Jn. to Euxton Jn., Module NW6, physical PDF page 627, document page 17. Table A covers Bolton route approach, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks.",
+  transcription: "NW6001 sequence 007, Manchester Piccadilly East Jn. to Euxton Jn., Module NW6, physical PDF page 627, document page 17. Table A covers Bolton route approach, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks. Station labels: Farnworth, Moses Gate.",
 };

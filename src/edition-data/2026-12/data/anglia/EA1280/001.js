@@ -12,9 +12,9 @@ export default {
   imageAlt: "Original source-PDF table extract from December 2026, physical page 241, EA1280 sequence 001.",
   location: "Lea Bridge to Temple Mills",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Lea Bridge", "Temple Mills"],
+  locations: ["Stratford", "Lea Bridge", "Temple Mills"],
   connections: ["To/from referenced page — EA1010, sequence 008", "To/from referenced page — EA1350, sequence 001"],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "EA1280 sequence 001, Lea Bridge to Temple Mills, physical PDF page 241. Lea Bridge to Temple Mills. Mileages, signalling and speed restrictions are shown in the source table.",
+  transcription: "EA1280 sequence 001, Lea Bridge to Temple Mills, physical PDF page 241. Lea Bridge to Temple Mills. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Stratford.",
 };

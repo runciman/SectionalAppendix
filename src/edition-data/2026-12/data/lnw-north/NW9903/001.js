@@ -15,9 +15,9 @@ export default {
   lastUpdated: "09/03/2024",
   location: "Settle Junction",
   mileage: "See source diagram",
-  locations: ["Settle Junction"],
+  locations: ["Giggleswick", "Settle Junction"],
   connections: ["NW9901 sequence 003"],
   signalling: ["Signalling and signal-box details are shown on the source table", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW9903 sequence 001, Settle Jn to Carnforth Station Jn, Module NW10, physical PDF page 895, document page 20. Table A covers Settle Junction, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks.",
+  transcription: "NW9903 sequence 001, Settle Jn to Carnforth Station Jn, Module NW10, physical PDF page 895, document page 20. Table A covers Settle Junction, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks. Station labels: Giggleswick.",
 };

@@ -12,9 +12,9 @@ export default {
   imageAlt: "Original source-PDF table extract from December 2026, physical page 604, LN200 sequence 003.",
   location: "Wrawby Junction to Pelham Street Junction",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Wrawby Junction", "Pelham Street Junction"],
+  locations: ["Market Rasen", "Wrawby Junction", "Pelham Street Junction"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "LN200 sequence 003, Wrawby Junction to Pelham Street Junction, physical PDF page 604. Wrawby Junction to Pelham Street Junction. Mileages, signalling and speed restrictions are shown in the source table.",
+  transcription: "LN200 sequence 003, Wrawby Junction to Pelham Street Junction, physical PDF page 604. Wrawby Junction to Pelham Street Junction. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Market Rasen.",
 };

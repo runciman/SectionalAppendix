@@ -12,11 +12,11 @@ const page858 = {
   imageAlt: "Original source-PDF Table A extract for LN902 sequence 002.",
   location: "Micklefield Junction to Church Fenton North Junction",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Micklefield Junction", "Church Fenton North Junction"],
+  locations: ["Church Fenton", "Micklefield Junction", "Church Fenton North Junction"],
   connections: ["Milford / Colton South Junction, LN854 sequence 009"],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "LN902 sequence 002, Micklefield Junction to Church Fenton North Junction, physical PDF page 858. Micklefield Junction to Church Fenton North Junction. Mileages, signalling and speed restrictions are shown in the source table."
+  transcription: "LN902 sequence 002, Micklefield Junction to Church Fenton North Junction, physical PDF page 858. Micklefield Junction to Church Fenton North Junction. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Church Fenton."
 };
 
 export default page858;

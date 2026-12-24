@@ -15,9 +15,9 @@ export default {
   lastUpdated: "12/09/2026",
   location: "Earles Sidings and Hope Valley route",
   mileage: "See source diagram",
-  locations: ["Earles Sidings and Hope Valley route"],
+  locations: ["Edale", "Earles Sidings and Hope Valley route"],
   connections: [],
   signalling: ["Signalling and control details are shown on the source table", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram where present."],
-  transcription: "NW9001 sequence 002, Earles Sidings (Incl.) to Edgeley Jn No.1, Module NW9, physical PDF page 821, document page 12. Standard Table A entry. Compare wording on p816. Same Up Main change. The supplementary table on 816 retains the wording Up Main / Up Hope Valley.",
+  transcription: "NW9001 sequence 002, Earles Sidings (Incl.) to Edgeley Jn No.1, Module NW9, physical PDF page 821, document page 12. Standard Table A entry. Compare wording on p816. Same Up Main change. The supplementary table on 816 retains the wording Up Main / Up Hope Valley. Station labels: Edale.",
 };

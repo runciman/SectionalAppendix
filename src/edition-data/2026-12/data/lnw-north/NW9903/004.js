@@ -15,9 +15,9 @@ export default {
   lastUpdated: "12/09/2026",
   location: "Carnforth approach",
   mileage: "See source diagram",
-  locations: ["Carnforth approach"],
+  locations: ["Wennington", "Carnforth approach"],
   connections: [],
   signalling: ["Signalling and signal-box details are shown on the source table", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW9903 sequence 004, Settle Jn to Carnforth Station Jn, Module NW10, physical PDF page 898, document page 22A. Table A covers Carnforth approach, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks. Removes Up and Down Branch adhesion 8m30ch–8m10ch.",
+  transcription: "NW9903 sequence 004, Settle Jn to Carnforth Station Jn, Module NW10, physical PDF page 898, document page 22A. Table A covers Carnforth approach, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks. Removes Up and Down Branch adhesion 8m30ch–8m10ch. Station labels: Wennington.",
 };

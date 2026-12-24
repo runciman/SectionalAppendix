@@ -15,7 +15,7 @@ export default {
   lastUpdated: "10/08/2024",
   location: "Crosskeys to Park North Junction",
   mileage: "7m 32ch to 1m 42ch",
-  locations: ["Crosskeys - 7m 06ch", "Lime Kiln crossing - 6m 15ch", "Risca - 5m 12ch", "Rogerstone - 3m 61ch", "Pye Corner - 2m 21ch", "Park North Junction - 1m 45ch"],
+  stationAliases: ["Risca & Pontymister"], locations: ["Crosskeys - 7m 06ch", "Lime Kiln crossing - 6m 15ch", "Risca - 5m 12ch", "Rogerstone - 3m 61ch", "Pye Corner - 2m 21ch", "Park North Junction - 1m 45ch"],
   connections: ["TCB Wales Rail Operating Centre, Ebbw, RA8", "GSM-R", "Axle-counter area"],
   signalling: ["8, 20, 25, 30, 40 and 50 mph"],
   speeds: ["Diagram shows "],

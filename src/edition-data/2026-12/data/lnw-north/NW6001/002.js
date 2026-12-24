@@ -14,10 +14,10 @@ export default {
   lastUpdated: "21/01/2017",
   location: "Manchester Oxford Road and Oxford Road junctions",
   mileage: "See source diagram",
-  locations: ["Manchester Oxford Road and Oxford Road junctions"],
+  locations: ["Manchester Oxford Road", "Manchester Oxford Road and Oxford Road junctions"],
   connections: [],
   signalling: ["Manchester Piccadilly SCC / Manchester ROC as shown", "TCB", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW6001 sequence 002, Manchester Piccadilly East Jn. to Euxton Jn., Module NW6, physical PDF page 622, document page 12. Table A covers Manchester Oxford Road and Oxford Road junctions, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks.",
+  transcription: "NW6001 sequence 002, Manchester Piccadilly East Jn. to Euxton Jn., Module NW6, physical PDF page 622, document page 12. Table A covers Manchester Oxford Road and Oxford Road junctions, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks. Station labels: Manchester Oxford Road.",
   elr: "COL",
 };

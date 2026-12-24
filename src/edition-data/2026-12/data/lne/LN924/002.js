@@ -12,9 +12,9 @@ export default {
   imageAlt: "Original source-PDF table extract from December 2026, physical page 884, LN924 sequence 002.",
   location: "Apperley Junction to Ilkley",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Apperley Junction", "Ilkley"],
+  locations: ["Ben Rhydding", "Apperley Junction", "Ilkley"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "LN924 sequence 002, Apperley Junction to Ilkley, physical PDF page 884. Apperley Junction to Ilkley. Mileages, signalling and speed restrictions are shown in the source table.",
+  transcription: "LN924 sequence 002, Apperley Junction to Ilkley, physical PDF page 884. Apperley Junction to Ilkley. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Ben Rhydding.",
 };

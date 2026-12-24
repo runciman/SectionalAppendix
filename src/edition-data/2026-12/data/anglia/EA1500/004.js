@@ -12,7 +12,7 @@ export default {
   imageAlt: "Original source-PDF table extract from December 2026, physical page 340, EA1500 sequence 004.",
   location: "Brundall Junction to Yarmouth",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Brundall Junction", "Yarmouth"],
+  stationAliases: ["Great Yarmouth"], locations: ["Brundall Junction", "Yarmouth"],
   connections: ["To/from referenced page — EA1510, sequence 001"],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],

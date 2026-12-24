@@ -15,7 +15,7 @@ export default {
   lastUpdated: "03/06/2023",
   location: "Canning Street Jn to Birkenhead Central",
   mileage: "1m 60ch to 2m 30ch",
-  locations: ["Canning Street Jn", "Hamilton Square", "Hamilton Square Jn", "Mersey Tunnel", "Birkenhead Central"],
+  stationAliases: ["Birkenhead Hamilton Square"], locations: ["Canning Street Jn", "Hamilton Square", "Hamilton Square Jn", "Mersey Tunnel", "Birkenhead Central"],
   connections: ["NW8011 sequence 003"],
   signalling: ["TCB Merseyrail SB", "GSM-R", "AWS not provided", "Underground to Birkenhead Central"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],

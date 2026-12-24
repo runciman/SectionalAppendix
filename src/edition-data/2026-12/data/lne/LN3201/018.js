@@ -12,9 +12,9 @@ export default {
   imageAlt: "Original source-PDF table extract from December 2026, physical page 426, LN3201 sequence 018.",
   location: "Flitwick",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Flitwick"],
+  locations: ["Harlington", "Flitwick"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "LN3201 sequence 018, St. Pancras to Tapton Jn (via Derby), physical PDF page 426. Flitwick. Mileages, signalling and speed restrictions are shown in the source table.",
+  transcription: "LN3201 sequence 018, St. Pancras to Tapton Jn (via Derby), physical PDF page 426. Flitwick. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Harlington.",
 };

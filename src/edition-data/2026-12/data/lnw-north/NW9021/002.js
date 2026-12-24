@@ -15,9 +15,9 @@ export default {
   lastUpdated: "08/02/2025",
   location: "Chinley and New Mills area",
   mileage: "See source diagram",
-  locations: ["Chinley and New Mills area"],
+  locations: ["Chapel-En-Le-Frith", "Whaley Bridge", "Furness Vale", "Chinley and New Mills area"],
   connections: [],
   signalling: ["Signalling and control details are shown on the source table", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW9021 sequence 002, Buxton to Hazel Grove East Jn, Module NW9, physical PDF page 853, document page 40. Table A covers Chinley and New Mills area, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks.",
+  transcription: "NW9021 sequence 002, Buxton to Hazel Grove East Jn, Module NW9, physical PDF page 853, document page 40. Table A covers Chinley and New Mills area, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks. Station labels: Chapel-En-Le-Frith, Whaley Bridge, Furness Vale.",
 };

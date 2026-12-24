@@ -12,11 +12,11 @@ const page489 = {
   imageAlt: "Original source-PDF Table A extract for SO520 sequence 009.",
   location: "Ford Junction",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Ford Junction"],
+  locations: ["Ford", "Ford Junction"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "SO520 sequence 009, Three Bridges to Portsmouth Harbour, physical PDF page 489. Ford Junction. Mileages, signalling and speed restrictions are shown in the source table."
+  transcription: "SO520 sequence 009, Three Bridges to Portsmouth Harbour, physical PDF page 489. Ford Junction. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Ford."
 };
 
 export default page489;

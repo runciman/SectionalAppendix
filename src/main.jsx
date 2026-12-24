@@ -144,7 +144,8 @@ function App({ route }) {
         <option value="">Latest by region</option>
         {(route.region ? editionsForRegion(route.region) : editions).map(item => <option key={item.id} value={item.id}>{item.label}</option>)}
       </select></label>}
-      <label className="search" htmlFor="appendix-search"><SearchIcon /><input id="appendix-search" type="search" aria-label="Search the sectional appendix" value={query} onChange={(event) => changeQuery(event.target.value)} placeholder="Search locations, routes, signalling, speeds…" autoComplete="off" />{query && <button type="button" onClick={() => changeQuery("")}>Clear</button>}</label>
+      <label className="search" htmlFor="appendix-search"><SearchIcon /><input id="appendix-search" aria-describedby="crs-tip" type="search" aria-label="Search the sectional appendix" value={query} onChange={(event) => changeQuery(event.target.value)} placeholder="Search locations, CRS codes, routes, speeds…" autoComplete="off" />{query && <button type="button" onClick={() => changeQuery("")}>Clear</button>}</label>
+      <p id="crs-tip">For station matches only, put <strong>crs:</strong> before the code. Try <strong>crs:ECR</strong> for East Croydon.</p>
     </div></section>
 
     {!routeIsLive && !hasSearch && <RegionIndex liveRegions={liveRegions} />}

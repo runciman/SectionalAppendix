@@ -15,9 +15,9 @@ export default {
   lastUpdated: "21/03/2026",
   location: "Botley connection and junction layout",
   mileage: "Mileage shown on source diagram",
-  locations: ["Botley"],
+  locations: ["Fareham", "Botley"],
   connections: ["Botley, SW135 sequence 003"],
   signalling: ["GSM-R", "DC: Eastleigh"],
   speeds: ["15, 20, 40 and 70 mph restrictions shown"],
-  transcription: "SW140 sequence 006, St. Denys to Portcreek Junction, physical PDF page 763, document page 127. Connection toward Botley SW135/003, junction linework, train-formation restriction and speeds.",
+  transcription: "SW140 sequence 006, St. Denys to Portcreek Junction, physical PDF page 763, document page 127. Connection toward Botley SW135/003, junction linework, train-formation restriction and speeds. Station labels: Fareham.",
 };

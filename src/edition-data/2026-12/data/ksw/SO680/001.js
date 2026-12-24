@@ -15,9 +15,9 @@ export default {
   lastUpdated: "18/01/2025",
   location: "South Bermondsey to Peckham Rye",
   mileage: "1m 62ch to 3m 36ch",
-  locations: ["South Bermondsey", "Peckham Rye"],
+  locations: ["Queens Road Peckham", "South Bermondsey", "Peckham Rye"],
   connections: ["London Bridge"],
   signalling: ["GSM-R", "TCB Three Bridges ROC London Bridge Central Workstation"],
   speeds: ["Maximum 60 mph to Leatherhead and 75 mph onward to Horsham"],
-  transcription: "SO680 sequence 001, physical PDF page 561, document page 293. South Bermondsey Junction route through South Bermondsey to Peckham Rye, 1m 62ch to 3m 36ch; route maximum speeds, signalling and running-line details shown.",
+  transcription: "SO680 sequence 001, physical PDF page 561, document page 293. South Bermondsey Junction route through South Bermondsey to Peckham Rye, 1m 62ch to 3m 36ch; route maximum speeds, signalling and running-line details shown. Station labels: Queens Road Peckham.",
 };

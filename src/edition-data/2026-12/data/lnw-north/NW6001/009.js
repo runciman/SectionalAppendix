@@ -15,9 +15,9 @@ export default {
   lastUpdated: "22/04/2023",
   location: "Chorley",
   mileage: "See source diagram",
-  locations: ["Chorley"],
+  locations: ["Horwich Parkway", "Blackrod", "Adlington (Lancashire)", "Chorley"],
   connections: [],
   signalling: ["Manchester Piccadilly SCC / Manchester ROC as shown", "TCB", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW6001 sequence 009, Manchester Piccadilly East Jn. to Euxton Jn., Module NW6, physical PDF page 629, document page 18A. Table A covers Chorley, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks.",
+  transcription: "NW6001 sequence 009, Manchester Piccadilly East Jn. to Euxton Jn., Module NW6, physical PDF page 629, document page 18A. Table A covers Chorley, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks. Station labels: Horwich Parkway, Blackrod, Adlington (Lancashire).",
 };

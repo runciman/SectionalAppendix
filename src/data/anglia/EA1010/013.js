@@ -12,11 +12,11 @@ const page122 = {
   imageAlt: "Original source-PDF Table A extract for EA1010 sequence 013.",
   location: "Liverpool Street to Seven Kings",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Liverpool Street", "Seven Kings"],
+  locations: ["Ilford", "Liverpool Street", "Seven Kings"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "EA1010 sequence 013, Liverpool Street to Seven Kings, physical PDF page 122. Liverpool Street to Seven Kings. Mileages, signalling and speed restrictions are shown in the source table."
+  transcription: "EA1010 sequence 013, Liverpool Street to Seven Kings, physical PDF page 122. Liverpool Street to Seven Kings. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Ilford."
 };
 
 export default page122;

@@ -12,9 +12,9 @@ export default {
   imageAlt: "Original source-PDF table extract from December 2026, physical page 132, MD101 sequence 012.",
   location: "Kings Langley",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Kings Langley"],
+  locations: ["Apsley", "Kings Langley"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "MD101 sequence 012, Euston to Armitage Junction (Exclusive), physical PDF page 132. Kings Langley. Mileages, signalling and speed restrictions are shown in the source table.",
+  transcription: "MD101 sequence 012, Euston to Armitage Junction (Exclusive), physical PDF page 132. Kings Langley. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Apsley.",
 };

@@ -15,9 +15,9 @@ export default {
   lastUpdated: "15/03/2025",
   location: "Kirkham West Jn area",
   mileage: "See source diagram",
-  locations: ["Kirkham West Jn"],
+  locations: ["Moss Side", "Kirkham West Jn"],
   connections: [],
   signalling: ["Manchester ROC", "Blackpool Workstation", "TCB", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW4007 sequence 002, Kirkham North Jn. to Blackpool South, ELR KBS1, Module NW4, physical PDF page 452. Table A includes Kirkham West Jn, Up and Down Lytham lines, mileage, running-line speeds, signalling and remarks.",
+  transcription: "NW4007 sequence 002, Kirkham North Jn. to Blackpool South, ELR KBS1, Module NW4, physical PDF page 452. Table A includes Kirkham West Jn, Up and Down Lytham lines, mileage, running-line speeds, signalling and remarks. Station labels: Moss Side.",
 };

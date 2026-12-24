@@ -12,7 +12,7 @@ const page218 = {
   imageAlt: "Original source-PDF Table A extract for MD166 sequence 009.",
   location: "Wembley Central Junction",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Wembley Central Junction"],
+  locations: ["Wembley Central", "Wembley Central Junction"],
   connections: [
     "Connection — MD137, sequence 005",
     "Connection — MD136, sequence 005",
@@ -21,7 +21,7 @@ const page218 = {
   ],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "MD166 sequence 009, North Pole Junction to Wembley, physical PDF page 218. Wembley Central Junction. Mileages, signalling and speed restrictions are shown in the source table."
+  transcription: "MD166 sequence 009, North Pole Junction to Wembley, physical PDF page 218. Wembley Central Junction. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Wembley Central."
 };
 
 export default page218;

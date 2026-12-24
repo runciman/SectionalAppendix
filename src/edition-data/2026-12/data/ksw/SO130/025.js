@@ -15,7 +15,7 @@ export default {
   lastUpdated: "18/01/2025",
   location: "Ashford western junctions and station",
   mileage: "55m 54ch to Ashford 56m 09ch",
-  locations: ["Junction with Maidstone line", "Ashford"],
+  stationAliases: ["Ashford International"], locations: ["Junction with Maidstone line", "Ashford"],
   connections: ["CTRL chords", "Maidstone line", "Canterbury line", "Hastings line"],
   signalling: ["GSM-R", "TCB Ashford IECC (AD)", "AC and DC: Paddock Wood", "25 kV AC overhead lines in Ashford area"],
   speeds: ["Mph and black-background km/h speed boards are shown"],

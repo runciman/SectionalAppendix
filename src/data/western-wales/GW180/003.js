@@ -15,7 +15,7 @@ const page319 = {
   lastUpdated: "18/11/2023",
   location: "Heathrow Central to Heathrow Terminal 5",
   mileage: "about 23407m to 26285m",
-  locations: [
+  stationAliases: ["Heathrow Terminal 5 Rail"], locations: [
     "Heathrow Central - 23550m",
     "TSC Escape Shaft - 25260m",
     "Heathrow Terminal 5 - 26285m"

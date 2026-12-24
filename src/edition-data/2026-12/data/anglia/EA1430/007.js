@@ -12,9 +12,9 @@ export default {
   imageAlt: "Original source-PDF table extract from December 2026, physical page 310, EA1430 sequence 007.",
   location: "East Suffolk Junction to Oulton Broad North",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["East Suffolk Junction", "Oulton Broad North"],
+  locations: ["Saxmundham", "East Suffolk Junction", "Oulton Broad North"],
   connections: ["To/from referenced page — EA1520, sequence 001"],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "EA1430 sequence 007, East Suffolk Junction to Oulton Broad North, physical PDF page 310. East Suffolk Junction to Oulton Broad North. Mileages, signalling and speed restrictions are shown in the source table. The project note covers 90m60ch–91m40ch. Saxmundham gains numbered platforms, revised arrows and speed markings, and LOD (T) protection labels. See page 52.",
+  transcription: "EA1430 sequence 007, East Suffolk Junction to Oulton Broad North, physical PDF page 310. East Suffolk Junction to Oulton Broad North. Mileages, signalling and speed restrictions are shown in the source table. The project note covers 90m60ch–91m40ch. Saxmundham gains numbered platforms, revised arrows and speed markings, and LOD (T) protection labels. See page 52. Station labels: Saxmundham.",
 };

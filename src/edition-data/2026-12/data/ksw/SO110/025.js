@@ -15,7 +15,7 @@ export default {
   lastUpdated: "13/03/2024",
   location: "Herne Bay to Birchington",
   mileage: "62m 46ch to 71m 04ch",
-  locations: ["Herne Bay Substation", "Herne Bay", "Broomfield TP Hut", "Reculver Substation", "Coldharbour TP Hut", "Minnis Bay Substation", "Birchington", "Birchington TP Hut"],
+  stationAliases: ["Birchington-On-Sea"], locations: ["Herne Bay Substation", "Herne Bay", "Broomfield TP Hut", "Reculver Substation", "Coldharbour TP Hut", "Minnis Bay Substation", "Birchington", "Birchington TP Hut"],
   connections: [],
   signalling: ["GSM-R", "TCB East Kent Signalling Centre (EK)", "DC: Canterbury", "Axle counter area"],
   speeds: ["Running-line speed restrictions are shown"],

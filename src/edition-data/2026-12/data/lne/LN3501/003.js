@@ -12,9 +12,9 @@ export default {
   imageAlt: "Original source-PDF table extract from December 2026, physical page 509, LN3501 sequence 003.",
   location: "Derby",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Derby"],
+  locations: ["Willington", "Derby"],
   connections: ["Sheet Stores Junction / Stenson Junction, LN3520 sequence 002", "Uttoxeter, LN3505 sequence 001"],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "LN3501 sequence 003, Derby London Road Jn to Tamworth (Exclusive), physical PDF page 509. Derby. Mileages, signalling and speed restrictions are shown in the source table.",
+  transcription: "LN3501 sequence 003, Derby London Road Jn to Tamworth (Exclusive), physical PDF page 509. Derby. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Willington.",
 };

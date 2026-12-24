@@ -15,9 +15,9 @@ export default {
   lastUpdated: "08/02/2025",
   location: "Silecroft approach",
   mileage: "See source diagram",
-  locations: ["Silecroft approach"],
+  locations: ["Millom", "Silecroft approach"],
   connections: [],
   signalling: ["Silecroft SB", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW4033 sequence 015, Carnforth North Jn to Carlisle South Jn via Barrow, Module NW4, physical PDF page 495, document page 72. Table A covers Silecroft approach, with mileage, running lines, speed restrictions, Silecroft SB signalling, GSM-R and associated remarks.",
+  transcription: "NW4033 sequence 015, Carnforth North Jn to Carlisle South Jn via Barrow, Module NW4, physical PDF page 495, document page 72. Table A covers Silecroft approach, with mileage, running lines, speed restrictions, Silecroft SB signalling, GSM-R and associated remarks. Station labels: Millom.",
 };

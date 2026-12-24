@@ -15,9 +15,9 @@ export default {
   lastUpdated: "05/09/2026",
   location: "Silecroft area",
   mileage: "See source diagram",
-  locations: ["Silecroft area"],
+  locations: ["Silecroft", "Silecroft area"],
   connections: [],
   signalling: ["Silecroft SB", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW4033 sequence 016, Carnforth North Jn to Carlisle South Jn via Barrow, Module NW4, physical PDF page 496, document page 73. Table A covers Silecroft area, with mileage, running lines, speed restrictions, Silecroft SB signalling, GSM-R and associated remarks. Whitbeck LC now reads ABCL-X & FP.",
+  transcription: "NW4033 sequence 016, Carnforth North Jn to Carlisle South Jn via Barrow, Module NW4, physical PDF page 496, document page 73. Table A covers Silecroft area, with mileage, running lines, speed restrictions, Silecroft SB signalling, GSM-R and associated remarks. Whitbeck LC now reads ABCL-X & FP. Station labels: Silecroft.",
 };

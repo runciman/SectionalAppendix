@@ -15,9 +15,9 @@ export default {
   lastUpdated: "08/10/2026",
   location: "Salford Crescent, Windsor Bridge North Jn and Swinton",
   mileage: "See source diagram",
-  locations: ["Salford Crescent, Windsor Bridge North Jn and Swinton"],
+  locations: ["Swinton (Manchester)", "Moorside", "Salford Crescent, Windsor Bridge North Jn and Swinton"],
   connections: ["NW6001 sequence 005"],
   signalling: ["Manchester ROC / Manchester Piccadilly SCC / Wigan Wallgate SB as shown", "TCB", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW6009 sequence 001, Windsor Bridge North Jn to Southport, Module NW6, physical PDF page 650, document page 28. Table A covers Salford Crescent, Windsor Bridge North Jn and Swinton, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks. Salford Crescent platform 3 replaces the construction footnote on the Windsor Bridge North Jn diagram.",
+  transcription: "NW6009 sequence 001, Windsor Bridge North Jn to Southport, Module NW6, physical PDF page 650, document page 28. Table A covers Salford Crescent, Windsor Bridge North Jn and Swinton, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks. Salford Crescent platform 3 replaces the construction footnote on the Windsor Bridge North Jn diagram. Station labels: Swinton (Manchester), Moorside.",
 };

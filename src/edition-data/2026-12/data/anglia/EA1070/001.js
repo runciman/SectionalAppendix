@@ -12,9 +12,9 @@ export default {
   imageAlt: "Original source-PDF table extract from December 2026, physical page 164, EA1070 sequence 001.",
   location: "Southminster Branch",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Southminster Branch"],
+  locations: ["White Notley", "Southminster Branch"],
   connections: ["To/from referenced page — EA1011, sequence 012"],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "EA1070 sequence 001, Southminster Branch, physical PDF page 164. Southminster Branch. Mileages, signalling and speed restrictions are shown in the source table.",
+  transcription: "EA1070 sequence 001, Southminster Branch, physical PDF page 164. Southminster Branch. Mileages, signalling and speed restrictions are shown in the source table. Station labels: White Notley.",
 };

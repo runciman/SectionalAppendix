@@ -15,10 +15,10 @@ export default {
   lastUpdated: "11/05/2024",
   location: "Aspatria to Wigton",
   mileage: "approximately 18m to 26m",
-  locations: ["Aspatria", "Wigton"],
+  locations: ["Dalston (Cumbria)", "Aspatria", "Wigton"],
   connections: [],
   signalling: ["Absolute block", "Carlisle PSB", "GSM-R"],
   speeds: ["route speeds are shown; see source"],
   equipment: "Station platforms, crossings and signal-box boundary are shown.",
-  transcription: "NW4033 sequence 030, Carnforth North Jn to Carlisle South Jn via Barrow, ELR CBC3. Physical PDF page 510, document page 83A. Aspatria to Wigton; absolute block, GSM-R and Carlisle PSB.",
+  transcription: "NW4033 sequence 030, Carnforth North Jn to Carlisle South Jn via Barrow, ELR CBC3. Physical PDF page 510, document page 83A. Aspatria to Wigton; absolute block, GSM-R and Carlisle PSB. Station labels: Dalston (Cumbria).",
 };

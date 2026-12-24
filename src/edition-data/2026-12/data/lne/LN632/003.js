@@ -12,9 +12,9 @@ export default {
   imageAlt: "Original source-PDF table extract from December 2026, physical page 977, LN632 sequence 003.",
   location: "Stockton Cut Junction to Saltburn",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Stockton Cut Junction", "Saltburn"],
+  locations: ["South Bank", "Stockton Cut Junction", "Saltburn"],
   connections: ["Lackenby, LN636 sequence 001", "Cleveland Freightliner Terminal, LN638 sequence 001"],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "LN632 sequence 003, Stockton Cut Junction to Saltburn, physical PDF page 977. Stockton Cut Junction to Saltburn. Mileages, signalling and speed restrictions are shown in the source table.",
+  transcription: "LN632 sequence 003, Stockton Cut Junction to Saltburn, physical PDF page 977. Stockton Cut Junction to Saltburn. Mileages, signalling and speed restrictions are shown in the source table. Station labels: South Bank.",
 };

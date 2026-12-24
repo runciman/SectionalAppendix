@@ -15,9 +15,9 @@ export default {
   lastUpdated: "08/02/2025",
   location: "Millom area",
   mileage: "See source diagram",
-  locations: ["Millom area"],
+  locations: ["Green Road", "Millom area"],
   connections: [],
   signalling: ["Millom SB", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW4033 sequence 014, Carnforth North Jn to Carlisle South Jn via Barrow, Module NW4, physical PDF page 494, document page 71. Table A covers Millom area, with mileage, running lines, speed restrictions, Millom SB signalling, GSM-R and associated remarks.",
+  transcription: "NW4033 sequence 014, Carnforth North Jn to Carlisle South Jn via Barrow, Module NW4, physical PDF page 494, document page 71. Table A covers Millom area, with mileage, running lines, speed restrictions, Millom SB signalling, GSM-R and associated remarks. Station labels: Green Road.",
 };

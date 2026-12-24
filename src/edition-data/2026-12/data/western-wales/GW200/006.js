@@ -15,10 +15,10 @@ export default {
   lastUpdated: "09/02/2026",
   location: "Oxford Station North Junction",
   mileage: "63m 50ch to 63m 60ch",
-  locations: ["Oxford Station North Junction - 63m 57ch"],
+  locations: ["Oxford", "Oxford Station North Junction - 63m 57ch"],
   connections: [],
   signalling: ["TCB Thames Valley Signalling Centre, RA8 Oxford (OD)", "GSM-R", "Axle Counter area"],
   speeds: ["Diagram shows 15, 25, 40, 45, 50, 60 and 75 mph restrictions"],
   equipment: "Oxford station headshunts, engineering sidings and Up Oxford sidings are shown.",
-  transcription: "GW200, sequence 006. Didcot to Heyford, ELR DCL, Western route; WR2 physical PDF page 341, document page 153, last updated 09/02/2026. Covers Oxford Station North Junction, 63m 50ch to 63m 60ch. Locations: Oxford Station North Junction - 63m 57ch. TCB Thames Valley Signalling Centre, RA8 Oxford (OD); GSM-R; Axle Counter area. Diagram shows 15, 25, 40, 45, 50, 60 and 75 mph restrictions. Oxford station headshunts, engineering sidings and Up Oxford sidings are shown.",
+  transcription: "GW200, sequence 006. Didcot to Heyford, ELR DCL, Western route; WR2 physical PDF page 341, document page 153, last updated 09/02/2026. Covers Oxford Station North Junction, 63m 50ch to 63m 60ch. Locations: Oxford Station North Junction - 63m 57ch. TCB Thames Valley Signalling Centre, RA8 Oxford (OD); GSM-R; Axle Counter area. Diagram shows 15, 25, 40, 45, 50, 60 and 75 mph restrictions. Oxford station headshunts, engineering sidings and Up Oxford sidings are shown. Station labels: Oxford.",
 };

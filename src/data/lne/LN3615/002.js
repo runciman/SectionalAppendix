@@ -12,11 +12,11 @@ const page538 = {
   imageAlt: "Original source-PDF Table A extract for LN3615 sequence 002.",
   location: "Helpston Jn",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Helpston Jn"],
+  locations: ["Stamford", "Helpston Jn"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "LN3615 sequence 002, Helpston Jn to Syston South Jn, physical PDF page 538. Helpston Jn. Mileages, signalling and speed restrictions are shown in the source table."
+  transcription: "LN3615 sequence 002, Helpston Jn to Syston South Jn, physical PDF page 538. Helpston Jn. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Stamford."
 };
 
 export default page538;

@@ -15,9 +15,9 @@ export default {
   lastUpdated: "25/04/2026",
   location: "Twickenham lines",
   mileage: "Mileage from 10m 20ch shown",
-  locations: ["Twickenham"],
+  locations: ["St Margarets", "Twickenham"],
   connections: [],
   signalling: ["GSM-R", "AC Basingstoke ROC (BEF)", "DC: Raynes Park"],
   speeds: ["40, 45 and 60 mph restrictions shown"],
-  transcription: "SW210 sequence 004, Clapham Junction to Reading, physical PDF page 813, document page 177. Up and Down Twickenham lines with Basingstoke ROC signalling and speeds.",
+  transcription: "SW210 sequence 004, Clapham Junction to Reading, physical PDF page 813, document page 177. Up and Down Twickenham lines with Basingstoke ROC signalling and speeds. Station labels: St Margarets.",
 };

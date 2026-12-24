@@ -15,9 +15,9 @@ export default {
   lastUpdated: "11/05/2024",
   location: "Chelford area",
   mileage: "See source diagram",
-  locations: ["Chelford area"],
+  locations: ["Chelford", "Chelford area"],
   connections: [],
   signalling: ["Manchester South SCC / Manchester Piccadilly SCC as shown", "TCB", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW5001 sequence 004, Crewe North Jn to Manchester Piccadilly, ELR CMP1, Module NW5, physical PDF page 545, document page 14. Table A covers Chelford area, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks.",
+  transcription: "NW5001 sequence 004, Crewe North Jn to Manchester Piccadilly, ELR CMP1, Module NW5, physical PDF page 545, document page 14. Table A covers Chelford area, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks. Station labels: Chelford.",
 };

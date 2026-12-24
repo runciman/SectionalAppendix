@@ -15,10 +15,10 @@ export default {
   lastUpdated: "27/09/2025",
   location: "Maryport",
   mileage: "approximately 0m 40ch onward",
-  locations: ["Maryport", "Maryport Station signal box"],
+  locations: ["Aspatria", "Maryport", "Maryport Station signal box"],
   connections: ["Maryport sidings"],
   signalling: ["Absolute block", "Maryport Station signal box", "GSM-R"],
   speeds: ["station and route speeds are shown; see source"],
   equipment: "Maryport platforms, sidings and level crossings are shown.",
-  transcription: "NW4033 sequence 028, Carnforth North Jn to Carlisle South Jn via Barrow, ELR CBC3. Physical PDF page 508, document page 82. Maryport station and sidings; absolute block and GSM-R.",
+  transcription: "NW4033 sequence 028, Carnforth North Jn to Carlisle South Jn via Barrow, ELR CBC3. Physical PDF page 508, document page 82. Maryport station and sidings; absolute block and GSM-R. Station labels: Aspatria.",
 };

@@ -12,9 +12,9 @@ export default {
   imageAlt: "Original source-PDF table extract from December 2026, physical page 145, EA1012 sequence 002.",
   location: "Ipswich to Trowse Junction",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Ipswich", "Trowse Junction"],
+  locations: ["Needham Market", "Ipswich", "Trowse Junction"],
   connections: ["To Europa Junction — EA1744, sequence 001"],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "EA1012 sequence 002, Ipswich to Trowse Junction, physical PDF page 145. Ipswich to Trowse Junction. Mileages, signalling and speed restrictions are shown in the source table.",
+  transcription: "EA1012 sequence 002, Ipswich to Trowse Junction, physical PDF page 145. Ipswich to Trowse Junction. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Needham Market.",
 };

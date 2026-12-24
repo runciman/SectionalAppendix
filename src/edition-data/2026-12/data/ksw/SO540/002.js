@@ -15,7 +15,7 @@ export default {
   lastUpdated: "27/01/2018",
   location: "Blackham Junction to Eridge",
   mileage: "31m 14ch to 35m 53ch",
-  locations: ["Blackham Junction", "Ashurst", "Eridge"],
+  stationAliases: ["Ashurst Kent"], locations: ["Blackham Junction", "Ashurst", "Eridge"],
   connections: ["Spa Valley Railway at Birchden Junction"],
   signalling: ["GSM-R", "TCB Oxted SB (OD)"],
   speeds: ["50 mph and local restrictions shown"],

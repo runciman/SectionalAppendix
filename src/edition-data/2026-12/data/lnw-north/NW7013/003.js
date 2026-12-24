@@ -15,9 +15,9 @@ export default {
   lastUpdated: "26/10/2024",
   location: "Clitheroe area",
   mileage: "See source diagram",
-  locations: ["Clitheroe area"],
+  locations: ["Clitheroe", "Clitheroe area"],
   connections: [],
   signalling: ["Signalling and control details are shown on the source table", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW7013 sequence 003, Daisyfield Jn to Hellifield, Module NW7, physical PDF page 717, document page 32. Table A covers Clitheroe area, with mileage, running lines, speed restrictions, signalling and associated remarks.",
+  transcription: "NW7013 sequence 003, Daisyfield Jn to Hellifield, Module NW7, physical PDF page 717, document page 32. Table A covers Clitheroe area, with mileage, running lines, speed restrictions, signalling and associated remarks. Station labels: Clitheroe.",
 };

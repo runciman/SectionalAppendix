@@ -15,9 +15,9 @@ export default {
   lastUpdated: "27/09/2025",
   location: "Drigg area",
   mileage: "See source diagram",
-  locations: ["Drigg area"],
+  locations: ["Ravenglass for Eskdale", "Drigg area"],
   connections: [],
   signalling: ["Drigg SB", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW4033 sequence 018, Carnforth North Jn to Carlisle South Jn via Barrow, Module NW4, physical PDF page 498, document page 75. Table A covers Drigg area, with mileage, running lines, speed restrictions, Drigg SB signalling, GSM-R and associated remarks.",
+  transcription: "NW4033 sequence 018, Carnforth North Jn to Carlisle South Jn via Barrow, Module NW4, physical PDF page 498, document page 75. Table A covers Drigg area, with mileage, running lines, speed restrictions, Drigg SB signalling, GSM-R and associated remarks. Station labels: Ravenglass for Eskdale.",
 };

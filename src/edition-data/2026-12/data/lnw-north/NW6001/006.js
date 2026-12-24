@@ -15,9 +15,9 @@ export default {
   lastUpdated: "22/02/2025",
   location: "Windsor Bridge route",
   mileage: "See source diagram",
-  locations: ["Windsor Bridge route"],
+  locations: ["Clifton", "Kearsley", "Windsor Bridge route"],
   connections: [],
   signalling: ["Manchester Piccadilly SCC / Manchester ROC as shown", "TCB", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW6001 sequence 006, Manchester Piccadilly East Jn. to Euxton Jn., Module NW6, physical PDF page 626, document page 16. Table A covers Windsor Bridge route, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks.",
+  transcription: "NW6001 sequence 006, Manchester Piccadilly East Jn. to Euxton Jn., Module NW6, physical PDF page 626, document page 16. Table A covers Windsor Bridge route, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks. Station labels: Clifton, Kearsley.",
 };

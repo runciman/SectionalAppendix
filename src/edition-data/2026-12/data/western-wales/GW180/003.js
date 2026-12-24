@@ -15,7 +15,7 @@ export default {
   lastUpdated: "18/11/2023",
   location: "Heathrow Central to Heathrow Terminal 5",
   mileage: "about 23407m to 26285m",
-  locations: ["Heathrow Central - 23550m", "TSC Escape Shaft - 25260m", "Heathrow Terminal 5 - 26285m"],
+  stationAliases: ["Heathrow Terminal 5 Rail"], locations: ["Heathrow Central - 23550m", "TSC Escape Shaft - 25260m", "Heathrow Terminal 5 - 26285m"],
   connections: ["To/from Terminal 4 GW180 sequence 004"],
   signalling: ["TCB, Thames Valley Signalling Centre, RA8 Heathrow; ERTMS Level 2 overlay; ATP; GSM-R."],
   speeds: ["Tunnel and terminal approach restrictions are shown."],

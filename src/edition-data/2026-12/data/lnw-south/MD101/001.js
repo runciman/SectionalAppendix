@@ -12,7 +12,7 @@ export default {
   imageAlt: "Original source-PDF table extract from December 2026, physical page 121, MD101 sequence 001.",
   location: "Euston",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Euston"],
+  stationAliases: ["London Euston"], locations: ["Euston"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],

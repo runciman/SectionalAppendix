@@ -12,9 +12,9 @@ export default {
   imageAlt: "Original source-PDF table extract from December 2026, physical page 342, EA1510 sequence 001.",
   location: "Norwich to Dereham",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Norwich", "Dereham"],
+  locations: ["Berney Arms", "Norwich", "Dereham"],
   connections: ["To/from referenced page — EA1470, sequence 004", "To/from referenced page — EA1500, sequence 004"],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "EA1510 sequence 001, Norwich to Dereham, physical PDF page 342. Norwich to Dereham. Mileages, signalling and speed restrictions are shown in the source table.",
+  transcription: "EA1510 sequence 001, Norwich to Dereham, physical PDF page 342. Norwich to Dereham. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Berney Arms.",
 };

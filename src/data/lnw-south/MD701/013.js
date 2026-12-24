@@ -12,11 +12,11 @@ const page427 = {
   imageAlt: "Original source-PDF Table A extract for MD701 sequence 013.",
   location: "Aynho Jn",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Aynho Jn"],
+  locations: ["Bicester North", "Aynho Jn"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "MD701 sequence 013, Marylebone to Aynho Jn, physical PDF page 427. Aynho Jn. Mileages, signalling and speed restrictions are shown in the source table."
+  transcription: "MD701 sequence 013, Marylebone to Aynho Jn, physical PDF page 427. Aynho Jn. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Bicester North."
 };
 
 export default page427;

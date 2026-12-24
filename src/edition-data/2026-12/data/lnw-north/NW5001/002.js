@@ -15,9 +15,9 @@ export default {
   lastUpdated: "24/01/2026",
   location: "Sandbach area",
   mileage: "See source diagram",
-  locations: ["Sandbach area"],
+  locations: ["Sandbach", "Sandbach area"],
   connections: ["NW1009 sequence 005", "NW3029 sequence 001"],
   signalling: ["Manchester South SCC / Manchester Piccadilly SCC as shown", "TCB", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW5001 sequence 002, Crewe North Jn to Manchester Piccadilly, ELR CMP1, Module NW5, physical PDF page 543, document page 12. Table A covers Sandbach area, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks.",
+  transcription: "NW5001 sequence 002, Crewe North Jn to Manchester Piccadilly, ELR CMP1, Module NW5, physical PDF page 543, document page 12. Table A covers Sandbach area, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks. Station labels: Sandbach.",
 };

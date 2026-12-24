@@ -15,9 +15,9 @@ export default {
   lastUpdated: "11/05/2024",
   location: "Heaton Chapel and Levenshulme",
   mileage: "See source diagram",
-  locations: ["Heaton Chapel and Levenshulme"],
+  locations: ["Heaton Chapel", "Levenshulme", "Heaton Chapel and Levenshulme"],
   connections: ["NW5011 sequence 001"],
   signalling: ["Manchester South SCC / Manchester Piccadilly SCC as shown", "TCB", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW5001 sequence 010, Crewe North Jn to Manchester Piccadilly, ELR CMP2, Module NW5, physical PDF page 551, document page 20. Table A covers Heaton Chapel and Levenshulme, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks.",
+  transcription: "NW5001 sequence 010, Crewe North Jn to Manchester Piccadilly, ELR CMP2, Module NW5, physical PDF page 551, document page 20. Table A covers Heaton Chapel and Levenshulme, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks. Station labels: Heaton Chapel, Levenshulme.",
 };

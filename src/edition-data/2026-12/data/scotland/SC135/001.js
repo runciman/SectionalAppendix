@@ -12,7 +12,7 @@ export default {
   lastUpdated: "20/02/2016",
   location: "Dalreoch Jn to Balloch",
   mileage: "16m 39ch to 20m 38ch",
-  locations: ["Dalreoch Jn 16m 39ch", "Renton 18m 11ch", "Alexandria 19m 20ch", "Balloch 20m 38ch"],
+  stationAliases: ["Balloch Central"], locations: ["Dalreoch Jn 16m 39ch", "Renton 18m 11ch", "Alexandria 19m 20ch", "Balloch 20m 38ch"],
   connections: ["Dalreoch Jn — SC123, sequence 015"],
   signalling: ["TCB", "Yoker SC (YD)", "AC: Cathcart ECR", "OT", "GSM-R"],
   speeds: ["Junction 30, Up 60 and Down 35, single line 60, 45 between 19m 15ch and 19m 35ch mph"],

@@ -12,9 +12,9 @@ export default {
   imageAlt: "Original source-PDF table extract from December 2026, physical page 418, LN3201 sequence 010.",
   location: "Mill Hill Broadway",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Mill Hill Broadway"],
+  locations: ["Elstree & Borehamwood", "Mill Hill Broadway"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "LN3201 sequence 010, St. Pancras to Tapton Jn (via Derby), physical PDF page 418. Mill Hill Broadway. Mileages, signalling and speed restrictions are shown in the source table.",
+  transcription: "LN3201 sequence 010, St. Pancras to Tapton Jn (via Derby), physical PDF page 418. Mill Hill Broadway. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Elstree & Borehamwood.",
 };

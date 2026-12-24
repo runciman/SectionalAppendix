@@ -15,10 +15,10 @@ export default {
   lastUpdated: "13/12/2025",
   location: "Yarnfield to Stone Junction",
   mileage: "NBS route mileage shown",
-  locations: ["Yarnfield", "Stone Junction"],
+  locations: ["Stone", "Yarnfield", "Stone Junction"],
   connections: ["Stoke-on-Trent NW5009/006", "NW5009 sequence 002"],
   signalling: ["TCB", "Rugby ROC Stafford Workstation", "GSM-R"],
   speeds: ["route and junction speeds are shown; see source"],
   equipment: "Flyover lines, crossover and Stone junction are shown.",
-  transcription: "NW5008 sequence 002, Norton Bridge to Stone Jn, ELRs NBS and NBS1. Physical PDF page 564, document page 27. Yarnfield to Stone Junction; TCB, GSM-R and Rugby ROC.",
+  transcription: "NW5008 sequence 002, Norton Bridge to Stone Jn, ELRs NBS and NBS1. Physical PDF page 564, document page 27. Yarnfield to Stone Junction; TCB, GSM-R and Rugby ROC. Station labels: Stone.",
 };

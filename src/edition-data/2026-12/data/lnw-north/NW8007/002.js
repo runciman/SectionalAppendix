@@ -15,9 +15,9 @@ export default {
   lastUpdated: "28/05/2016",
   location: "Aintree and Aintree Emergency G.F.",
   mileage: "See source diagram",
-  locations: ["Aintree and Aintree Emergency G.F."],
+  locations: ["Aintree", "Aintree and Aintree Emergency G.F."],
   connections: ["NW8005 sequence 003"],
   signalling: ["Merseyrail signalling and control details are shown on the source table", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW8007 sequence 002, Bootle Jn. to Aintree Emergency G.F., Module NW8, physical PDF page 778, document page 29. Table A covers Aintree and Aintree Emergency G.F., with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks.",
+  transcription: "NW8007 sequence 002, Bootle Jn. to Aintree Emergency G.F., Module NW8, physical PDF page 778, document page 29. Table A covers Aintree and Aintree Emergency G.F., with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks. Station labels: Aintree.",
 };

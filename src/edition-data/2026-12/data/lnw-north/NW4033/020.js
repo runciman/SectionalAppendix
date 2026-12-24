@@ -15,9 +15,9 @@ export default {
   lastUpdated: "28/09/2019",
   location: "Sellafield approach",
   mileage: "See source diagram",
-  locations: ["Sellafield approach"],
+  locations: ["Sellafield", "Sellafield approach"],
   connections: [],
   signalling: ["Sellafield SB", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW4033 sequence 020, Carnforth North Jn to Carlisle South Jn via Barrow, Module NW4, physical PDF page 500, document page 77. Table A covers Sellafield approach, with mileage, running lines, speed restrictions, Sellafield SB signalling, GSM-R and associated remarks.",
+  transcription: "NW4033 sequence 020, Carnforth North Jn to Carlisle South Jn via Barrow, Module NW4, physical PDF page 500, document page 77. Table A covers Sellafield approach, with mileage, running lines, speed restrictions, Sellafield SB signalling, GSM-R and associated remarks. Station labels: Sellafield.",
 };

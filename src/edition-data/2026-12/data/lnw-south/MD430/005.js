@@ -11,10 +11,10 @@ export default {
   imageAlt: "Original source-PDF table extract from December 2026, physical page 359, MD430 sequence 005.",
   location: "Hagley",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Hagley"],
+  locations: ["Blakedown", "Hagley"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "MD430 sequence 005, Droitwich Spa to Stourbridge North Jn, physical PDF page 359. Hagley. Mileages, signalling and speed restrictions are shown in the source table.",
+  transcription: "MD430 sequence 005, Droitwich Spa to Stourbridge North Jn, physical PDF page 359. Hagley. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Blakedown.",
   elr: "OWW",
 };

@@ -12,11 +12,11 @@ const page126 = {
   imageAlt: "Original source-PDF Table A extract for EA1011 sequence 002.",
   location: "Seven Kings to Ipswich",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Seven Kings", "Ipswich"],
+  locations: ["Chadwell Heath", "Seven Kings", "Ipswich"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "EA1011 sequence 002, Seven Kings to Ipswich, physical PDF page 126. Seven Kings to Ipswich. Mileages, signalling and speed restrictions are shown in the source table."
+  transcription: "EA1011 sequence 002, Seven Kings to Ipswich, physical PDF page 126. Seven Kings to Ipswich. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Chadwell Heath."
 };
 
 export default page126;

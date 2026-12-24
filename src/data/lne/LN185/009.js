@@ -12,11 +12,11 @@ const page284 = {
   imageAlt: "Original source-PDF Table A extract for LN185 sequence 009.",
   location: "Skegness",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Skegness"],
+  locations: ["Boston", "Skegness"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "LN185 sequence 009, Allington West Jn to Skegness, physical PDF page 284. Skegness. Mileages, signalling and speed restrictions are shown in the source table."
+  transcription: "LN185 sequence 009, Allington West Jn to Skegness, physical PDF page 284. Skegness. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Boston."
 };
 
 export default page284;

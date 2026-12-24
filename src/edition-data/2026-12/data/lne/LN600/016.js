@@ -12,9 +12,9 @@ export default {
   imageAlt: "Original source-PDF table extract from December 2026, physical page 352, LN600 sequence 016.",
   location: "Gateshead",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Gateshead"],
+  locations: ["Newcastle", "Gateshead"],
   connections: ["Forth Banks sidings, LN622 sequence 001", "High Level Bridge Junction, LN627 sequence 014"],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "LN600 sequence 016, Shaftholme Jn. to Reston GSP, physical PDF page 352. Gateshead. Mileages, signalling and speed restrictions are shown in the source table. York North control.",
+  transcription: "LN600 sequence 016, Shaftholme Jn. to Reston GSP, physical PDF page 352. Gateshead. Mileages, signalling and speed restrictions are shown in the source table. York North control. Station labels: Newcastle.",
 };

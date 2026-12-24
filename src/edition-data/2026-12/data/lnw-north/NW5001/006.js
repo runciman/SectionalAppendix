@@ -15,9 +15,9 @@ export default {
   lastUpdated: "02/07/2022",
   location: "Wilmslow area",
   mileage: "See source diagram",
-  locations: ["Wilmslow area"],
+  locations: ["Wilmslow", "Wilmslow area"],
   connections: ["NW5003 sequence 001"],
   signalling: ["Manchester South SCC / Manchester Piccadilly SCC as shown", "TCB", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW5001 sequence 006, Crewe North Jn to Manchester Piccadilly, ELR CMP1, Module NW5, physical PDF page 547, document page 16. Table A covers Wilmslow area, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks.",
+  transcription: "NW5001 sequence 006, Crewe North Jn to Manchester Piccadilly, ELR CMP1, Module NW5, physical PDF page 547, document page 16. Table A covers Wilmslow area, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks. Station labels: Wilmslow.",
 };

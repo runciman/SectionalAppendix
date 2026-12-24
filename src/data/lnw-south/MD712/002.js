@@ -12,11 +12,11 @@ const page432 = {
   imageAlt: "Original source-PDF Table A extract for MD712 sequence 002.",
   location: "Amersham",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Amersham"],
+  locations: ["Stoke Mandeville", "Amersham"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "MD712 sequence 002, Amersham (Exclusive) to Aylesbury, physical PDF page 432. Amersham. Mileages, signalling and speed restrictions are shown in the source table."
+  transcription: "MD712 sequence 002, Amersham (Exclusive) to Aylesbury, physical PDF page 432. Amersham. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Stoke Mandeville."
 };
 
 export default page432;

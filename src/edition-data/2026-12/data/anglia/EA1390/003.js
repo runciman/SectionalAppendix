@@ -12,9 +12,9 @@ export default {
   imageAlt: "Original source-PDF table extract from December 2026, physical page 289, EA1390 sequence 003.",
   location: "Barking Tilbury Line Junction East to Pitsea Junction",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Barking Tilbury Line Junction East", "Pitsea Junction"],
+  locations: ["Dagenham Dock", "Barking Tilbury Line Junction East", "Pitsea Junction"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "EA1390 sequence 003, Barking Tilbury Line Junction East to Pitsea Junction, physical PDF page 289. Barking Tilbury Line Junction East to Pitsea Junction. Mileages, signalling and speed restrictions are shown in the source table.",
+  transcription: "EA1390 sequence 003, Barking Tilbury Line Junction East to Pitsea Junction, physical PDF page 289. Barking Tilbury Line Junction East to Pitsea Junction. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Dagenham Dock.",
 };

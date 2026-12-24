@@ -15,9 +15,9 @@ export default {
   lastUpdated: "14/03/2026",
   location: "Bromborough, Eastham Rake and Hooton",
   mileage: "See source diagram",
-  locations: ["Bromborough, Eastham Rake and Hooton"],
+  locations: ["Eastham Rake", "Hooton", "Bromborough, Eastham Rake and Hooton"],
   connections: ["NW3013 sequence 001", "NW3011 sequence 004"],
   signalling: ["Merseyrail / Chester signalling details are shown on the source table", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW8013 sequence 004, Canning Street Jn to Hooton South Jn, Module NW8, physical PDF page 793, document page 42. Table A covers Bromborough, Eastham Rake and Hooton, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks.",
+  transcription: "NW8013 sequence 004, Canning Street Jn to Hooton South Jn, Module NW8, physical PDF page 793, document page 42. Table A covers Bromborough, Eastham Rake and Hooton, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks. Station labels: Eastham Rake, Hooton.",
 };

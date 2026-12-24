@@ -12,9 +12,9 @@ export default {
   imageAlt: "Original source-PDF table extract from December 2026, physical page 797, LN860 sequence 001.",
   location: "Diggle Junction to Copley Hill East Junction",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Diggle Junction", "Copley Hill East Junction"],
+  locations: ["Greenfield", "Diggle Junction", "Copley Hill East Junction"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "LN860 sequence 001, Diggle Junction to Copley Hill East Junction, physical PDF page 797. Diggle Junction to Copley Hill East Junction. Mileages, signalling and speed restrictions are shown in the source table.",
+  transcription: "LN860 sequence 001, Diggle Junction to Copley Hill East Junction, physical PDF page 797. Diggle Junction to Copley Hill East Junction. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Greenfield.",
 };

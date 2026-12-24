@@ -12,9 +12,9 @@ export default {
   imageAlt: "Original source-PDF table extract from December 2026, physical page 232, EA1210 sequence 001.",
   location: "Broxbourne Junction to Hertford East",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Broxbourne Junction", "Hertford East"],
+  locations: ["Rye House", "St Margarets", "Broxbourne Junction", "Hertford East"],
   connections: ["To/from referenced page — EA1160, sequence 010"],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "EA1210 sequence 001, Broxbourne Junction to Hertford East, physical PDF page 232. Broxbourne Junction to Hertford East. Mileages, signalling and speed restrictions are shown in the source table.",
+  transcription: "EA1210 sequence 001, Broxbourne Junction to Hertford East, physical PDF page 232. Broxbourne Junction to Hertford East. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Rye House, St Margarets.",
 };

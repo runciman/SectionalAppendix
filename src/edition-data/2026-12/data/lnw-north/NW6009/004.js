@@ -15,9 +15,9 @@ export default {
   lastUpdated: "19/02/2024",
   location: "Wigan Wallgate and the route toward Parbold",
   mileage: "See source diagram",
-  locations: ["Wigan Wallgate and the route toward Parbold"],
+  locations: ["Gathurst", "Appley Bridge", "Wigan Wallgate and the route toward Parbold"],
   connections: ["NW6015 sequence 001"],
   signalling: ["Manchester ROC / Manchester Piccadilly SCC / Wigan Wallgate SB as shown", "TCB", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW6009 sequence 004, Windsor Bridge North Jn to Southport, Module NW6, physical PDF page 653, document page 31. Table A covers Wigan Wallgate and the route toward Parbold, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks.",
+  transcription: "NW6009 sequence 004, Windsor Bridge North Jn to Southport, Module NW6, physical PDF page 653, document page 31. Table A covers Wigan Wallgate and the route toward Parbold, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks. Station labels: Gathurst, Appley Bridge.",
 };

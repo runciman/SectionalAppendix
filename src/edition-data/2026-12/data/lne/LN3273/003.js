@@ -12,9 +12,9 @@ export default {
   imageAlt: "Original source-PDF table extract from December 2026, physical page 504, LN3273 sequence 003.",
   location: "Shirebrook",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Shirebrook"],
+  locations: ["Kirkby in Ashfield", "Sutton Parkway", "Shirebrook"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "LN3273 sequence 003, Codnor Park Jn to Shirebrook Jn, physical PDF page 504. Shirebrook. Mileages, signalling and speed restrictions are shown in the source table.",
+  transcription: "LN3273 sequence 003, Codnor Park Jn to Shirebrook Jn, physical PDF page 504. Shirebrook. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Kirkby in Ashfield, Sutton Parkway.",
 };

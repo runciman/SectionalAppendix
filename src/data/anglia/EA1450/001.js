@@ -12,11 +12,11 @@ const page321 = {
   imageAlt: "Original source-PDF Table A extract for EA1450 sequence 001.",
   location: "Felixstowe Branch",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Felixstowe Branch"],
+  locations: ["Trimley", "Felixstowe Branch"],
   connections: ["To/from referenced page \u2014 EA1440, sequence 002"],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "EA1450 sequence 001, Felixstowe Branch, physical PDF page 321. Felixstowe Branch. Mileages, signalling and speed restrictions are shown in the source table."
+  transcription: "EA1450 sequence 001, Felixstowe Branch, physical PDF page 321. Felixstowe Branch. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Trimley."
 };
 
 export default page321;

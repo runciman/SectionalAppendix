@@ -11,11 +11,11 @@ const page476 = {
   imageAlt: "Original source-PDF Table A extract for SO511 sequence 002.",
   location: "Dalston Junction to Hoxton",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Dalston Junction", "Hoxton"],
+  locations: ["Haggerston", "Dalston Junction", "Hoxton"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "SO511 sequence 002, Highbury & Islington to New Cross/New Cross Gate (ELL), physical PDF page 476. Dalston Junction to Hoxton. Mileages, signalling and speed restrictions are shown in the source table."
+  transcription: "SO511 sequence 002, Highbury & Islington to New Cross/New Cross Gate (ELL), physical PDF page 476. Dalston Junction to Hoxton. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Haggerston."
 };
 
 export default page476;

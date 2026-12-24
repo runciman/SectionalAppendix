@@ -15,9 +15,9 @@ export default {
   lastUpdated: "04/10/2025",
   location: "Edgeley Jn No.2 to Mickle Trafford",
   mileage: "See source diagram",
-  locations: ["Edgeley Jn No.2", "Mickle Trafford"],
+  locations: ["Knutsford", "Plumley", "Edgeley Jn No.2", "Mickle Trafford"],
   connections: [],
   signalling: ["TCB", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW3023 sequence 006, Edgeley Jn No.2 to Mickle Trafford, ELR CDM2, Module NW3 physical PDF page 372, document page 71, last updated 04/10/2025. Locations include Edgeley Jn No.2; Mickle Trafford. The source Table A diagram shows mileage, running lines, speed restrictions, signalling and associated remarks.",
+  transcription: "NW3023 sequence 006, Edgeley Jn No.2 to Mickle Trafford, ELR CDM2, Module NW3 physical PDF page 372, document page 71, last updated 04/10/2025. Locations include Edgeley Jn No.2; Mickle Trafford. The source Table A diagram shows mileage, running lines, speed restrictions, signalling and associated remarks. Station labels: Knutsford, Plumley.",
 };

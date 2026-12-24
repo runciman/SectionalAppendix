@@ -12,11 +12,11 @@ const page182 = {
   imageAlt: "Original source-PDF Table A extract for EA1120 sequence 005.",
   location: "Manningtree to Harwich Town",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Manningtree", "Harwich Town"],
+  locations: ["Dovercourt", "Manningtree", "Harwich Town"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "EA1120 sequence 005, Manningtree to Harwich Town, physical PDF page 182. Manningtree to Harwich Town. Mileages, signalling and speed restrictions are shown in the source table."
+  transcription: "EA1120 sequence 005, Manningtree to Harwich Town, physical PDF page 182. Manningtree to Harwich Town. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Dovercourt."
 };
 
 export default page182;

@@ -12,11 +12,11 @@ const page436 = {
   imageAlt: "Original source-PDF Table A extract for MD720 sequence 001.",
   location: "Princes Risborough",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Princes Risborough"],
+  locations: ["Monks Risborough", "Princes Risborough"],
   connections: ["MD701 sequence 010", "MD701 sequence 009"],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "MD720 sequence 001, Princes Risborough to Aylesbury, physical PDF page 436. Princes Risborough. Mileages, signalling and speed restrictions are shown in the source table."
+  transcription: "MD720 sequence 001, Princes Risborough to Aylesbury, physical PDF page 436. Princes Risborough. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Monks Risborough."
 };
 
 export default page436;

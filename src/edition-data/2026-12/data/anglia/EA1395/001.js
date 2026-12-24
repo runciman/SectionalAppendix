@@ -12,9 +12,9 @@ export default {
   imageAlt: "Original source-PDF table extract from December 2026, physical page 298, EA1395 sequence 001.",
   location: "Tilbury Loop",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Tilbury Loop"],
+  locations: ["Barking Riverside", "Tilbury Loop"],
   connections: ["To/from referenced page — EA1390, sequence 001", "To/from referenced page — EA1390, sequence 002"],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "EA1395 sequence 001, Tilbury Loop, physical PDF page 298. Tilbury Loop. Mileages, signalling and speed restrictions are shown in the source table.",
+  transcription: "EA1395 sequence 001, Tilbury Loop, physical PDF page 298. Tilbury Loop. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Barking Riverside.",
 };

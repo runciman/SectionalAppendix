@@ -15,7 +15,7 @@ export default {
   lastUpdated: "04/07/2020",
   location: "Littlebrook to Northfleet",
   mileage: "17m 79ch to 22m 42ch",
-  locations: ["Littlebrook Substation", "Stone Crossing", "Stone Crossing Substation", "Greenhithe", "Greenhithe Tunnel", "Swanscombe Substation", "Swanscombe", "Northfleet Junction", "Northfleet", "Northfleet Substation", "Springhead Road Junction"],
+  stationAliases: ["Greenhithe for Bluewater"], locations: ["Littlebrook Substation", "Stone Crossing", "Stone Crossing Substation", "Greenhithe", "Greenhithe Tunnel", "Swanscombe Substation", "Swanscombe", "Northfleet Junction", "Northfleet", "Northfleet Substation", "Springhead Road Junction"],
   connections: [],
   signalling: ["GSM-R", "Signalling control and route access details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],

@@ -15,9 +15,9 @@ export default {
   lastUpdated: "28/09/2019",
   location: "Harrington area",
   mileage: "See source diagram",
-  locations: ["Harrington area"],
+  locations: ["Harrington", "Harrington area"],
   connections: [],
   signalling: ["Harrington", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW4033 sequence 024, Carnforth North Jn to Carlisle South Jn via Barrow, Module NW4, physical PDF page 504, document page 81. Table A covers Harrington area, with mileage, running lines, speed restrictions, Harrington signalling, GSM-R and associated remarks.",
+  transcription: "NW4033 sequence 024, Carnforth North Jn to Carlisle South Jn via Barrow, Module NW4, physical PDF page 504, document page 81. Table A covers Harrington area, with mileage, running lines, speed restrictions, Harrington signalling, GSM-R and associated remarks. Station labels: Harrington.",
 };

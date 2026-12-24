@@ -15,10 +15,10 @@ export default {
   lastUpdated: "19/02/2018",
   location: "Mickle Trafford to Helsby Junction",
   mileage: "approximately 3m to 7m 39ch",
-  locations: ["Dunham-on-the-Hill", "Mouldsworth direction", "Helsby Junction signal box", "Helsby Junction"],
+  locations: ["Helsby", "Dunham-on-the-Hill", "Mouldsworth direction", "Helsby Junction signal box", "Helsby Junction"],
   connections: ["Mouldsworth NW3011/001", "NW3013 sequence 004"],
   signalling: ["Absolute block", "Mickle Trafford", "Helsby Junction", "GSM-R"],
   speeds: ["route speeds are shown; see source"],
   equipment: "Helsby platform lengths and goods-loop connection are stated.",
-  transcription: "NW3003 sequence 003, Chester East Jn to Acton Grange Jn, ELR CHW1. Physical PDF page 332, document page 38. Mickle Trafford area to Helsby Jn; absolute block and GSM-R.",
+  transcription: "NW3003 sequence 003, Chester East Jn to Acton Grange Jn, ELR CHW1. Physical PDF page 332, document page 38. Mickle Trafford area to Helsby Jn; absolute block and GSM-R. Station labels: Helsby.",
 };

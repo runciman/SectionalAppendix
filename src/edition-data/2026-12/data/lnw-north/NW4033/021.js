@@ -15,9 +15,9 @@ export default {
   lastUpdated: "15/02/2025",
   location: "Sellafield area",
   mileage: "See source diagram",
-  locations: ["Sellafield area"],
+  locations: ["Braystones", "Nethertown", "Sellafield area"],
   connections: [],
   signalling: ["Sellafield SB", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW4033 sequence 021, Carnforth North Jn to Carlisle South Jn via Barrow, Module NW4, physical PDF page 501, document page 78. Table A covers Sellafield area, with mileage, running lines, speed restrictions, Sellafield SB signalling, GSM-R and associated remarks.",
+  transcription: "NW4033 sequence 021, Carnforth North Jn to Carlisle South Jn via Barrow, Module NW4, physical PDF page 501, document page 78. Table A covers Sellafield area, with mileage, running lines, speed restrictions, Sellafield SB signalling, GSM-R and associated remarks. Station labels: Braystones, Nethertown.",
 };

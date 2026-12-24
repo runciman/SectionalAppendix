@@ -15,7 +15,7 @@ export default {
   lastUpdated: "21/10/2017",
   location: "Terrys Crossing to Dean Hill",
   mileage: "Terrys Crossing 82m 30ch; Dunbridge 84m 21ch; Dean Hill LC 86m 57ch",
-  locations: ["Terrys Crossing", "Kimbridge LC", "Dunbridge", "Dunbridge LC", "Dean Hill LC"],
+  stationAliases: ["Mottisfont & Dunbridge"], locations: ["Terrys Crossing", "Kimbridge LC", "Dunbridge", "Dunbridge LC", "Dean Hill LC"],
   connections: [],
   signalling: ["GSM-R", "TCB Eastleigh SB (E)", "TCB Salisbury SB (SY)"],
   speeds: ["80 and 85 mph restrictions shown"],

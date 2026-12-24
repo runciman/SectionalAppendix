@@ -15,10 +15,10 @@ export default {
   lastUpdated: "02/05/2026",
   location: "Maryport to Aspatria",
   mileage: "approximately 9m to 18m",
-  locations: ["Maryport", "Aspatria"],
+  locations: ["Wigton", "Maryport", "Aspatria"],
   connections: [],
   signalling: ["Absolute block", "Maryport Station signal box", "GSM-R"],
   speeds: ["route speeds are shown; see source"],
   equipment: "Intermediate level crossings and Aspatria platforms are shown.",
-  transcription: "NW4033 sequence 029, Carnforth North Jn to Carlisle South Jn via Barrow, ELR CBC3. Physical PDF page 509, document page 83. Maryport to Aspatria; absolute block and GSM-R.",
+  transcription: "NW4033 sequence 029, Carnforth North Jn to Carlisle South Jn via Barrow, ELR CBC3. Physical PDF page 509, document page 83. Maryport to Aspatria; absolute block and GSM-R. Station labels: Wigton.",
 };

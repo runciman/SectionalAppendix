@@ -12,11 +12,11 @@ const page317 = {
   imageAlt: "Original source-PDF Table A extract for EA1430 sequence 014.",
   location: "East Suffolk Junction to Oulton Broad North",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["East Suffolk Junction", "Oulton Broad North"],
+  locations: ["Oulton Broad South", "East Suffolk Junction", "Oulton Broad North"],
   connections: ["To/from referenced page \u2014 EA1470, sequence 007"],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "EA1430 sequence 014, East Suffolk Junction to Oulton Broad North, physical PDF page 317. East Suffolk Junction to Oulton Broad North. Mileages, signalling and speed restrictions are shown in the source table."
+  transcription: "EA1430 sequence 014, East Suffolk Junction to Oulton Broad North, physical PDF page 317. East Suffolk Junction to Oulton Broad North. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Oulton Broad South."
 };
 
 export default page317;

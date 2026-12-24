@@ -12,9 +12,9 @@ export default {
   imageAlt: "Original source-PDF table extract from December 2026, physical page 207, LN101 sequence 003.",
   location: "Drayton Park connection",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Drayton Park connection"],
+  locations: ["Finsbury Park", "Drayton Park connection"],
   connections: ["LN105, sequence 001", "LN110, sequence 001", "EA1370, sequence 002"],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "LN101 sequence 003, Kings Cross to Shaftholme Jn, physical PDF page 207. Drayton Park connection. Mileages, signalling and speed restrictions are shown in the source table. York South control.",
+  transcription: "LN101 sequence 003, Kings Cross to Shaftholme Jn, physical PDF page 207. Drayton Park connection. Mileages, signalling and speed restrictions are shown in the source table. York South control. Station labels: Finsbury Park.",
 };

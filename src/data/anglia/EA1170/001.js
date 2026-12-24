@@ -12,11 +12,11 @@ const page222 = {
   imageAlt: "Original source-PDF Table A extract for EA1170 sequence 001.",
   location: "Hackney Downs North Junction to Enfield Town",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Hackney Downs North Junction", "Enfield Town"],
+  locations: ["Rectory Road", "Stoke Newington", "Stamford Hill", "Hackney Downs North Junction", "Enfield Town"],
   connections: ["To/from referenced page \u2014 EA1160, sequence 002"],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "EA1170 sequence 001, Hackney Downs North Junction to Enfield Town, physical PDF page 222. Hackney Downs North Junction to Enfield Town. Mileages, signalling and speed restrictions are shown in the source table."
+  transcription: "EA1170 sequence 001, Hackney Downs North Junction to Enfield Town, physical PDF page 222. Hackney Downs North Junction to Enfield Town. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Rectory Road, Stoke Newington, Stamford Hill."
 };
 
 export default page222;

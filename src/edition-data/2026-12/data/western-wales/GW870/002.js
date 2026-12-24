@@ -15,7 +15,7 @@ export default {
   lastUpdated: "08/04/2023",
   location: "Rhoose and Aberthaw",
   mileage: "1m 76ch to 5m 36ch",
-  locations: ["Rhoose - approximately 3m 19ch to 3m 23ch", "Rhoose crossing - 3m 22ch", "Aberthaw Power Station Junction - 4m 64ch", "Aberthaw Cement ground frame - 5m 36ch"],
+  stationAliases: ["Rhoose Cardiff Airport"], locations: ["Rhoose - approximately 3m 19ch to 3m 23ch", "Rhoose crossing - 3m 22ch", "Aberthaw Power Station Junction - 4m 64ch", "Aberthaw Cement ground frame - 5m 36ch"],
   connections: ["TCB Wales Rail Operating Centre, Vale of Glamorgan, RA8", "GSM-R", "Axle-counter area"],
   signalling: ["15, 35, 40 and 50 mph"],
   speeds: ["Diagram shows Bi-directional running and the Aberthaw power-station GSM-R boundary are shown."],

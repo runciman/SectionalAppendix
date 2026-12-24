@@ -11,11 +11,11 @@ const page247 = {
   imageAlt: "Original source-PDF Table A extract for EA1310 sequence 003.",
   location: "Camden Road West Junction to Richmond",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Camden Road West Junction", "Richmond"],
+  locations: ["West Hampstead", "Brondesbury", "Brondesbury Park", "Kensal Rise", "Camden Road West Junction", "Richmond"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "EA1310 sequence 003, Camden Road West Junction to Richmond, physical PDF page 247. Camden Road West Junction to Richmond. Mileages, signalling and speed restrictions are shown in the source table."
+  transcription: "EA1310 sequence 003, Camden Road West Junction to Richmond, physical PDF page 247. Camden Road West Junction to Richmond. Mileages, signalling and speed restrictions are shown in the source table. Station labels: West Hampstead, Brondesbury, Brondesbury Park, Kensal Rise."
 };
 
 export default page247;

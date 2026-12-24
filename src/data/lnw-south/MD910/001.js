@@ -11,11 +11,11 @@ const page480 = {
   imageAlt: "Original source-PDF Table A extract for MD910 sequence 001.",
   location: "Pershore / Norton Jn",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Pershore / Norton Jn"],
+  locations: ["Worcestershire Parkway", "Pershore / Norton Jn"],
   connections: ["GW310 sequence 006", "MD900 sequence 001"],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "MD910 sequence 001, Pershore (Incl.) to Norton Jn, physical PDF page 480. Pershore / Norton Jn. Mileages, signalling and speed restrictions are shown in the source table."
+  transcription: "MD910 sequence 001, Pershore (Incl.) to Norton Jn, physical PDF page 480. Pershore / Norton Jn. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Worcestershire Parkway."
 };
 
 export default page480;

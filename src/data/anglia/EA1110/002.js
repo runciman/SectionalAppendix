@@ -12,11 +12,11 @@ const page177 = {
   imageAlt: "Original source-PDF Table A extract for EA1110 sequence 002.",
   location: "Thorpe-Le-Soken Junction to Walton-On-Naze",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Thorpe-Le-Soken Junction", "Walton-On-Naze"],
+  locations: ["Frinton-On-Sea", "Walton-On-The-Naze", "Thorpe-Le-Soken Junction", "Walton-On-Naze"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "EA1110 sequence 002, Thorpe-Le-Soken Junction to Walton-On-Naze, physical PDF page 177. Thorpe-Le-Soken Junction to Walton-On-Naze. Mileages, signalling and speed restrictions are shown in the source table."
+  transcription: "EA1110 sequence 002, Thorpe-Le-Soken Junction to Walton-On-Naze, physical PDF page 177. Thorpe-Le-Soken Junction to Walton-On-Naze. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Frinton-On-Sea, Walton-On-The-Naze."
 };
 
 export default page177;

@@ -12,9 +12,9 @@ export default {
   imageAlt: "Original source-PDF table extract from December 2026, physical page 790, LN854 sequence 011.",
   location: "Hall Royd Junction to Colton Junction",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Hall Royd Junction", "Colton Junction"],
+  locations: ["Ulleskelf", "Hall Royd Junction", "Colton Junction"],
   connections: ["ECML, LN600 sequence 002"],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "LN854 sequence 011, Hall Royd Junction to Colton Junction, physical PDF page 790. Hall Royd Junction to Colton Junction. Mileages, signalling and speed restrictions are shown in the source table. LN7 printed page renumbered.",
+  transcription: "LN854 sequence 011, Hall Royd Junction to Colton Junction, physical PDF page 790. Hall Royd Junction to Colton Junction. Mileages, signalling and speed restrictions are shown in the source table. LN7 printed page renumbered. Station labels: Ulleskelf.",
 };

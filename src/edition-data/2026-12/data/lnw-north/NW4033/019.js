@@ -15,9 +15,9 @@ export default {
   lastUpdated: "03/10/2020",
   location: "Drigg to Seascale area",
   mileage: "See source diagram",
-  locations: ["Drigg to Seascale area"],
+  locations: ["Seascale", "Drigg to Seascale area"],
   connections: [],
   signalling: ["Drigg SB", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW4033 sequence 019, Carnforth North Jn to Carlisle South Jn via Barrow, Module NW4, physical PDF page 499, document page 76. Table A covers Drigg to Seascale area, with mileage, running lines, speed restrictions, Drigg SB signalling, GSM-R and associated remarks.",
+  transcription: "NW4033 sequence 019, Carnforth North Jn to Carlisle South Jn via Barrow, Module NW4, physical PDF page 499, document page 76. Table A covers Drigg to Seascale area, with mileage, running lines, speed restrictions, Drigg SB signalling, GSM-R and associated remarks. Station labels: Seascale.",
 };

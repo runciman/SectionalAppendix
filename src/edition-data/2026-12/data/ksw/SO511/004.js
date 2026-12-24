@@ -11,10 +11,10 @@ export default {
   imageAlt: "Original source-PDF table extract from December 2026, physical page 477, SO511 sequence 004.",
   location: "Rotherhithe to Surrey Quays",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Rotherhithe", "Surrey Quays"],
+  locations: ["Canada Water", "Rotherhithe", "Surrey Quays"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "SO511 sequence 004, Highbury & Islington to New Cross/New Cross Gate (ELL), physical PDF page 477. Rotherhithe to Surrey Quays. Mileages, signalling and speed restrictions are shown in the source table.",
+  transcription: "SO511 sequence 004, Highbury & Islington to New Cross/New Cross Gate (ELL), physical PDF page 477. Rotherhithe to Surrey Quays. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Canada Water.",
   elr: "ELL1",
 };

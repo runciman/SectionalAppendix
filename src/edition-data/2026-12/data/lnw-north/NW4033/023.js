@@ -15,9 +15,9 @@ export default {
   lastUpdated: "05/09/2026",
   location: "Bransty area",
   mileage: "See source diagram",
-  locations: ["Bransty area"],
+  locations: ["Corkickle", "Whitehaven", "Parton", "Bransty area"],
   connections: [],
   signalling: ["Bransty SB", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW4033 sequence 023, Carnforth North Jn to Carlisle South Jn via Barrow, Module NW4, physical PDF page 503, document page 80. Table A covers Bransty area, with mileage, running lines, speed restrictions, Bransty SB signalling, GSM-R and associated remarks. Whitehaven Tunnel gains a note stating out of use until 17 May 2027 under STNC/G1/2025/NWC/996. Diagram limits also change.",
+  transcription: "NW4033 sequence 023, Carnforth North Jn to Carlisle South Jn via Barrow, Module NW4, physical PDF page 503, document page 80. Table A covers Bransty area, with mileage, running lines, speed restrictions, Bransty SB signalling, GSM-R and associated remarks. Whitehaven Tunnel gains a note stating out of use until 17 May 2027 under STNC/G1/2025/NWC/996. Diagram limits also change. Station labels: Corkickle, Whitehaven, Parton.",
 };

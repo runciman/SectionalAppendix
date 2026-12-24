@@ -14,10 +14,10 @@ export default {
   lastUpdated: "28/05/2016",
   location: "Marple Wharf Jn and Rose Hill",
   mileage: "See source diagram",
-  locations: ["Marple Wharf Jn and Rose Hill"],
+  stationAliases: ["Rose Hill Marple"], locations: ["Rose Hill", "Marple Wharf Jn and Rose Hill"],
   connections: ["NW9007 sequence 003"],
   signalling: ["Signalling and control details are shown on the source table", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW9009 sequence 001, Marple Wharf Jn. to Rose Hill, Module NW9, physical PDF page 843, document page 30. Table A covers Marple Wharf Jn and Rose Hill, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks.",
+  transcription: "NW9009 sequence 001, Marple Wharf Jn. to Rose Hill, Module NW9, physical PDF page 843, document page 30. Table A covers Marple Wharf Jn and Rose Hill, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks. Station labels: Rose Hill.",
   elr: "MRH",
 };

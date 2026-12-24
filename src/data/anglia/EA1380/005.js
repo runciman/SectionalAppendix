@@ -12,11 +12,11 @@ const page276 = {
   imageAlt: "Original source-PDF Table A extract for EA1380 sequence 005.",
   location: "Fenchurch Street to Shoeburyness",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Fenchurch Street", "Shoeburyness"],
+  locations: ["Barking", "Fenchurch Street", "Shoeburyness"],
   connections: ["To/from referenced page \u2014 EA1370, sequence 005", "To/from referenced page \u2014 EA1390, sequence 001"],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "EA1380 sequence 005, Fenchurch Street to Shoeburyness, physical PDF page 276. Fenchurch Street to Shoeburyness. Mileages, signalling and speed restrictions are shown in the source table."
+  transcription: "EA1380 sequence 005, Fenchurch Street to Shoeburyness, physical PDF page 276. Fenchurch Street to Shoeburyness. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Barking."
 };
 
 export default page276;

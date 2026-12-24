@@ -15,9 +15,9 @@ export default {
   lastUpdated: "04/04/2026",
   location: "Uppermill Jn approach",
   mileage: "See source diagram",
-  locations: ["Uppermill Jn approach"],
+  locations: ["Stalybridge", "Uppermill Jn approach"],
   connections: ["NW5021 sequence 003"],
   signalling: ["Signalling and control details are shown on the source table", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW7021 sequence 004, Miles Platting Jn to Uppermill Jn (Excl.), Module NW7, physical PDF page 729, document page 42. Table A covers Uppermill Jn approach, with mileage, running lines, speed restrictions, signalling and associated remarks.",
+  transcription: "NW7021 sequence 004, Miles Platting Jn to Uppermill Jn (Excl.), Module NW7, physical PDF page 729, document page 42. Table A covers Uppermill Jn approach, with mileage, running lines, speed restrictions, signalling and associated remarks. Station labels: Stalybridge.",
 };

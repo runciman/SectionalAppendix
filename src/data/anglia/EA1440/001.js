@@ -12,11 +12,11 @@ const page319 = {
   imageAlt: "Original source-PDF Table A extract for EA1440 sequence 001.",
   location: "Oulton Broad North to Lowestoft",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Oulton Broad North", "Lowestoft"],
+  locations: ["Derby Road", "Oulton Broad North", "Lowestoft"],
   connections: ["To/from referenced page \u2014 EA1430, sequence 002"],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "EA1440 sequence 001, Oulton Broad North to Lowestoft, physical PDF page 319. Oulton Broad North to Lowestoft. Mileages, signalling and speed restrictions are shown in the source table."
+  transcription: "EA1440 sequence 001, Oulton Broad North to Lowestoft, physical PDF page 319. Oulton Broad North to Lowestoft. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Derby Road."
 };
 
 export default page319;

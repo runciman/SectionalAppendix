@@ -12,7 +12,7 @@ const page122 = {
   imageAlt: "Original source-PDF Table A extract for MD101 sequence 001.",
   location: "Euston",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Euston"],
+  stationAliases: ["London Euston"], locations: ["Euston"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],

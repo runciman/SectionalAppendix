@@ -15,9 +15,9 @@ export default {
   lastUpdated: "21/03/2024",
   location: "Rufford and Croston Moss level crossing",
   mileage: "See source diagram",
-  locations: ["Rufford and Croston Moss level crossing"],
+  locations: ["Rufford", "Rufford and Croston Moss level crossing"],
   connections: [],
   signalling: ["Signalling and control details are shown on the source table", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW7007 sequence 003, Farington Curve Jn to Ormskirk, Module NW7, physical PDF page 702, document page 19. Table A covers Rufford and Croston Moss level crossing, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks.",
+  transcription: "NW7007 sequence 003, Farington Curve Jn to Ormskirk, Module NW7, physical PDF page 702, document page 19. Table A covers Rufford and Croston Moss level crossing, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks. Station labels: Rufford.",
 };

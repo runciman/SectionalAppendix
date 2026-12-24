@@ -1,0 +1,65 @@
+edition,CRS,reference name,reason
+2026-09,ACB,Acton Bridge,NW1001/012 uses Acton Bridge (Cheshire)
+2026-09,ALO,Alloa,SC183/003 uses Alloa Town
+2026-09,BRL,Barrhill,SC059/022 shows Barrhill SB. Station identity not inferred from signal box
+2026-09,BDS,Bond Street,Check for alternative label or absence from maps
+2026-09,BDN,Brading,Check for alternative label or absence from maps
+2026-09,CWX,Canary Wharf,Check for alternative label or absence from maps
+2026-09,CAK,Cark,NW4033/006 uses Cark & Cartmel
+2026-09,CFO,Chalfont & Latimer,Check for alternative label or absence from maps
+2026-09,CPN,Chapleton,GW606/006 uses Chapelton. Check reference spelling
+2026-09,CLW,Chorleywood,Check for alternative label or absence from maps
+2026-09,CUS,Custom House,Text mention without distinct location match
+2026-09,EBD,Ebbsfleet International,Check for alternative label or absence from maps
+2026-09,EGY,Edinburgh Gateway,SC171/007 lists Gateway Stn. December uses Edinburgh Gateway
+2026-09,HTF,Hartford,NW1001/011 uses Hartford (Cheshire)
+2026-09,HXX,Heathrow Terminals 1-2-3 Rail,GW180/003 labels Heathrow Central (Terminals 2 & 3)
+2026-09,LVJ,James Street,NW8003/001 uses Liverpool James Street
+2026-09,LKE,Lake,Text mention without distinct location match
+2026-09,NFL,Northfleet - Cooper Arms,SO310/006 shows Northfleet. No Cooper Arms qualifier verified
+2026-09,PNR,Penrith,NW4001/014 uses Penrith North Lakes
+2026-09,RVN,Ravensthorpe,LN860/003 index reference conflicts with Huddersfield map
+2026-09,RIC,Rickmansworth,Check for alternative label or absence from maps
+2026-09,RYD,Ryde Esplanade,Check for alternative label or absence from maps
+2026-09,RYP,Ryde Pier Head,Check for alternative label or absence from maps
+2026-09,RYR,Ryde St Johns Road,Check for alternative label or absence from maps
+2026-09,SAN,Sandown,Check for alternative label or absence from maps
+2026-09,SHN,Shanklin,Check for alternative label or absence from maps
+2026-09,SAB,Smallbrook Junction,Check for alternative label or absence from maps
+2026-09,STQ,Southampton Town Quay,Check for alternative label or absence from maps
+2026-09,SFA,Stratford International,Check for alternative label or absence from maps
+2026-09,SWM,Swanscombe- George & Dragon,SO310/006 shows Swanscombe. No George & Dragon qualifier verified
+2026-09,TCR,Tottenham Court Road,Check for alternative label or absence from maps
+2026-09,WWC,Woolwich,Text mention without distinct location match
+2026-12,ACB,Acton Bridge,NW1001/012 uses Acton Bridge (Cheshire)
+2026-12,ALO,Alloa,SC183/003 uses Alloa Town
+2026-12,BRL,Barrhill,SC059/022 shows Barrhill SB. Station identity not inferred from signal box
+2026-12,BDS,Bond Street,Check for alternative label or absence from maps
+2026-12,BDN,Brading,Check for alternative label or absence from maps
+2026-12,CWX,Canary Wharf,Check for alternative label or absence from maps
+2026-12,CAK,Cark,NW4033/006 uses Cark & Cartmel
+2026-12,CFO,Chalfont & Latimer,Check for alternative label or absence from maps
+2026-12,CPN,Chapleton,GW606/006 uses Chapelton. Check reference spelling
+2026-12,CLW,Chorleywood,Check for alternative label or absence from maps
+2026-12,CUS,Custom House,Text mention without distinct location match
+2026-12,EBD,Ebbsfleet International,Check for alternative label or absence from maps
+2026-12,HOH,Harrow-on-the-Hill,Text mention without distinct location match
+2026-12,HTF,Hartford,NW1001/011 uses Hartford (Cheshire)
+2026-12,HXX,Heathrow Terminals 1-2-3 Rail,GW180/003 labels Heathrow Central (Terminals 2 & 3)
+2026-12,LVJ,James Street,NW8003/001 uses Liverpool James Street
+2026-12,LKE,Lake,Text mention without distinct location match
+2026-12,NFL,Northfleet - Cooper Arms,SO310/006 shows Northfleet. No Cooper Arms qualifier verified
+2026-12,PNR,Penrith,NW4001/014 uses Penrith North Lakes
+2026-12,RVN,Ravensthorpe,LN860/003 index reference conflicts with Huddersfield map
+2026-12,RIC,Rickmansworth,Check for alternative label or absence from maps
+2026-12,RYD,Ryde Esplanade,Check for alternative label or absence from maps
+2026-12,RYP,Ryde Pier Head,Check for alternative label or absence from maps
+2026-12,RYR,Ryde St Johns Road,Check for alternative label or absence from maps
+2026-12,SAN,Sandown,Check for alternative label or absence from maps
+2026-12,SHN,Shanklin,Check for alternative label or absence from maps
+2026-12,SAB,Smallbrook Junction,Check for alternative label or absence from maps
+2026-12,STQ,Southampton Town Quay,Check for alternative label or absence from maps
+2026-12,SFA,Stratford International,Check for alternative label or absence from maps
+2026-12,SWM,Swanscombe- George & Dragon,SO310/006 shows Swanscombe. No George & Dragon qualifier verified
+2026-12,TCR,Tottenham Court Road,Check for alternative label or absence from maps
+2026-12,WWC,Woolwich,Text mention without distinct location match

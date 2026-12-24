@@ -15,9 +15,9 @@ export default {
   lastUpdated: "19/10/2024",
   location: "Clapham area",
   mileage: "See source diagram",
-  locations: ["Clapham area"],
+  locations: ["Clapham (North Yorkshire)", "Clapham area"],
   connections: [],
   signalling: ["Signalling and signal-box details are shown on the source table", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW9903 sequence 002, Settle Jn to Carnforth Station Jn, Module NW10, physical PDF page 896, document page 21. Table A covers Clapham area, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks.",
+  transcription: "NW9903 sequence 002, Settle Jn to Carnforth Station Jn, Module NW10, physical PDF page 896, document page 21. Table A covers Clapham area, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks. Station labels: Clapham (North Yorkshire).",
 };

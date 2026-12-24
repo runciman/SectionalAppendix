@@ -12,9 +12,9 @@ export default {
   imageAlt: "Original source-PDF table extract from December 2026, physical page 489, LN3246 sequence 002.",
   location: "Matlock",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Matlock"],
+  stationAliases: ["Whatstandwell"], locations: ["Whatstandswell", "Cromford", "Matlock"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "LN3246 sequence 002, Ambergate Jn to Matlock, physical PDF page 489. Matlock. Mileages, signalling and speed restrictions are shown in the source table.",
+  transcription: "LN3246 sequence 002, Ambergate Jn to Matlock, physical PDF page 489. Matlock. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Whatstandswell, Cromford.",
 };

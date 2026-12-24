@@ -15,9 +15,9 @@ export default {
   lastUpdated: "08/02/2025",
   location: "Foxfield area",
   mileage: "See source diagram",
-  locations: ["Foxfield area"],
+  locations: ["Foxfield", "Foxfield area"],
   connections: [],
   signalling: ["Foxfield SB", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW4033 sequence 013, Carnforth North Jn to Carlisle South Jn via Barrow, Module NW4, physical PDF page 493, document page 70. Table A covers Foxfield area, with mileage, running lines, speed restrictions, Foxfield SB signalling, GSM-R and associated remarks.",
+  transcription: "NW4033 sequence 013, Carnforth North Jn to Carlisle South Jn via Barrow, Module NW4, physical PDF page 493, document page 70. Table A covers Foxfield area, with mileage, running lines, speed restrictions, Foxfield SB signalling, GSM-R and associated remarks. Station labels: Foxfield.",
 };

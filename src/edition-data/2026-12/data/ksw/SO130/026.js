@@ -15,7 +15,7 @@ export default {
   lastUpdated: "18/05/2019",
   location: "Ashford station and Hastings junction",
   mileage: "Ashford 56m 09ch to junction with Hastings line 56m 20ch",
-  locations: ["Ashford", "Junction with Hastings line"],
+  stationAliases: ["Ashford International"], locations: ["Ashford", "Junction with Hastings line"],
   connections: ["Hastings line"],
   signalling: ["GSM-R", "TCB Ashford IECC (AD)", "AC and DC: Paddock Wood", "25 kV AC overhead lines in Ashford area"],
   speeds: ["Mph and black-background km/h speed boards are shown"],

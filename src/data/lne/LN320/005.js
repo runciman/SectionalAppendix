@@ -12,11 +12,11 @@ const page412 = {
   imageAlt: "Original source-PDF Table A extract for LN320 sequence 005.",
   location: "St Pancras",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["St Pancras"],
+  locations: ["West Hampstead Thameslink", "St Pancras"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "LN320 sequence 005, St. Pancras to Tapton Jn (via Derby), physical PDF page 412. St Pancras. Mileages, signalling and speed restrictions are shown in the source table."
+  transcription: "LN320 sequence 005, St. Pancras to Tapton Jn (via Derby), physical PDF page 412. St Pancras. Mileages, signalling and speed restrictions are shown in the source table. Station labels: West Hampstead Thameslink."
 };
 
 export default page412;

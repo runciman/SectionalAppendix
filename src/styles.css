@@ -108,3 +108,5 @@ h1 { margin: 10px 0 8px; font-family: "Source Serif 4", Georgia, serif; font-siz
 .search-result strong { font-size: 1.12rem; }
 .search-result { overflow-wrap: anywhere; }
 .match-detail { font-size: .94rem; }
+
+#crs-tip { margin: 10px 0 0; font-size: .875rem; line-height: 1.5; color: #444; }

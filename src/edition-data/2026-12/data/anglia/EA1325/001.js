@@ -12,9 +12,9 @@ export default {
   imageAlt: "Original source-PDF table extract from December 2026, physical page 260, EA1325 sequence 001.",
   location: "Highbury and Islington to Dalston West Curve",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Highbury and Islington", "Dalston West Curve"],
+  locations: ["Canonbury", "Highbury and Islington", "Dalston West Curve"],
   connections: ["To/from referenced page — EA1320, sequence 003"],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "EA1325 sequence 001, Highbury and Islington to Dalston West Curve, physical PDF page 260. Highbury and Islington to Dalston West Curve. Mileages, signalling and speed restrictions are shown in the source table.",
+  transcription: "EA1325 sequence 001, Highbury and Islington to Dalston West Curve, physical PDF page 260. Highbury and Islington to Dalston West Curve. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Canonbury.",
 };

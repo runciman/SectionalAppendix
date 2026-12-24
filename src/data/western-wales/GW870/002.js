@@ -6,7 +6,7 @@ const page613 = {
   imageSrc,
   imageAlt: "Original source-PDF table extract from physical page 613 showing GW870 sequence 002, Rhoose and Aberthaw, with the complete location, mileage, running-lines, speed-restrictions, signalling and remarks table.",
   lastUpdated: "08/04/2023", location: "Rhoose and Aberthaw", mileage: "1m 76ch to 5m 36ch",
-  locations: [
+  stationAliases: ["Rhoose Cardiff Airport"], locations: [
     "Rhoose - approximately 3m 19ch to 3m 23ch",
     "Rhoose crossing - 3m 22ch",
     "Aberthaw Power Station Junction - 4m 64ch",

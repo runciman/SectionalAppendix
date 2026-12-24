@@ -12,11 +12,11 @@ const page696 = {
   imageAlt: "Original source-PDF Table A extract for LN804 sequence 007.",
   location: "Tapton Junction to Gascoigne Wood via Sheffield",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Tapton Junction", "Gascoigne Wood via Sheffield"],
+  locations: ["Moorthorpe", "Pontefract Baghill", "Tapton Junction", "Gascoigne Wood via Sheffield"],
   connections: ["South Kirkby Junction, LN824 sequence 001"],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "LN804 sequence 007, Tapton Junction to Gascoigne Wood via Sheffield, physical PDF page 696. Tapton Junction to Gascoigne Wood via Sheffield. Mileages, signalling and speed restrictions are shown in the source table."
+  transcription: "LN804 sequence 007, Tapton Junction to Gascoigne Wood via Sheffield, physical PDF page 696. Tapton Junction to Gascoigne Wood via Sheffield. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Moorthorpe, Pontefract Baghill."
 };
 
 export default page696;

@@ -35,10 +35,10 @@ function indexFor(id) {
 async function search({ query, edition, region, offset, limit }) {
   const { pages, rows } = await indexFor(edition);
   const matches = searchIndex(region ? rows.filter(r => pages.get(r.id).region === region) : rows, query);
-  const results = matches.slice(offset, offset + limit).map(({ id }) => {
+  const results = matches.slice(offset, offset + limit).map(({ id, matchedStation }) => {
     const p = pages.get(id);
     const record = { ...p, edition: edition ?? latest(p.region) };
-    return { ...record, url: link(record) };
+    return { ...record, matchedStation, url: link(record) };
   });
   return { total: matches.length, offset, results };
 }
@@ -103,7 +103,7 @@ function makeServer() {
     });
   }
   tool("list_editions", "List quarterly publications and region slugs, newest first.", {}, () => ({ editions }));
-  tool("search_appendix", "Search map records. Defaults to the latest edition per region. Use the returned lOR and sequence for page tools.", {
+  tool("search_appendix", "Search map records by text or CRS code (e.g. ECR, or crs:ECR for station matches only). Defaults to the latest edition per region. Use the returned lOR and sequence for page tools.", {
     query: z.string().trim().min(1).max(200), region: region.optional(), edition: edition.optional(),
     offset: z.number().int().min(0).default(0), limit: z.number().int().min(1).max(50).default(10),
   }, search);

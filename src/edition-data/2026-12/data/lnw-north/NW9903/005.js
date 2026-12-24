@@ -15,9 +15,9 @@ export default {
   lastUpdated: "18/05/2024",
   location: "Carnforth Station Jn",
   mileage: "See source diagram",
-  locations: ["Carnforth Station Jn"],
+  locations: ["Carnforth", "Carnforth Station Jn"],
   connections: ["NW4001 sequence 008", "NW4033 sequence 001"],
   signalling: ["Signalling and signal-box details are shown on the source table", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW9903 sequence 005, Settle Jn to Carnforth Station Jn, Module NW10, physical PDF page 899, document page 22B. Table A covers Carnforth Station Jn, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks.",
+  transcription: "NW9903 sequence 005, Settle Jn to Carnforth Station Jn, Module NW10, physical PDF page 899, document page 22B. Table A covers Carnforth Station Jn, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks. Station labels: Carnforth.",
 };

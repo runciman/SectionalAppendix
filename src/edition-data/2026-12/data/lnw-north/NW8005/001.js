@@ -15,9 +15,9 @@ export default {
   lastUpdated: "04/05/2024",
   location: "Sandhills Jn and Kirkdale",
   mileage: "See source diagram",
-  locations: ["Sandhills Jn and Kirkdale"],
+  locations: ["Kirkdale", "Sandhills Jn and Kirkdale"],
   connections: ["NW8001 sequence 006"],
   signalling: ["Merseyrail signalling and control details are shown on the source table", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW8005 sequence 001, Sandhills Jn to Ormskirk, Module NW8, physical PDF page 773, document page 24. Table A covers Sandhills Jn and Kirkdale, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks.",
+  transcription: "NW8005 sequence 001, Sandhills Jn to Ormskirk, Module NW8, physical PDF page 773, document page 24. Table A covers Sandhills Jn and Kirkdale, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks. Station labels: Kirkdale.",
 };

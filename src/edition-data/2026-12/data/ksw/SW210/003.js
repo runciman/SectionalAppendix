@@ -15,9 +15,9 @@ export default {
   lastUpdated: "25/04/2026",
   location: "Mortlake to North Sheen",
   mileage: "Mortlake 8m 21ch; North Sheen 9m 3ch",
-  locations: ["White Hart LC", "Mortlake LC", "Mortlake", "North Sheen", "North Sheen LC"],
+  locations: ["Richmond", "White Hart LC", "Mortlake LC", "Mortlake", "North Sheen", "North Sheen LC"],
   connections: [],
   signalling: ["GSM-R", "TCB Wimbledon SB (W)", "DC: Raynes Park"],
   speeds: ["60 mph restrictions shown"],
-  transcription: "SW210 sequence 003, Clapham Junction to Reading, physical PDF page 812, document page 176. Mortlake and North Sheen with CCTV crossings, signalling and speeds.",
+  transcription: "SW210 sequence 003, Clapham Junction to Reading, physical PDF page 812, document page 176. Mortlake and North Sheen with CCTV crossings, signalling and speeds. Station labels: Richmond.",
 };

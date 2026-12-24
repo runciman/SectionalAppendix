@@ -15,9 +15,9 @@ export default {
   lastUpdated: "25/05/2024",
   location: "Hyde Central and Hyde Jn",
   mileage: "See source diagram",
-  locations: ["Hyde Central and Hyde Jn"],
+  locations: ["Hyde Central", "Hyde North", "Hyde Central and Hyde Jn"],
   connections: ["NW5015 sequence 002"],
   signalling: ["Signalling and control details are shown on the source table", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW9011 sequence 002, Romiley Jn to Hyde Jn, Module NW9, physical PDF page 845, document page 32. Table A covers Hyde Central and Hyde Jn, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks.",
+  transcription: "NW9011 sequence 002, Romiley Jn to Hyde Jn, Module NW9, physical PDF page 845, document page 32. Table A covers Hyde Central and Hyde Jn, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks. Station labels: Hyde Central, Hyde North.",
 };

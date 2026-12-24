@@ -15,9 +15,9 @@ export default {
   lastUpdated: "04/10/2025",
   location: "Hindley, Ince, Wigan Station Jn and Wigan Wallgate",
   mileage: "See source diagram",
-  locations: ["Hindley, Ince, Wigan Station Jn and Wigan Wallgate"],
+  locations: ["Wigan Wallgate", "Hindley, Ince, Wigan Station Jn and Wigan Wallgate"],
   connections: ["NW1001 sequence 020"],
   signalling: ["Manchester ROC / Manchester Piccadilly SCC / Wigan Wallgate SB as shown", "TCB", "GSM-R"],
   speeds: ["Running-line speed restrictions are shown on the source diagram."],
-  transcription: "NW6009 sequence 003, Windsor Bridge North Jn to Southport, Module NW6, physical PDF page 652, document page 30. Table A covers Hindley, Ince, Wigan Station Jn and Wigan Wallgate, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks.",
+  transcription: "NW6009 sequence 003, Windsor Bridge North Jn to Southport, Module NW6, physical PDF page 652, document page 30. Table A covers Hindley, Ince, Wigan Station Jn and Wigan Wallgate, with mileage, running lines, speed restrictions, signalling, GSM-R and associated remarks. Station labels: Wigan Wallgate.",
 };

@@ -12,9 +12,9 @@ export default {
   imageAlt: "Original source-PDF table extract from December 2026, physical page 301, EA1410 sequence 002.",
   location: "Upminster to West Thurrock Junction",
   mileage: "Mileage is shown on the source diagram",
-  locations: ["Upminster", "West Thurrock Junction"],
+  locations: ["Chafford Hundred", "Upminster", "West Thurrock Junction"],
   connections: [],
   signalling: ["Signalling details are shown on the source diagram"],
   speeds: ["Running-line speed restrictions are shown on the source diagram"],
-  transcription: "EA1410 sequence 002, Upminster to West Thurrock Junction, physical PDF page 301. Upminster to West Thurrock Junction. Mileages, signalling and speed restrictions are shown in the source table.",
+  transcription: "EA1410 sequence 002, Upminster to West Thurrock Junction, physical PDF page 301. Upminster to West Thurrock Junction. Mileages, signalling and speed restrictions are shown in the source table. Station labels: Chafford Hundred.",
 };

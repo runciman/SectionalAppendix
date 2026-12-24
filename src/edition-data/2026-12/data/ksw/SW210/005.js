@@ -15,9 +15,9 @@ export default {
   lastUpdated: "25/04/2026",
   location: "Twickenham and junction approaches",
   mileage: "Mileage shown on source diagram",
-  locations: ["Twickenham"],
+  locations: ["Whitton", "Twickenham"],
   connections: [],
   signalling: ["GSM-R", "TCB Basingstoke ROC (BEF)", "DC: Raynes Park"],
   speeds: ["15, 30, 40 and 60 mph restrictions shown"],
-  transcription: "SW210 sequence 005, Clapham Junction to Reading, physical PDF page 814, document page 178. Twickenham junction linework with Basingstoke ROC signalling and speeds.",
+  transcription: "SW210 sequence 005, Clapham Junction to Reading, physical PDF page 814, document page 178. Twickenham junction linework with Basingstoke ROC signalling and speeds. Station labels: Whitton.",
 };
