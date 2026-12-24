@@ -62,8 +62,8 @@ async function makeRecords(sourceRoot, region, platforms) { return Promise.all((
 async function writeIndexes(suffix, records) {
   records.sort((a, b) => a.region.localeCompare(b.region) || (a.pdfPage ?? 0) - (b.pdfPage ?? 0));
   const pages = records.map(({ searchText, context, ...record }) => record);
-  const search = records.map(({ id, searchText, title, location, lOR, sequence, region, context }) =>
-    ({ id, searchText, title, location, lOR, sequence, region, ...context }));
+  const search = records.map(({ id, searchText, elr, title, location, lOR, sequence, region, context }) =>
+    ({ id, searchText, elr, title, location, lOR, sequence, region, ...context }));
   await writeFile(join(outputRoot, `pages-manifest${suffix}.json`), JSON.stringify(pages));
   await writeFile(join(outputRoot, `search-index${suffix}.json`), JSON.stringify(search));
 }

@@ -8,7 +8,25 @@ function searchTerms(query) {
     .filter(Boolean);
 }
 
+function matchesElr(entry, terms) {
+  if (!entry.elr || terms.length !== 1) return false;
+  return searchTerms(entry.elr).includes(terms[0]);
+}
+
 export function searchIndex(index, query) {
+  const terms = searchTerms(query);
+  const matches = textMatches(index, query);
+  if (terms.length !== 1) return matches;
+  const stations = [], elrs = [], rest = [];
+  for (const entry of matches) {
+    if (entry.matchedStation && !entry.matchedStation.routeOnly) stations.push(entry);
+    else if (matchesElr(entry, terms)) elrs.push(entry);
+    else rest.push(entry);
+  }
+  return stations.concat(elrs, rest);
+}
+
+function textMatches(index, query) {
   const code = /^(crs:\s*)?([a-z]{3})$/i.exec(query.trim());
   if (code) {
     const target = code[2].toUpperCase();
@@ -37,9 +55,13 @@ export function groupedResults(index, query) {
     const text = searchTerms(value || "").join(" ");
     return terms.every(term => text.includes(term));
   };
-  const groups = { Location: [], Connection: [], "Route title": [], Other: [] };
+  const groups = { Location: [], ELR: [], Connection: [], "Route title": [], Other: [] };
   for (const entry of searchIndex(index, query)) {
     const { id, location, locations = [], stations = [], connections = [], title } = entry;
+    if (matchesElr(entry, terms) && (!entry.matchedStation || entry.matchedStation.routeOnly)) {
+      groups.ELR.push({ id, kind: "ELR" });
+      continue;
+    }
     if (entry.matchedStation) {
       const { name, code } = entry.matchedStation;
       const kind = entry.matchedStation.routeOnly ? "Route title" : "Location";

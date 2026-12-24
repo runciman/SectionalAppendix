@@ -1,4 +1,5 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { RegionMap } from "./RegionMap";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
 import * as Swetrix from "swetrix";
 import { editionsForPage, loadPage } from "./pages";
@@ -23,8 +24,8 @@ const pageAnchor = (page) => `page-${page.region}-${page.lOR}-${page.sequence}`;
 const connectionReference = /\b([A-Z]{2,4}\d{3,4})(?:\s*(?:\/|,?\s*(?:sequence|seq\.?)\s*)(\d{1,3}))?\b/gi;
 const regionDefinitions = [
   ["scotland", "Scotland"], ["lnw-north", "London North Western (North)"],
-  ["lne", "London North Eastern (NCS)"], ["lnw-south", "London North Western (South)"],
-  ["anglia", "Anglia"], ["western-wales", "Western & Wales"], ["ksw", "Kent, Sussex & Wessex"],
+  ["lne", "London North Eastern (NCS)"], ["western-wales", "Western & Wales"],
+  ["lnw-south", "London North Western (South)"], ["anglia", "Anglia"], ["ksw", "Kent, Sussex & Wessex"],
 ].map(([id, name]) => ({ id, name }));
 const regionNames = new Map(regionDefinitions.map(({ id, name }) => [id, name]));
 const buildCommit = __BUILD_COMMIT__;
@@ -56,6 +57,7 @@ function App({ route }) {
   const [filter, setFilter] = useState("All");
   const [searchPage, setSearchPage] = useState(0);
   const [details, setDetails] = useState(new Map());
+  const [loadError, setLoadError] = useState(false);
   const [searchReady, setSearchReady] = useState(false);
   const worker = useRef();
   const hasSearch = query.trim().length > 0;
@@ -64,7 +66,7 @@ function App({ route }) {
     const controller = new AbortController();
     fetch(`${import.meta.env.BASE_URL}pages-manifest${suffix}.json${dataVersion}`, { signal: controller.signal })
       .then(response => response.json()).then(setPages)
-      .catch(error => { if (error.name !== "AbortError") console.error(error); });
+      .catch(error => { if (!controller.signal.aborted) setLoadError(true); });
     return () => controller.abort();
   }, [suffix]);
   useEffect(() => {
@@ -122,7 +124,20 @@ function App({ route }) {
   const routeIsLive = liveRegions.has(route.region);
   const routePages = route.lOR ? sequenceGroups.get(collectionKey(route.region, route.lOR)) : undefined;
   const selectedPage = routePages?.find((page) => page.sequence === route.sequence);
-  useEffect(() => { let cancelled = false; const wanted = route.sequence ? (selectedPage ? [selectedPage] : []) : (routePages || []); Promise.all(wanted.filter((page) => !details.has(pageKey(page))).map(async (page) => [pageKey(page), await loadPage({ ...page, edition: route.edition })])).then((loaded) => { if (!cancelled && loaded.length) setDetails((current) => new Map([...current, ...loaded])); }); return () => { cancelled = true; }; }, [route.region, route.lOR, route.sequence, route.edition, pages]);
+  useEffect(() => {
+    let cancelled = false;
+    const wanted = route.sequence ? (selectedPage ? [selectedPage] : []) : (routePages || []);
+    setLoadError(false);
+    Promise.all(wanted.filter(page => !details.has(pageKey(page))).map(async page => {
+      const detail = await loadPage({ ...page, edition: route.edition });
+      if (!detail) throw new Error("Missing diagram " + pageKey(page));
+      return [pageKey(page), detail];
+    })).then(loaded => {
+      if (!cancelled && loaded.length) setDetails(current => new Map([...current, ...loaded]));
+    }).catch(() => { if (!cancelled) setLoadError(true); });
+    return () => { cancelled = true; };
+  }, [route.region, route.lOR, route.sequence, route.edition, pages]);
+  const loadingSequence = route.sequence && (!pages.length || (selectedPage && !details.has(pageKey(selectedPage))));
   const showLOR = routeIsLive && route.lOR && !route.sequence && routePages;
   const regionPages = routeIsLive ? pages.filter((page) => page.region === route.region) : [];
   const lorIndex = [...new Set(regionPages.map((page) => page.lOR))].map((lOR) => {
@@ -148,17 +163,20 @@ function App({ route }) {
       <p id="crs-tip">For station matches only, put <strong>crs:</strong> before the code. Try <strong>crs:ECR</strong> for East Croydon.</p>
     </div></section>
 
-    {!routeIsLive && !hasSearch && <RegionIndex liveRegions={liveRegions} />}
+    {!routeIsLive && !hasSearch && <RegionMap regions={regionDefinitions} liveRegions={liveRegions} pathFor={regionPath} navigate={navigate} />}
     {routeIsLive && !route.lOR && !hasSearch && <section className="content container">
       <div className="region-heading"><p className="eyebrow">{regionNames.get(route.region) || route.region}</p><h2>Indexed LORs</h2><p>Browse the available line-of-route collections and their sequence entries.</p></div>
       <div className="lor-index">{lorIndex.map(({ lOR, pages, name }) => <a key={lOR} href={lorPath(route.region, lOR)} onClick={(event) => { event.preventDefault(); navigate(lorPath(route.region, lOR)); }}><span className="lor-code">{lOR}</span><strong>{name}</strong><small>{pages.length} indexed {pages.length === 1 ? "entry" : "entries"} <span aria-hidden="true">→</span></small></a>)}</div>
     </section>}
     {pages.length > 0 && route.lOR && (!routePages || (route.sequence && !selectedPage)) && !hasSearch &&
       <section className="content container">This entry is unavailable in this edition. <a href={regionPath(route.region)}>Browse this region</a></section>}
-    {selectedPage && !hasSearch && details.get(pageKey(selectedPage)) && <section className="content container"><PageDetail page={details.get(pageKey(selectedPage))} previous={routePages[routePages.indexOf(selectedPage) - 1]} next={routePages[routePages.indexOf(selectedPage) + 1]} connectionTargets={connectionTargets} connectionLORs={connectionLORs} /></section>}
+    {!hasSearch && loadError && <p role="alert" className="content container">Couldn’t load this page. <a href={window.location.href}>Try again</a></p>}
+    {!hasSearch && !loadError && loadingSequence &&
+      <div className="content container"><p className="seq-loading" role="status">Loading {route.lOR} SEQ {route.sequence}…</p></div>}
+    {selectedPage && !hasSearch && details.get(pageKey(selectedPage)) && <section className="content container"><PageDetail page={details.get(pageKey(selectedPage))} sequences={routePages} connectionTargets={connectionTargets} connectionLORs={connectionLORs} /></section>}
     {showLOR && !hasSearch && <section className="content container">
       <div className="result-summary"><p>{route.lOR} sequence entries</p><span>{routePages.length} indexed {routePages.length === 1 ? "page" : "pages"}</span></div>
-      <div className="lor-collection-layout"><aside className="sequence-sidebar"><p className="section-label">Sequence index</p><nav aria-label={`${route.lOR} sequence index`}>{routePages.map((page) => <a key={pageKey(page)} href={`#${pageAnchor(page)}`}><strong>SEQ {page.sequence}</strong><span>{page.location}</span></a>)}</nav></aside><div className="page-results">{routePages.map((page, index) => details.get(pageKey(page)) && <PageDetail key={pageKey(page)} page={details.get(pageKey(page))} previous={routePages[index - 1]} next={routePages[index + 1]} connectionTargets={connectionTargets} connectionLORs={connectionLORs} inCollection />)}</div></div>
+      <div className="lor-collection-layout"><aside className="sequence-sidebar"><p className="section-label">Sequence index</p><nav aria-label={`${route.lOR} sequence index`}>{routePages.map((page) => <a key={pageKey(page)} href={`#${pageAnchor(page)}`}><strong>SEQ {page.sequence}</strong><span>{page.location}</span></a>)}</nav></aside><div className="page-results">{routePages.map(page => details.get(pageKey(page)) && <PageDetail key={pageKey(page)} page={details.get(pageKey(page))} sequences={routePages} connectionTargets={connectionTargets} connectionLORs={connectionLORs} inCollection />)}</div></div>
     </section>}
     {hasSearch && <section className="content container" aria-live="polite">
       {response?.query !== query || !pages.length ? <p>Searching…</p> : <>
@@ -196,10 +214,6 @@ function SearchResult({ page, hit, open }) {
     {page.location && page.title !== page.location && <span>Route · {page.title}</span>}
     <small>{facts.join(" · ")}</small>
   </a>;
-}
-
-function RegionIndex({ liveRegions }) {
-  return <section className="region-index container" aria-label="Sectional Appendix regions"><div className="region-cards">{regionDefinitions.map((region) => liveRegions.has(region.id) ? <a key={region.id} className="region-card region-card-live" href={regionPath(region.id)} onClick={(event) => { event.preventDefault(); navigate(regionPath(region.id)); }}><span>Available now</span><strong>{region.name}</strong><small>Browse indexed LORs <b aria-hidden="true">→</b></small></a> : <article key={region.id} className="region-card"><span>Coming soon</span><strong>{region.name}</strong><small>Index planned for a future PDF release</small></article>)}</div></section>;
 }
 
 function PageEditions({ page }) {
@@ -254,29 +268,75 @@ function PlatformLengths({ rows }) {
   </section>;
 }
 
-function PageDetail({ page, previous, next, connectionTargets, connectionLORs, inCollection = false }) {
-  const sequenceHref = (target) => inCollection ? `#${pageAnchor(target)}` : pagePath(target);
+function DiagramImage({ page }) {
+  const [state, setState] = useState("loading");
+  return <>
+    {state === "loading" && <p className="seq-loading" role="status">Loading diagram for {page.lOR} SEQ {page.sequence}…</p>}
+    {state === "error" && <p role="alert">Couldn’t load the diagram. <a href={page.imageSrc}>Open image</a></p>}
+    <img src={page.imageSrc} alt={page.imageAlt} onLoad={() => setState("ready")} onError={() => setState("error")} />
+  </>;
+}
+
+function SequenceNav({ page, sequences, inCollection }) {
+  const active = useRef(null);
+  useLayoutEffect(() => {
+    const link = active.current;
+    if (!link) return;
+    const strip = link.parentElement;
+    const centre = () => {
+      strip.scrollLeft = link.offsetLeft - (strip.clientWidth - link.offsetWidth) / 2;
+    };
+    centre();
+    const observer = new ResizeObserver(centre);
+    observer.observe(strip);
+    return () => observer.disconnect();
+  }, [page.sequence, sequences]);
+
+  const href = target => inCollection ? `#${pageAnchor(target)}` : pagePath(target);
+  function follow(event, target) {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    if (target.sequence === page.sequence) return;
+    if (!inCollection) return navigate(pagePath(target));
+    document.getElementById(pageAnchor(target))?.scrollIntoView({ behavior: "smooth", block: "start" });
+    window.history.replaceState({}, "", lorPath(page.region, page.lOR) + href(target));
+  }
+
+  const index = sequences.findIndex(target => target.sequence === page.sequence);
+  function arrow(target, label, symbol) {
+    return target ? <a href={href(target)} aria-label={`${label} SEQ ${target.sequence}`}
+      onClick={event => follow(event, target)}>{symbol}</a> : <span aria-hidden="true">{symbol}</span>;
+  }
+  return <nav className="sequence-nav" aria-label={`${page.lOR} sequence navigation`}>
+    {arrow(sequences[index - 1], "Previous", "‹")}
+    <div className="sequence-strip">
+      {sequences.map(target => {
+        const current = target.sequence === page.sequence;
+        return <a key={target.sequence} ref={current ? active : null} href={href(target)}
+          aria-current={current ? "page" : undefined} title={target.location}
+          onClick={event => follow(event, target)}>SEQ {target.sequence}</a>;
+      })}
+    </div>
+    {arrow(sequences[index + 1], "Next", "›")}
+  </nav>;
+}
+
+function PageDetail({ page, sequences, connectionTargets, connectionLORs, inCollection = false }) {
   const issueTitle = `${page.lOR} SEQ ${page.sequence} — ${page.title}`;
   const issueHref = `https://github.com/runciman/SectionalAppendix/issues/new?title=${encodeURIComponent(issueTitle)}`;
-  const followSequence = (event, target) => {
-    if (!inCollection) return;
-    event.preventDefault();
-    document.getElementById(pageAnchor(target))?.scrollIntoView({ behavior: "smooth", block: "start" });
-    window.history.replaceState({}, "", `${lorPath(page.region, page.lOR)}#${pageAnchor(target)}`);
-  };
   return <article className="page-detail" id={pageAnchor(page)}>
     <header className="page-header"><div><p className="page-label">PDF page {page.pdfPage} · Module {page.module}</p><h2><a className="page-title-link" href={pagePath(page)} onClick={(event) => { event.preventDefault(); navigate(pagePath(page)); }}>{page.title}</a></h2><p className="page-subtitle">{page.location} · {page.mileage}</p></div><a className="route-badge" href={lorPath(page.region, page.lOR)} onClick={(event) => { event.preventDefault(); navigate(lorPath(page.region, page.lOR)); }}><span>LOR</span><strong>{page.lOR}</strong></a></header>
     <PageEditions page={page} />
     <dl className="facts"><div><dt>Sequence</dt><dd>{page.sequence}</dd></div><div><dt>ELR</dt><dd>{page.elr}</dd></div><div><dt>Route</dt><dd>{page.route}</dd></div>{["scotland", "western-wales", "ksw", "lnw-north", "lnw-south", "lne"].includes(page.region) && <div><dt>Route availability</dt><dd>{page.routeAvailability.length ? page.routeAvailability.map((value) => `RA ${value}`).join(" / ") : "Not published"}</dd></div>}<div><dt>Last updated</dt><dd>{page.lastUpdated}</dd></div></dl>
     <a className="report-issue-link" href={issueHref} target="_blank" rel="noreferrer">Something wrong? Report it on GitHub <span aria-hidden="true">↗</span></a>
-    <nav className="sequence-nav" aria-label={`${page.lOR} sequence navigation`}>
-      {previous ? <a href={sequenceHref(previous)} onClick={(event) => { followSequence(event, previous); if (!inCollection) { event.preventDefault(); navigate(sequenceHref(previous)); } }}><span>Previous</span><strong>SEQ {previous.sequence} · PDF page {previous.pdfPage}</strong></a> : <span className="sequence-end">Start of {page.lOR}</span>}
-      <p><span>{page.lOR}</span> SEQ {page.sequence}</p>
-      {next ? <a href={sequenceHref(next)} onClick={(event) => { followSequence(event, next); if (!inCollection) { event.preventDefault(); navigate(sequenceHref(next)); } }} className="next-link"><span>Next</span><strong>SEQ {next.sequence} · PDF page {next.pdfPage}</strong></a> : <span className="sequence-end sequence-end-right">End of {page.lOR}</span>}
-    </nav>
-    <section className="schematic-section" aria-label={`PDF page ${page.pdfPage} image extract`}><div className="schematic-heading"><div><p className="section-label">Page {page.pdfPage} extract</p><h3>Location, mileage & running lines</h3></div><p>Direct image crop from the source PDF.</p></div><figure className="pdf-extract"><img src={page.imageSrc} alt={page.imageAlt} /><figcaption>Source: Network Rail Sectional Appendix, PDF page {page.pdfPage}.</figcaption></figure></section>
+    <SequenceNav page={page} sequences={sequences} inCollection={inCollection} />
+    <section className="schematic-section" aria-label={`PDF page ${page.pdfPage} image extract`}><div className="schematic-heading"><div><p className="section-label">Page {page.pdfPage} extract</p><h3>Location, mileage & running lines</h3></div><p>Direct image crop from the source PDF.</p></div><figure className="pdf-extract"><DiagramImage key={page.imageSrc} page={page} /><figcaption>Source: Network Rail Sectional Appendix, PDF page {page.pdfPage}.</figcaption></figure></section>
     {page.platforms?.length > 0 && <PlatformLengths rows={page.platforms} />}
-    <section className="connections-section"><DetailList title="Connections" items={page.connections} connectionTargets={connectionTargets} connectionLORs={connectionLORs} region={page.region} /></section>
+    {page.connections?.length > 0 && (
+      <section className="connections-section">
+        <DetailList title="Connections" items={page.connections} connectionTargets={connectionTargets} connectionLORs={connectionLORs} region={page.region} />
+      </section>
+    )}
     {page.operationalInformation?.length > 0 && <OperationalInformation items={page.operationalInformation} />}
     {page.routeClearance?.length > 0 && <RouteClearance segments={page.routeClearance} region={page.region} />}
     <details className="textual-details"><summary><span><span className="section-label">Textual representation</span><strong>Operational details and page transcription</strong></span><span className="textual-details-toggle">Show</span></summary><div className="detail-grid">{page.locations && <DetailList title="Locations & mileages" items={page.locations} />}<DetailList title="Signalling & communications" items={page.signalling} /><DetailList title="Running lines & speed restrictions" items={page.speeds} /><section className="detail-card equipment"><h3>Equipment</h3><p>{page.equipment}</p></section></div><section className="transcription"><div><p className="section-label">Textual representation</p><h3>Page transcription</h3></div><p>{page.transcription}</p></section></details>

@@ -47,3 +47,12 @@ test("CRS lookup ranks station diagrams ahead of route endpoints and unrelated t
   assert.deepEqual(searchIndex([text], "ecr"), [text]);
   assert.deepEqual(searchIndex([text], "crs:ECR"), []);
 });
+
+test("a whole ELR takes priority over a connection, including on multi-ELR pages", () => {
+  const rows = [
+    { id: "connection", searchText: "to abc", connections: ["To ABC"], elr: "ABC1" },
+    { id: "line", searchText: "xyz abc", elr: "XYZ / ABC", connections: ["To ABC"] },
+  ];
+  assert.deepEqual(searchIndex(rows, "abc").map(row => row.id), ["line", "connection"]);
+  assert.deepEqual(Object.values(groupedResults(rows, "AbC")).flat().map(hit => hit.kind), ["ELR", "Connection"]);
+});
