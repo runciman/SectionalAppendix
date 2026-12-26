@@ -25,7 +25,11 @@ test("platform rows belong to a published map and its edition's search index", a
           const label = station + " " + platform;
           assert.ok(station.trim() && platform.trim() && !seen.has(label), key + " " + label);
           seen.add(label);
-          assert.ok(Number.isFinite(metres) && metres > 0 && text.includes((metres + "m").replace(".", " ")), key);
+          if (metres == null) {
+            assert.equal(station, "Ashley Down");
+            assert.equal(yards, 137);
+            assert.match(platform, /126 printed without unit/);
+          } else assert.ok(Number.isFinite(metres) && metres > 0 && text.includes((metres + "m").replace(".", " ")), key);
           if (yards != null) {
             assert.ok(Number.isFinite(yards) && yards > 0);
             assert.ok(text.includes((yards + "yd").replace(".", " ")), key);
@@ -51,5 +55,20 @@ test("map loads retain platform directions, printed units and edition boundaries
     assert.deepEqual(reston.platforms, [{ station: "Reston", platform: "Platforms", metres: 270 }]);
     const empty = await loadPage({ region: "scotland", lOR: "SC001", sequence: "001", edition });
     assert.deepEqual(empty.platforms, []);
+  }
+});
+
+test("named, repeated and wrapped platform lengths survive in both editions", async () => {
+  for (const id of ["2026-09", "2026-12"]) {
+    const directory = `src/${editionRoot(id)}/platforms`;
+    const anglia = await json(directory + "/anglia.json");
+    assert.deepEqual(anglia["EA1160/005"].find(row => row.platform === "Lea Valley Reversible"),
+      { station: "Tottenham Hale", platform: "Lea Valley Reversible", metres: 180, yards: 197 });
+    assert.deepEqual(anglia["EA1160/006"].filter(row => row.station === "Meridian Water")
+      .map(row => [row.platform, row.metres]), [["Up Platform", 160], ["Down Platform", 160], ["Lea Valley Reversible", 160]]);
+    const north = await json(directory + "/lnw-north.json");
+    assert.deepEqual(north["NW5021/003"].map(row => row.metres), [224, 121, 224, 249]);
+    const index = await json(`public/search-index-${id}.json`);
+    assert.match(index.find(row => row.id === "anglia:EA1160:005").searchText, /lea valley reversible platform length 180m/);
   }
 });

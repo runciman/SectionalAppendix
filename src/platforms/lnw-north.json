@@ -50,7 +50,8 @@
     {"station": "Warrington Bank Quay", "platform": "Platform 1 (Down direction)", "metres": 211, "yards": 231},
     {"station": "Warrington Bank Quay", "platform": "Platform 2", "metres": 251, "yards": 274},
     {"station": "Warrington Bank Quay", "platform": "Platform 3", "metres": 258, "yards": 282},
-    {"station": "Warrington Bank Quay", "platform": "Platform 4", "metres": 247, "yards": 270}
+    {"station": "Warrington Bank Quay", "platform": "Platform 4", "metres": 247, "yards": 270},
+    {"station": "Warrington Bank Quay", "platform": "Platform 4 (between signals WN193 and WN197)", "metres": 188, "yards": 206}
   ],
   "NW1001/020": [
     {"station": "Wigan North Western", "platform": "Platform 1 (Up direction)", "metres": 168, "yards": 184},
@@ -93,7 +94,8 @@
   ],
   "NW1005/002": [
     {"station": "Alsager", "platform": "Platform 1 : Down", "metres": 105, "yards": 115},
-    {"station": "Alsager", "platform": "Platform 2 : Up", "metres": 92, "yards": 101}
+    {"station": "Alsager", "platform": "Platform 2 : Up", "metres": 92, "yards": 101},
+    {"station": "Alsager", "platform": "Platform 2 Down direction (if used bi-di, limited by signal position)", "metres": 42}
   ],
   "NW1021/001": [
     {"station": "Earlestown", "platform": "Platform 4 Down", "metres": 145, "yards": 159},
@@ -234,7 +236,8 @@
     {"station": "Colwyn Bay", "platform": "Platform Down", "metres": 243, "yards": 266}
   ],
   "NW3001/014": [
-    {"station": "Llandudno Junction", "platform": "Up and Down", "metres": 298, "yards": 326},
+    {"station": "Llandudno Junction", "platform": "Platform 1 Up and Down (Permissive PP-A Up only)", "metres": 298, "yards": 326},
+    {"station": "Llandudno Junction", "platform": "Platform 2 (Permissive PP)", "metres": 101, "yards": 110},
     {"station": "Llandudno Junction", "platform": "Platform 3 Up and Down", "metres": 298, "yards": 326},
     {"station": "Llandudno Junction", "platform": "Platform 4 Up and Down", "metres": 219, "yards": 240}
   ],
@@ -286,6 +289,9 @@
   "NW3003/005": [
     {"station": "Runcorn East", "platform": "Platform 1", "metres": 183, "yards": 200},
     {"station": "Runcorn East", "platform": "Platform 2", "metres": 183, "yards": 200}
+  ],
+  "NW3005/001": [
+    {"station": "Chirk", "platform": "Down and Up Platforms", "metres": 157, "yards": 172}
   ],
   "NW3005/003": [
     {"station": "Wrexham General", "platform": "Platform 1", "metres": 198, "yards": 217},
@@ -699,6 +705,7 @@
     {"station": "Stockport", "platform": "Platform 2", "metres": 268, "yards": 293},
     {"station": "Stockport", "platform": "Platform 3", "metres": 283, "yards": 309},
     {"station": "Stockport", "platform": "Platform 3A", "metres": 95, "yards": 104},
+    {"station": "Stockport", "platform": "Platform 4 (trains starting from this platform)", "metres": 211, "yards": 231},
     {"station": "Stockport", "platform": "Platform 4 (through trains)", "metres": 247, "yards": 270}
   ],
   "NW5001/010": [
@@ -842,8 +849,10 @@
     {"station": "Glossop", "platform": "Platform", "metres": 125, "yards": 137}
   ],
   "NW5021/003": [
+    {"station": "Stalybridge", "platform": "Platform 1 (through trains and turnback)", "metres": 224, "yards": 245},
     {"station": "Stalybridge", "platform": "Platform 2", "metres": 121, "yards": 132},
-    {"station": "Stalybridge", "platform": "Platform 3 (both directions)", "metres": 224, "yards": 245}
+    {"station": "Stalybridge", "platform": "Platform 3 (both directions)", "metres": 224, "yards": 245},
+    {"station": "Stalybridge", "platform": "Platform 4 (through trains and turnback)", "metres": 249, "yards": 272}
   ],
   "NW6001/001": [
     {"station": "Manchester Piccadilly", "platform": "Plat. 13 (Up direction)", "metres": 277, "yards": 303},
@@ -854,8 +863,14 @@
   "NW6001/002": [
     {"station": "Manchester Oxford Road", "platform": "Plat. 1 (both directions)", "metres": 105, "yards": 115},
     {"station": "Manchester Oxford Road", "platform": "Plat. 2: Down direction", "metres": 160, "yards": 175},
+    {"station": "Manchester Oxford Road", "platform": "Plat. 2: Up direction (to signal MP422)", "metres": 111, "yards": 121},
+    {"station": "Manchester Oxford Road", "platform": "Plat. 2: Up direction (to signal MP416)", "metres": 160, "yards": 175},
     {"station": "Manchester Oxford Road", "platform": "Plat. 3: Down direction", "metres": 160, "yards": 175},
+    {"station": "Manchester Oxford Road", "platform": "Plat. 3: Up direction (to signal MP438)", "metres": 94, "yards": 103},
+    {"station": "Manchester Oxford Road", "platform": "Plat. 3: Up direction (to signal MP418)", "metres": 137, "yards": 150},
     {"station": "Manchester Oxford Road", "platform": "Plat. 4: Down direction", "metres": 162, "yards": 177},
+    {"station": "Manchester Oxford Road", "platform": "Plat. 4: Up direction (to signal MP436)", "metres": 91, "yards": 100},
+    {"station": "Manchester Oxford Road", "platform": "Plat. 4: Up direction (to signal MP414)", "metres": 162, "yards": 177},
     {"station": "Manchester Oxford Road", "platform": "Platform 5", "metres": 105, "yards": 115}
   ],
   "NW6001/003": [
@@ -1171,8 +1186,10 @@
     {"station": "Ashton-Under-Lyne", "platform": "Platform 2", "metres": 104, "yards": 114}
   ],
   "NW7021/004": [
+    {"station": "Stalybridge", "platform": "Platform 1 (through trains and turnback)", "metres": 224, "yards": 245},
     {"station": "Stalybridge", "platform": "Platform 2", "metres": 121, "yards": 132},
     {"station": "Stalybridge", "platform": "Platform 3 (both directions)", "metres": 224, "yards": 245},
+    {"station": "Stalybridge", "platform": "Platform 4 (through trains and turnback)", "metres": 249, "yards": 272},
     {"station": "Stalybridge", "platform": "Platform 5", "metres": 145, "yards": 159}
   ],
   "NW7021/005": [
@@ -1279,7 +1296,8 @@
     {"station": "Ormskirk", "platform": "Platform 1", "metres": 140, "yards": 153}
   ],
   "NW8009/001": [
-    {"station": "Rice Lane", "platform": "Up Platform", "metres": 140, "yards": 153}
+    {"station": "Rice Lane", "platform": "Up Platform", "metres": 140, "yards": 153},
+    {"station": "Rice Lane", "platform": "Down Platform (through trains and turnback trains)", "metres": 141, "yards": 154}
   ],
   "NW8009/002": [
     {"station": "Fazakerley", "platform": "Platform 1", "metres": 126, "yards": 138},
@@ -1432,6 +1450,8 @@
     {"station": "Hyde North", "platform": "Platform 2", "metres": 111, "yards": 121}
   ],
   "NW9021/001": [
+    {"station": "Buxton", "platform": "Platform 1 (Permissive PP)", "metres": 165, "yards": 180},
+    {"station": "Buxton", "platform": "Platform 2 (Permissive PP)", "metres": 143, "yards": 156},
     {"station": "Dove Holes", "platform": "Platform 1", "metres": 81, "yards": 89},
     {"station": "Dove Holes", "platform": "Platform 2", "metres": 87, "yards": 95}
   ],

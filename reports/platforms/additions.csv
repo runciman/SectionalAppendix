@@ -1,0 +1,81 @@
+edition,region,pdfPage,LOR,SEQ,station,platform,metres,yards
+2026-09,anglia,190,EA1160,005,Tottenham Hale,Lea Valley Reversible,180,197
+2026-09,anglia,191,EA1160,006,Meridian Water,Down Platform,160,175
+2026-09,anglia,191,EA1160,006,Meridian Water,Lea Valley Reversible,160,175
+2026-09,anglia,191,EA1160,006,Meridian Water,Up Platform,160,175
+2026-09,anglia,191,EA1160,006,Northumberland Park,Lea Valley Reversible,193,211
+2026-09,lne,553,LN3625,005,Newark Castle,Down,89,
+2026-09,lnw-north,168,NW1001,015,Warrington Bank Quay,Platform 4 (between signals WN193 and WN197),188,206
+2026-09,lnw-north,185,NW1005,002,Alsager,"Platform 2 Down direction (if used bi-di, limited by signal position)",42,
+2026-09,lnw-north,317,NW3001,014,Llandudno Junction,Platform 2 (Permissive PP),101,110
+2026-09,lnw-north,333,NW3005,001,Chirk,Down and Up Platforms,157,172
+2026-09,lnw-north,546,NW5001,009,Stockport,Platform 4 (trains starting from this platform),211,231
+2026-09,lnw-north,592,NW5021,003,Stalybridge,Platform 1 (through trains and turnback),224,245
+2026-09,lnw-north,592,NW5021,003,Stalybridge,Platform 4 (through trains and turnback),249,272
+2026-09,lnw-north,618,NW6001,002,Manchester Oxford Road,Plat. 2: Up direction (to signal MP416),160,175
+2026-09,lnw-north,618,NW6001,002,Manchester Oxford Road,Plat. 2: Up direction (to signal MP422),111,121
+2026-09,lnw-north,618,NW6001,002,Manchester Oxford Road,Plat. 3: Up direction (to signal MP418),137,150
+2026-09,lnw-north,618,NW6001,002,Manchester Oxford Road,Plat. 3: Up direction (to signal MP438),94,103
+2026-09,lnw-north,618,NW6001,002,Manchester Oxford Road,Plat. 4: Up direction (to signal MP414),162,177
+2026-09,lnw-north,618,NW6001,002,Manchester Oxford Road,Plat. 4: Up direction (to signal MP436),91,100
+2026-09,lnw-north,725,NW7021,004,Stalybridge,Platform 1 (through trains and turnback),224,245
+2026-09,lnw-north,725,NW7021,004,Stalybridge,Platform 4 (through trains and turnback),249,272
+2026-09,lnw-north,776,NW8009,001,Rice Lane,Down Platform (through trains and turnback trains),141,154
+2026-09,lnw-north,848,NW9021,001,Buxton,Platform 1 (Permissive PP),165,180
+2026-09,lnw-north,848,NW9021,001,Buxton,Platform 2 (Permissive PP),143,156
+2026-09,lnw-south,130,MD101,009,Watford Junction,Platform 10 (permissive PP),249,272
+2026-09,western-wales,404,GW450,002,Ashley Down,Both Platforms (126 printed without unit),,137
+2026-09,western-wales,420,GW500,003,Theale,Temporary platform (use must be specially authorised),140,153
+2026-09,western-wales,515,GW730,005,Church Stretton,Down and Up Platforms,168,184
+2026-09,western-wales,526,GW730,016,Pontypool and New Inn,Down and Up Platforms,163,178
+2026-09,western-wales,527,GW730,017,Cwmbran,Down and Up Platforms,129,141
+2026-09,western-wales,534,GW731,006,Chirk,Down and Up Platforms,157,172
+2026-09,western-wales,538,GW733,002,Welshpool,Down and Up Platforms,165,180
+2026-09,western-wales,548,GW733,012,Dovey Junction,Platform Aberystwyth side of points,112,122
+2026-09,western-wales,548,GW733,012,Dovey Junction,Platform Machynlleth side of points,91,99
+2026-09,western-wales,614,GW870,003,Llantwit Major,Down and Up Platforms,100,109
+2026-09,western-wales,648,GW900,013,Pontyclun,Down and Up Platforms,102,112
+2026-09,western-wales,651,GW900,016,Pyle/Pil,Down and Up Platforms,108,118
+2026-09,western-wales,654,GW900,019,Briton Ferry,Down and Up Platforms,109,119
+2026-09,western-wales,655,GW900,020,Skewen,Down and Up Platforms,107,117
+2026-09,western-wales,691,GW960,001,Haverfordwest/Hwlffordd,Down and Up Platforms,183,200
+2026-12,anglia,190,EA1160,005,Tottenham Hale,Lea Valley Reversible,180,197
+2026-12,anglia,191,EA1160,006,Meridian Water,Down Platform,160,175
+2026-12,anglia,191,EA1160,006,Meridian Water,Lea Valley Reversible,160,175
+2026-12,anglia,191,EA1160,006,Meridian Water,Up Platform,160,175
+2026-12,anglia,191,EA1160,006,Northumberland Park,Lea Valley Reversible,193,211
+2026-12,lne,554,LN3625,005,Newark Castle,Down,89,
+2026-12,lnw-north,170,NW1001,015,Warrington Bank Quay,Platform 4 (between signals WN193 and WN197),188,206
+2026-12,lnw-north,187,NW1005,002,Alsager,"Platform 2 Down direction (if used bi-di, limited by signal position)",42,
+2026-12,lnw-north,320,NW3001,014,Llandudno Junction,Platform 2 (Permissive PP),101,110
+2026-12,lnw-north,336,NW3005,001,Chirk,Down and Up Platforms,157,172
+2026-12,lnw-north,550,NW5001,009,Stockport,Platform 4 (trains starting from this platform),211,231
+2026-12,lnw-north,596,NW5021,003,Stalybridge,Platform 1 (through trains and turnback),224,245
+2026-12,lnw-north,596,NW5021,003,Stalybridge,Platform 4 (through trains and turnback),249,272
+2026-12,lnw-north,622,NW6001,002,Manchester Oxford Road,Plat. 2: Up direction (to signal MP416),160,175
+2026-12,lnw-north,622,NW6001,002,Manchester Oxford Road,Plat. 2: Up direction (to signal MP422),111,121
+2026-12,lnw-north,622,NW6001,002,Manchester Oxford Road,Plat. 3: Up direction (to signal MP418),137,150
+2026-12,lnw-north,622,NW6001,002,Manchester Oxford Road,Plat. 3: Up direction (to signal MP438),94,103
+2026-12,lnw-north,622,NW6001,002,Manchester Oxford Road,Plat. 4: Up direction (to signal MP414),162,177
+2026-12,lnw-north,622,NW6001,002,Manchester Oxford Road,Plat. 4: Up direction (to signal MP436),91,100
+2026-12,lnw-north,729,NW7021,004,Stalybridge,Platform 1 (through trains and turnback),224,245
+2026-12,lnw-north,729,NW7021,004,Stalybridge,Platform 4 (through trains and turnback),249,272
+2026-12,lnw-north,780,NW8009,001,Rice Lane,Down Platform (through trains and turnback trains),141,154
+2026-12,lnw-north,852,NW9021,001,Buxton,Platform 1 (Permissive PP),165,180
+2026-12,lnw-north,852,NW9021,001,Buxton,Platform 2 (Permissive PP),143,156
+2026-12,lnw-south,129,MD101,009,Watford Junction,Platform 10 (permissive PP),249,272
+2026-12,western-wales,409,GW450,002,Ashley Down,Both Platforms (126 printed without unit),,137
+2026-12,western-wales,425,GW500,003,Theale,Temporary platform (use must be specially authorised),140,153
+2026-12,western-wales,520,GW730,005,Church Stretton,Down and Up Platforms,168,184
+2026-12,western-wales,531,GW730,016,Pontypool and New Inn,Down and Up Platforms,163,178
+2026-12,western-wales,532,GW730,017,Cwmbran,Down and Up Platforms,129,141
+2026-12,western-wales,539,GW731,006,Chirk,Down and Up Platforms,157,172
+2026-12,western-wales,543,GW733,002,Welshpool,Down and Up Platforms,165,180
+2026-12,western-wales,553,GW733,012,Dovey Junction,Platform Aberystwyth side of points,112,122
+2026-12,western-wales,553,GW733,012,Dovey Junction,Platform Machynlleth side of points,91,99
+2026-12,western-wales,619,GW870,003,Llantwit Major,Down and Up Platforms,100,109
+2026-12,western-wales,653,GW900,013,Pontyclun,Down and Up Platforms,102,112
+2026-12,western-wales,656,GW900,016,Pyle/Pil,Down and Up Platforms,108,118
+2026-12,western-wales,659,GW900,019,Briton Ferry,Down and Up Platforms,109,119
+2026-12,western-wales,660,GW900,020,Skewen,Down and Up Platforms,107,117
+2026-12,western-wales,696,GW960,001,Haverfordwest/Hwlffordd,Down and Up Platforms,183,200

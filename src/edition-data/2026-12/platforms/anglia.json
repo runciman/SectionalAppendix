@@ -292,11 +292,16 @@
   ],
   "EA1160/005": [
     {"station": "Tottenham Hale", "platform": "Up Platform", "metres": 254, "yards": 275},
-    {"station": "Tottenham Hale", "platform": "Down Platform", "metres": 249, "yards": 296}
+    {"station": "Tottenham Hale", "platform": "Down Platform", "metres": 249, "yards": 296},
+    {"station": "Tottenham Hale", "platform": "Lea Valley Reversible", "metres": 180, "yards": 197}
   ],
   "EA1160/006": [
     {"station": "Northumberland Park", "platform": "Up Platform", "metres": 172, "yards": 186},
     {"station": "Northumberland Park", "platform": "Down Platform", "metres": 173, "yards": 187},
+    {"station": "Northumberland Park", "platform": "Lea Valley Reversible", "metres": 193, "yards": 211},
+    {"station": "Meridian Water", "platform": "Up Platform", "metres": 160, "yards": 175},
+    {"station": "Meridian Water", "platform": "Down Platform", "metres": 160, "yards": 175},
+    {"station": "Meridian Water", "platform": "Lea Valley Reversible", "metres": 160, "yards": 175},
     {"station": "Ponders End", "platform": "Up Platform", "metres": 167, "yards": 182},
     {"station": "Ponders End", "platform": "Down Platform", "metres": 166, "yards": 181},
     {"station": "Brimsdown", "platform": "Up Platform", "metres": 162.5, "yards": 178},

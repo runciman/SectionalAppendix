@@ -439,6 +439,7 @@
     {"station": "Filton Abbey Wood", "platform": "Platform 2", "metres": 126, "yards": 137},
     {"station": "Filton Abbey Wood", "platform": "Platform 3", "metres": 117, "yards": 128},
     {"station": "Filton Abbey Wood", "platform": "Platform 4", "metres": 117, "yards": 128},
+    {"station": "Ashley Down", "platform": "Both Platforms (126 printed without unit)", "yards": 137},
     {"station": "Stapleton Road", "platform": "Down Platform", "metres": 211, "yards": 231},
     {"station": "Stapleton Road", "platform": "Up Platform", "metres": 216, "yards": 236}
   ],
@@ -485,7 +486,8 @@
   ],
   "GW500/003": [
     {"station": "Theale", "platform": "Platform 1", "metres": 168, "yards": 184},
-    {"station": "Theale", "platform": "Platform 2", "metres": 168, "yards": 184}
+    {"station": "Theale", "platform": "Platform 2", "metres": 168, "yards": 184},
+    {"station": "Theale", "platform": "Temporary platform (use must be specially authorised)", "metres": 140, "yards": 153}
   ],
   "GW500/004": [
     {"station": "Aldermaston", "platform": "Platform 1", "metres": 115, "yards": 126},
@@ -700,6 +702,9 @@
     {"station": "Severn Tunnel Junction / Cyffordd Twnnel Hafren", "platform": "Platform 1", "metres": 145, "yards": 159},
     {"station": "Severn Tunnel Junction / Cyffordd Twnnel Hafren", "platform": "Platform 2, 3 & 4", "metres": 171, "yards": 187}
   ],
+  "GW730/005": [
+    {"station": "Church Stretton", "platform": "Down and Up Platforms", "metres": 168, "yards": 184}
+  ],
   "GW730/006": [
     {"station": "Craven Arms", "platform": "Down Platform", "metres": 134, "yards": 147},
     {"station": "Craven Arms", "platform": "Up Platform", "metres": 198, "yards": 217}
@@ -722,6 +727,12 @@
     {"station": "Abergavenny / Y Fenni", "platform": "Down Platform", "metres": 106, "yards": 116},
     {"station": "Abergavenny / Y Fenni", "platform": "Up Platform", "metres": 246, "yards": 269}
   ],
+  "GW730/016": [
+    {"station": "Pontypool and New Inn", "platform": "Down and Up Platforms", "metres": 163, "yards": 178}
+  ],
+  "GW730/017": [
+    {"station": "Cwmbran", "platform": "Down and Up Platforms", "metres": 129, "yards": 141}
+  ],
   "GW731/002": [
     {"station": "Shrewsbury", "platform": "Platform 3", "metres": 165, "yards": 180},
     {"station": "Shrewsbury", "platform": "Platform 4", "metres": 308, "yards": 336},
@@ -732,9 +743,15 @@
     {"station": "Gobowen", "platform": "Down Platform", "metres": 145, "yards": 158},
     {"station": "Gobowen", "platform": "Up Platform", "metres": 166, "yards": 182}
   ],
+  "GW731/006": [
+    {"station": "Chirk", "platform": "Down and Up Platforms", "metres": 157, "yards": 172}
+  ],
   "GW731/007": [
     {"station": "Ruabon", "platform": "Down Platform", "metres": 198, "yards": 217},
     {"station": "Ruabon", "platform": "Up Platform", "metres": 158, "yards": 173}
+  ],
+  "GW733/002": [
+    {"station": "Welshpool", "platform": "Down and Up Platforms", "metres": 165, "yards": 180}
   ],
   "GW733/006": [
     {"station": "Newtown", "platform": "Down Platform", "metres": 116, "yards": 127},
@@ -748,7 +765,9 @@
     {"station": "Machynlleth", "platform": "Up Platform", "metres": 179, "yards": 196}
   ],
   "GW733/012": [
-    {"station": "Dovey Junction", "platform": "Total Platform", "metres": 321, "yards": 351}
+    {"station": "Dovey Junction", "platform": "Total Platform", "metres": 321, "yards": 351},
+    {"station": "Dovey Junction", "platform": "Platform Machynlleth side of points", "metres": 91, "yards": 99},
+    {"station": "Dovey Junction", "platform": "Platform Aberystwyth side of points", "metres": 112, "yards": 122}
   ],
   "GW733/013": [
     {"station": "Borth", "platform": "Platform", "metres": 122, "yards": 133},
@@ -996,6 +1015,9 @@
     {"station": "Rhoose", "platform": "Up Platform", "metres": 93, "yards": 101},
     {"station": "Rhoose", "platform": "Down Platform", "metres": 94, "yards": 102}
   ],
+  "GW870/003": [
+    {"station": "Llantwit Major", "platform": "Down and Up Platforms", "metres": 100, "yards": 109}
+  ],
   "GW870/005": [
     {"station": "Bridgend / Pen-Y Bont", "platform": "Down Bay / Platform 1A", "metres": 88, "yards": 97}
   ],
@@ -1032,6 +1054,9 @@
     {"station": "Cardiff Central / Caerdydd Canolog", "platform": "Platform 7", "metres": 225, "yards": 246},
     {"station": "Cardiff Central / Caerdydd Canolog", "platform": "Platform 8", "metres": 154, "yards": 168}
   ],
+  "GW900/013": [
+    {"station": "Pontyclun", "platform": "Down and Up Platforms", "metres": 102, "yards": 112}
+  ],
   "GW900/014": [
     {"station": "Llanharan", "platform": "Down and Up Platforms", "metres": 98, "yards": 107},
     {"station": "Pencoed", "platform": "Up Platform", "metres": 112, "yards": 122},
@@ -1043,14 +1068,19 @@
     {"station": "Bridgend / Pen-y-bont", "platform": "Platform 2", "metres": 255, "yards": 279},
     {"station": "Bridgend / Pen-y-bont", "platform": "Platform 3", "metres": 60, "yards": 66}
   ],
+  "GW900/016": [
+    {"station": "Pyle/Pil", "platform": "Down and Up Platforms", "metres": 108, "yards": 118}
+  ],
   "GW900/019": [
     {"station": "Port Talbot Parkway", "platform": "Platform 1", "metres": 277, "yards": 303},
     {"station": "Port Talbot Parkway", "platform": "Platform 2", "metres": 280, "yards": 306},
-    {"station": "Baglan", "platform": "Down and Up Platforms", "metres": 97, "yards": 106}
+    {"station": "Baglan", "platform": "Down and Up Platforms", "metres": 97, "yards": 106},
+    {"station": "Briton Ferry", "platform": "Down and Up Platforms", "metres": 109, "yards": 119}
   ],
   "GW900/020": [
     {"station": "Neath/Castell-Nedd", "platform": "Down Platform", "metres": 232, "yards": 254},
-    {"station": "Neath/Castell-Nedd", "platform": "Up Platform", "metres": 182, "yards": 199}
+    {"station": "Neath/Castell-Nedd", "platform": "Up Platform", "metres": 182, "yards": 199},
+    {"station": "Skewen", "platform": "Down and Up Platforms", "metres": 107, "yards": 117}
   ],
   "GW900/021": [
     {"station": "Llansamlet", "platform": "Down and Up Platforms", "metres": 108, "yards": 118}
@@ -1175,6 +1205,9 @@
     {"station": "Lamphey / Llandyfai", "platform": "Platform", "metres": 106, "yards": 116},
     {"station": "Pembroke / Penfro", "platform": "Platform", "metres": 128, "yards": 140},
     {"station": "Pembroke Dock / Doc Penfro", "platform": "Platform", "metres": 131, "yards": 143}
+  ],
+  "GW960/001": [
+    {"station": "Haverfordwest/Hwlffordd", "platform": "Down and Up Platforms", "metres": 183, "yards": 200}
   ],
   "GW960/002": [
     {"station": "Johnston", "platform": "Platform", "metres": 110, "yards": 120}

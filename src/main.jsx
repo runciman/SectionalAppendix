@@ -244,6 +244,11 @@ function PageEditions({ page }) {
 }
 
 function PlatformLengths({ rows }) {
+  const stations = new Map();
+  for (const row of rows) {
+    if (!stations.has(row.station)) stations.set(row.station, []);
+    stations.get(row.station).push(row);
+  }
   const hasMetres = rows.some(row => row.metres != null);
   const hasYards = rows.some(row => row.yards != null);
   return <section className="platform-lengths">
@@ -255,13 +260,18 @@ function PlatformLengths({ rows }) {
           {hasMetres && <th scope="col">Metres</th>}
           {hasYards && <th scope="col">Yards</th>}
         </tr></thead>
-        <tbody>{rows.map(({ station, platform, metres, yards }, index) =>
-          <tr key={index}>
-            <td>{station}</td><td>{platform}</td>
-            {hasMetres && <td>{metres ?? "—"}</td>}
-            {hasYards && <td>{yards ?? "—"}</td>}
-          </tr>
-        )}</tbody>
+        {Array.from(stations, ([station, platforms]) =>
+          <tbody key={station}>
+            {platforms.map(({ platform, metres, yards }, index) =>
+              <tr key={platform}>
+                {index === 0 && <th scope="rowgroup" rowSpan={platforms.length}>{station}</th>}
+                <td>{platform}</td>
+                {hasMetres && <td className="length-value">{metres ?? "—"}</td>}
+                {hasYards && <td className="length-value">{yards ?? "—"}</td>}
+              </tr>
+            )}
+          </tbody>
+        )}
       </table>
     </div>
     <p>Transcribed from this diagram. Some lengths may be missing. Check the original above for restrictions and notes.</p>

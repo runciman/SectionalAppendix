@@ -308,7 +308,8 @@
     {"station": "Rolleston", "platform": "Platform 2 Down Newark", "metres": 114}
   ],
   "LN3625/005": [
-    {"station": "Newark Castle", "platform": "Up", "metres": 65}
+    {"station": "Newark Castle", "platform": "Up", "metres": 65},
+    {"station": "Newark Castle", "platform": "Down", "metres": 89}
   ],
   "LN3635/002": [
     {"station": "Bottesford", "platform": "Platform 1", "metres": 120},

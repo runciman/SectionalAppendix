@@ -38,6 +38,7 @@
     {"station": "Watford Junction", "platform": "7", "metres": 285, "yards": 312},
     {"station": "Watford Junction", "platform": "8", "metres": 285, "yards": 312},
     {"station": "Watford Junction", "platform": "9", "metres": 275, "yards": 301},
+    {"station": "Watford Junction", "platform": "Platform 10 (permissive PP)", "metres": 249, "yards": 272},
     {"station": "Bushey", "platform": "Platform 3", "metres": 90},
     {"station": "Bushey", "platform": "Platform 4", "metres": 207},
     {"station": "Bushey", "platform": "Platform 5", "metres": 245},
